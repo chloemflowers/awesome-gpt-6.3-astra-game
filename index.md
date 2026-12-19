@@ -13,22 +13,23 @@ title: Awesome GPT-6.3 Astra
 
 ---
 
-## 🎮 游戏清单（多上游合并 · 每日自动同步）
+## 🎮 游戏清单（多源合并 · 每日自动同步）
 
-> **📂 合并目录：[👉 进入游戏目录](directory/index.html)** —— 从多个上游 awesome 仓库每日自动合并的游戏清单，按可玩链接去重，含游戏名、可玩 URL、作者与 X 原帖，按上游来源筛选。
+> **📂 合并目录：[👉 进入游戏目录](directory/index.html)** —— 从公开社区清单与 VibeGamer 站点每日自动合并，按可玩链接去重，含游戏名、可玩 URL、作者与出处，按来源筛选。
 >
 > **🌐 在线试玩：[👉 PlayGamer](https://playgamer.headbop.live/)** —— 另一个社区游戏链接目录站，可直接在浏览器开玩。
 
-| 上游仓库 | 贡献条目 | 说明 |
+| 来源 | 贡献条目 | 说明 |
 |---|---:|---|
-| **flowith-ai/awesome-gpt-6.3-astra** | 30 | 752★，每日刷新，带中文标题 + X 原帖 |
-| **momozi1996/awesome-gpt-6.3-astra-games** | 184 | 217★，经模型声明核实的真实入口大表 |
-| **fengyiqicoder/awesome-gpt-6.3-astra** | 163 | 多语种 awesome 列表的游戏分册 |
-| **JackChen-me/awesome-gpt-6.3-astra-games** | 11 | AgentPlugins 收录的可玩页 |
+| **flowith-ai/awesome-gpt-6.3-astra** | 33 | 752★，每日刷新，带中文标题 + X 原帖 |
+| **momozi1996/awesome-gpt-6.3-astra-games** | 204 | 217★，经模型声明核实的真实入口大表 |
+| **fengyiqicoder/awesome-gpt-6.3-astra** | 229 | 多语种 awesome 列表的游戏分册 |
+| **JackChen-me/awesome-gpt-6.3-astra-games** | 9 | AgentPlugins 收录的可玩页 |
+| **vibegamer.io** | 100 | 从 `sitemap.xml` 发现模型页，逐条读取详情页结构化数据取真实直链 |
 
-去重后合计 **388 款**（原始 477 条，按可玩 URL 规范化去重）。完整数据见 [`directory/directory.json`](directory/directory.json)。
+去重后合计 **426 款**（原始 575 条，按可玩 URL 规范化去重）。完整数据见 [`directory/directory.json`](directory/directory.json)。
 
-> 🤖 **每日自动同步**：本仓库配置了 GitHub Actions（`auto-collect.yml`），每天北京时间 00:00 从上述 4 个上游仓库读取原始数据文件，解析游戏名 / 可玩 URL / 作者 / 出处，按 URL 去重合并后生成目录数据并重建门户页，有变化才提交。也可在 Actions 页面手动触发。同步逻辑见 [`scripts/sync_upstream.py`](scripts/sync_upstream.py)。
+> 🤖 **每日自动同步**：本仓库配置了 GitHub Actions（`auto-collect.yml`），每天北京时间 00:00 从上述 5 个公开来源读取原始数据，解析游戏名 / 可玩 URL / 作者 / 出处，按 URL 去重合并后生成目录数据并重建门户页，有变化才提交。其中 VibeGamer 入口路径由 `sitemap.xml` 自动发现，无需硬编码。也可在 Actions 页面手动触发。同步逻辑见 [`scripts/sync_upstream.py`](scripts/sync_upstream.py)。
 >
 > 💾 **附：离线游戏库**：[`games/`](games/) 目录另存 168 款自包含单文件 HTML 游戏（`g001.html` ~ `g168.html`），零外部依赖，下载后双击即可离线运行。这部分为历史存档，日常更新以社区链接目录为准。
 

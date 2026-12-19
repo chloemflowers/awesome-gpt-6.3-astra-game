@@ -1,4 +1,4 @@
-name: Daily Sync Astra Games (Multi-Upstream)
+name: Daily Sync Astra Games
 
 on:
   schedule:
@@ -19,7 +19,7 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Sync game list from multiple upstream repos
+      - name: Sync game list from public sources
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/sync_upstream.py
