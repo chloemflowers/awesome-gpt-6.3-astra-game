@@ -6,11 +6,12 @@ GPT-6.3 Astra 游戏 · 多上游仓库同步脚本
 每天由 GitHub Actions 调用，从多个上游 awesome 仓库读取游戏清单，
 解析后按「可玩 URL」去重合并，生成 directory/directory.json + directory/index.html。
 
-上游数据源（均为公开仓库的原始数据文件，只读）：
+上游数据源（均为公开仓库/站点的原始数据，只读）：
   1. flowith-ai/awesome-gpt-6.3-astra  : data/projects.json  (category=games, 372 条)
   2. momozi1996/awesome-gpt-6.3-astra-games : 01-...游戏链接.md (Markdown 表格)
   3. fengyiqicoder/awesome-gpt-6.3-astra : all/games.md (HTML table, ~229)
   4. JackChen-me/awesome-gpt-6.3-astra-games : README.md (Changelog 里的 agentplugins 链接)
+  5. vibegamer.io : 先读 sitemap.xml 发现模型页，再读模型页结构化数据（100 款），逐条读详情页 JSON-LD 取真实直链
 
 去重：规范化 URL（小写 host、去 utm_/ref 参数、去尾斜杠）作为 key。
 字段：name / url / author / source(X原帖) / upstream / genre。
@@ -37,8 +38,13 @@ PORTAL = os.path.join(DIR, "index.html")
 DRY_RUN = os.environ.get("DRY_RUN", "0") == "1"
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 UA = {"User-Agent": "astra-upstream-sync/1.0", "Accept": "application/vnd.github.raw"}
+WEB_UA = {"User-Agent": "Mozilla/5.0 (compatible; astra-upstream-sync/2.0)",
+          "Accept-Language": "en-US,en;q=0.9"}
 if TOKEN:
     UA["Authorization"] = "token " + TOKEN
+
+VIBEGAMER_SITEMAP = "https://vibegamer.io/sitemap.xml"
+VIBEGAMER_MODEL_FALLBACK = "https://vibegamer.io/model/gpt-astra-6-3-games"
 
 # 上游定义：owner/repo -> 数据文件
 UPSTREAMS = [
@@ -69,6 +75,31 @@ def raw(owner, repo, path, retries=3):
                 # 该分支失败，试下一个分支
     log(f"  读取失败 {owner}/{repo}/{path}")
     return None
+
+
+def fetch_web(url, max_bytes=300000, retries=3):
+    """读取公开网页；只取前 max_bytes 字节（结构化数据都在页首），降低站点负载。"""
+    for i in range(retries):
+        try:
+            req = urllib.request.Request(url, headers=WEB_UA)
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return r.read(max_bytes).decode("utf-8", "ignore")
+        except Exception:
+            if i < retries - 1:
+                time.sleep(2 * (i + 1))
+    log(f"  读取失败 {url}")
+    return None
+
+
+def ld_json_blocks(text):
+    """提取页面里的 application/ld+json 块。"""
+    out = []
+    for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', text, re.S):
+        try:
+            out.append(json.loads(block))
+        except Exception:
+            pass
+    return out
 
 
 def norm_url(u):
@@ -197,6 +228,61 @@ def parse_jackchen(text):
     return out
 
 
+def discover_vibegamer_model():
+    """从 sitemap.xml 发现 GPT-6.3 Astra 模型页，避免硬编码路径。"""
+    index = fetch_web(VIBEGAMER_SITEMAP, max_bytes=200000)
+    if not index:
+        return VIBEGAMER_MODEL_FALLBACK
+    children = re.findall(r"<loc>(https://vibegamer\.io/[^<]+\.xml)</loc>", index)
+    en = next((u for u in children if u.endswith("/sitemap-en.xml")), "")
+    sitemap_text = fetch_web(en, max_bytes=600000) if en else index
+    if sitemap_text:
+        m = re.search(r"<loc>(https://vibegamer\.io/model/gpt-astra-6-3-games)</loc>",
+                      sitemap_text)
+        if m:
+            return m.group(1)
+    return VIBEGAMER_MODEL_FALLBACK
+
+
+def parse_vibegamer_index(text):
+    """从模型页 CollectionPage 结构化数据里取游戏详情页列表。"""
+    for d in ld_json_blocks(text):
+        if d.get("@type") != "CollectionPage":
+            continue
+        entity = d.get("mainEntity") or {}
+        if entity.get("@type") != "ItemList":
+            continue
+        out = []
+        for it in entity.get("itemListElement", []):
+            url = it.get("url", "")
+            if "/game/" not in url:
+                continue
+            out.append({"name": clean(it.get("name", "")),
+                        "detail_url": url, "upstream": "vibegamer.io"})
+        return out
+    return []
+
+
+def parse_vibegamer_detail(text, detail_url, fallback_name=""):
+    """从详情页 VideoGame 结构化数据取真实可玩直链、作者、分类。"""
+    for d in ld_json_blocks(text):
+        if d.get("@type") != "VideoGame":
+            continue
+        play = d.get("sameAs") or (d.get("potentialAction") or {}).get("target")
+        if isinstance(play, dict):
+            play = play.get("url") or play.get("target") or ""
+        if not play or not str(play).startswith("http"):
+            continue
+        author = d.get("author") or {}
+        author = author.get("name", "") if isinstance(author, dict) else str(author)
+        genres = d.get("genre") or []
+        genre = "、".join(genres) if isinstance(genres, list) else str(genres)
+        return {"name": clean(d.get("name") or fallback_name), "url": play,
+                "author": clean(author), "source": detail_url,
+                "upstream": "vibegamer.io", "genre_hint": clean(genre)}
+    return None
+
+
 PARSERS = {("flowith-ai", "data/projects.json"): parse_flowith,
            ("momozi1996", "01-GPT-6.3-Astra-游戏链接.md"): parse_momozi,
            ("fengyiqicoder", "all/games.md"): parse_fengyi,
@@ -250,14 +336,14 @@ footer{{text-align:center;color:#888;font-size:12px;padding:28px 16px;border-top
 @media(max-width:600px){{.grid{{grid-template-columns:1fr}}header h1{{font-size:22px}}}}
 </style></head><body>
 <header><h1>🎮 GPT-6.3 Astra 游戏 · 多上游合并目录</h1>
-<p>聚合多个上游 awesome 仓库 · 按链接去重 · 点开即玩</p>
+<p>聚合多个上游仓库与社区站点 · 按链接去重 · 点开即玩</p>
 <div class="stats"><div class="stat">🎮 {n} 款</div><div class="stat">📚 {len(ups)} 个上游</div>
 <div class="stat">🤖 每日自动同步</div></div></header>
 <div class="bar"><button class="filter active" onclick="setFilter(\'all\',this)">全部 <b>{n}</b></button>{btns}</div>
 <div class="wrap"><div class="grid">
 {chr(10).join(cards)}
 </div></div>
-<footer>由 GitHub Actions 每日从多个上游仓库同步合并 · 最后更新 {updated}<br>
+<footer>由 GitHub Actions 每日从多个上游仓库与社区站点同步合并 · 最后更新 {updated}<br>
 游戏版权归原作者所有，此处仅作社区收录与导航。</footer>
 <script>
 function setFilter(u,btn){{document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));btn.classList.add('active');
@@ -282,6 +368,27 @@ def main():
         all_items.extend(items)
         time.sleep(0.5)
 
+    log("读取上游 vibegamer.io/sitemap.xml ...")
+    vibe_items = []
+    model_url = discover_vibegamer_model()
+    log(f"  模型页：{model_url}")
+    index_text = fetch_web(model_url, max_bytes=500000)
+    if index_text:
+        vibe_index = parse_vibegamer_index(index_text)
+        log(f"  解析模型页 {len(vibe_index)} 个详情页入口")
+        for i, it in enumerate(vibe_index, 1):
+            detail_text = fetch_web(it["detail_url"], max_bytes=250000)
+            parsed = (parse_vibegamer_detail(detail_text, it["detail_url"], it["name"])
+                      if detail_text else None)
+            if parsed:
+                vibe_items.append(parsed)
+            if i % 10 == 0:
+                log(f"  已读取 {i}/{len(vibe_index)} 个详情页")
+            time.sleep(0.2)
+    src_stats["vibegamer.io"] = len(vibe_items)
+    log(f"  解析 {len(vibe_items)} 条")
+    all_items.extend(vibe_items)
+
     # 按规范化 URL 去重（优先保留有 source 的记录）
     dedup = {}
     for it in all_items:
@@ -292,7 +399,8 @@ def main():
             dedup[key] = it
     entries = list(dedup.values())
     # 上游优先排序：有 source 的靠前，再按上游顺序
-    up_order = {u: i for i, (u, _, _) in enumerate(UPSTREAMS)}
+    up_order = {f"{o}/{r}": i for i, (o, r, _) in enumerate(UPSTREAMS)}
+    up_order["vibegamer.io"] = len(UPSTREAMS)
     entries.sort(key=lambda e: (e.get("upstream") not in up_order,
                                 up_order.get(e.get("upstream"), 99), e["name"]))
     for i, e in enumerate(entries, 1):
