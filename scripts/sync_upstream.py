@@ -184,6 +184,11 @@ def parse_jackchen(text):
     for m in re.finditer(r'\[([^\]]+)\]\((https://agentplugins\.pro/ai-games/gpt-6-3-astra/[^\s)]+/?)\)', text):
         name = clean(m.group(1))
         url = m.group(2).split("?")[0]
+        # 过滤导航/汇总类链接（非具体游戏页：slug 为空或含 Watch all/Submit 等）
+        if url.rstrip("/").endswith("gpt-6-3-astra"):
+            continue
+        if any(k in name.lower() for k in ("watch all", "submit", "see all", "browse all")):
+            continue
         if url in seen:
             continue
         seen.add(url)
