@@ -654,6 +654,14 @@ npx skills add flowith-ai/awesome-gpt-6.3-astra
 
 ---
 
+## 🔗 友链
+
+| 社区 | 简介 | 链接 |
+| :--- | :--- | :--- |
+| **LINUX DO** | 新的理想型社区 · Where possible begins | [https://linux.do](https://linux.do) · [GitHub 组织](https://github.com/linux-do) |
+
+---
+
 ## 来源与免责
 
 - 官方能力说明：[OpenAI Developers](https://developers.openai.com/codex/whats-new/gpt-63-astra) · [ChatGPT Learn](https://learn.chatgpt.com/docs/whats-new/gpt-63-astra)
