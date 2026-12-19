@@ -1,0 +1,3481 @@
+{
+ "updated": "2026-12-19 17:05",
+ "total": 386,
+ "source": "https://playgamer.headbop.live/",
+ "entries": [
+  {
+   "id": 1,
+   "name": "Nekomori Ice",
+   "url": "https://nekomori-ice.pages.dev/",
+   "author": "おくがわ🐟個人開発の魚",
+   "source": "https://x.com/OnwUh12/status/2131655096811622860",
+   "genre": "arcade",
+   "genre_name": "街机休闲"
+  },
+  {
+   "id": 2,
+   "name": "Training",
+   "url": "https://training-by-jav.vercel.app/",
+   "author": "Jav",
+   "source": "https://x.com/javpixel_art/status/2132270443876778172",
+   "genre": "sports",
+   "genre_name": "体育竞技"
+  },
+  {
+   "id": 3,
+   "name": "Skytide Abyss",
+   "url": "https://skytide-abyss-731.tangguo.chatgpt.site/",
+   "author": "Arron",
+   "source": "https://x.com/1122Tang/status/2132138111086023075",
+   "genre": "action",
+   "genre_name": "动作 / 格斗"
+  },
+  {
+   "id": 4,
+   "name": "Last Escape",
+   "url": "https://last-escape.julianwhatif.chatgpt.site/",
+   "author": "Julian's",
+   "source": "https://x.com/julianwhatif/status/2131749934319739329",
+   "genre": "story",
+   "genre_name": "叙事冒险"
+  },
+  {
+   "id": 5,
+   "name": "Eclipse Tokyo Afterglow",
+   "url": "https://eclipse-tokyo-afterglow.funnypenny1.chatgpt.site/",
+   "author": "Yuta Oshima",
+   "source": "https://x.com/shimao0114/status/2132393786018038029",
+   "genre": "indie",
+   "genre_name": "独立游戏"
+  },
+  {
+   "id": 6,
+   "name": "Pixel Pop",
+   "url": "https://pixel-pop.pages.dev/",
+   "author": "forecho📈",
+   "source": "https://x.com/forecho/status/2132374972471603281",
+   "genre": "arcade",
+   "genre_name": "街机休闲"
+  },
+  {
+   "id": 7,
+   "name": "Riftfall",
+   "url": "https://riftfall-pi.vercel.app/",
+   "author": "Lummox",
+   "source": "https://x.com/Lummox_eth/status/2131767529282376074",
+   "genre": "action",
+   "genre_name": "动作 / 格斗"
+  },
+  {
+   "id": 8,
+   "name": "Hyde Street Ball Lab",
+   "url": "https://hyde-street-ball-lab.notf0208.chatgpt.site/",
+   "author": "ノトフ（川本龍）／DreamCore",
+   "source": "https://x.com/notf/status/2131681866696835389",
+   "genre": "arcade",
+   "genre_name": "街机休闲"
+  },
+  {
+   "id": 9,
+   "name": "Second Sun",
+   "url": "https://second-sun-play.jimalos.chatgpt.site/",
+   "author": "Awa K. Penn",
+   "source": "https://x.com/TawohAwa/status/2131726071565365317",
+   "genre": "indie",
+   "genre_name": "独立游戏"
+  },
+  {
+   "id": 10,
+   "name": "Soft Landing",
+   "url": "https://soft-landing.xxlog.chatgpt.site/",
+   "author": "nuruk",
+   "source": "https://x.com/nuruk_log/status/2132020197720523168",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 11,
+   "name": "Vertical Tower",
+   "url": "https://vertical-tower-rpn.rpn24.chatgpt.site/",
+   "author": "Roberto Nickson",
+   "source": "https://x.com/rpnickson/status/2131504090370970072",
+   "genre": "jump",
+   "genre_name": "跳跃平台"
+  },
+  {
+   "id": 12,
+   "name": "Pocket Atlas · Billiards",
+   "url": "https://pocketatlas.vercel.app/play",
+   "author": "Harvey",
+   "source": "https://x.com/yorkeccak/status/2131731409853370508",
+   "genre": "sports",
+   "genre_name": "体育竞技"
+  },
+  {
+   "id": 13,
+   "name": "It Takes Two–Style Co-op Prototype",
+   "url": "https://opengame.io/g/yskty5w7im",
+   "author": "Fahim",
+   "source": "https://x.com/ahmedfahim21_/status/2131739596396400821",
+   "genre": "social",
+   "genre_name": "社交互动"
+  },
+  {
+   "id": 14,
+   "name": "Rock Bottom Quarry",
+   "url": "https://rock-bottom-quarry.acoustichibiscus4.chatgpt.site/",
+   "author": "PokeBench",
+   "source": "https://x.com/PokeBenchTV/status/2131880235645964698",
+   "genre": "life",
+   "genre_name": "生活模拟"
+  },
+  {
+   "id": 15,
+   "name": "Trader Life Studio",
+   "url": "https://trader-life-studio.scalygem256.chatgpt.site/",
+   "author": "Bybit 马丁｜股票交易上 Bybit",
+   "source": "https://x.com/BybitMartin/status/2132387306220777654",
+   "genre": "life",
+   "genre_name": "生活模拟"
+  },
+  {
+   "id": 16,
+   "name": "Kowloon Afterimage",
+   "url": "https://kowloon-afterimage.vercel.app/",
+   "author": "贪狼",
+   "source": "https://x.com/0xTanlang/status/2131690583085527332",
+   "genre": "action",
+   "genre_name": "动作 / 格斗"
+  },
+  {
+   "id": 17,
+   "name": "Stellar Prompt",
+   "url": "https://gigabitgamelab.com/arcade/play/stellar-prompt/",
+   "author": "ギガビット@ゲームつくるひと",
+   "source": "https://x.com/gigabit_million/status/2131601732006486331",
+   "genre": "creative",
+   "genre_name": "创意实验"
+  },
+  {
+   "id": 18,
+   "name": "Tree Toppers",
+   "url": "https://tree-toppers.vercel.app/",
+   "author": "Josh Daws",
+   "source": "https://x.com/JoshDaws/status/2131888120065069135",
+   "genre": "jump",
+   "genre_name": "跳跃平台"
+  },
+  {
+   "id": 19,
+   "name": "Monster Choir",
+   "url": "https://kids.zseven.cn/choir/",
+   "author": "xkayshen",
+   "source": "https://x.com/kayshen_xu/status/2131942690866745535",
+   "genre": "creative",
+   "genre_name": "创意实验"
+  },
+  {
+   "id": 20,
+   "name": "Lazy Man",
+   "url": "https://lazy-man.kgy-production.xyz/",
+   "author": "Phil Lui",
+   "source": "https://x.com/phil_kgy/status/2131776200079270212",
+   "genre": "arcade",
+   "genre_name": "街机休闲"
+  },
+  {
+   "id": 21,
+   "name": "Rexblade: Prism Duel",
+   "url": "https://rexblade-prism-duel.neelesh-gadi-3551.chatgpt.site/",
+   "author": "Neelesh",
+   "source": "https://x.com/gadi_neelesh/status/2132376770200645834",
+   "genre": "action",
+   "genre_name": "动作 / 格斗"
+  },
+  {
+   "id": 22,
+   "name": "Interstellar TARS",
+   "url": "https://sepehr071.github.io/interstellar-tars/",
+   "author": "sep",
+   "source": "https://x.com/looper_in_time/status/2132028190524621077",
+   "genre": "fly",
+   "genre_name": "飞行模拟"
+  },
+  {
+   "id": 23,
+   "name": "Volt Rush",
+   "url": "https://volt-rush-9xc.pages.dev/",
+   "author": "Lethabo Lee Ntshudisane",
+   "source": "https://x.com/DistinctLee/status/2131724303699730654",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 24,
+   "name": "Heisei Game Castle",
+   "url": "https://heisei-game-castle.pages.dev/",
+   "author": "ジギョデバ / 事業をデバッグするSE",
+   "source": "https://x.com/jigyodebug/status/2131909098488975433",
+   "genre": "social",
+   "genre_name": "社交互动"
+  },
+  {
+   "id": 25,
+   "name": "Echo Bat",
+   "url": "https://echo-bat-afterlight.kbanc.chatgpt.site/",
+   "author": "Kamil Banc",
+   "source": "https://x.com/kamilbanc/status/2131776786098995525",
+   "genre": "arcade",
+   "genre_name": "街机休闲"
+  },
+  {
+   "id": 26,
+   "name": "Alpenrush",
+   "url": "https://agoeldi.com/alpenrush/",
+   "author": "Andreas Goeldi",
+   "source": "https://x.com/agoeldi/status/2131809366533865654",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 27,
+   "name": "OG Warfare",
+   "url": "https://opengame.io/@fate/og-warfare",
+   "author": "Rishi",
+   "source": "https://x.com/0xRishi/status/2131805386512507293",
+   "genre": "shooters",
+   "genre_name": "射击战斗"
+  },
+  {
+   "id": 28,
+   "name": "Neko Rush",
+   "url": "https://neko-rush.nuon9951.chatgpt.site/",
+   "author": "诺诺",
+   "source": "https://x.com/shenghouxuyao/status/2131676496238719338",
+   "genre": "jump",
+   "genre_name": "跳跃平台"
+  },
+  {
+   "id": 29,
+   "name": "Skybound",
+   "url": "https://skybound.apps.grok.bot/",
+   "author": "agim𓍯",
+   "source": "https://x.com/aGim_asf/status/2131704449731018900",
+   "genre": "indie",
+   "genre_name": "独立游戏"
+  },
+  {
+   "id": 30,
+   "name": "Kowloon 1989",
+   "url": "https://nailai-ai-dll.github.io/kowloon/",
+   "author": "Nailai7981",
+   "source": "https://x.com/VIBEQUIRKLABS/status/2132347918061609036",
+   "genre": "horror",
+   "genre_name": "恐怖惊悚"
+  },
+  {
+   "id": 31,
+   "name": "Apex Coast",
+   "url": "https://rokumongames.com/play/apex-coast",
+   "author": "Sarutobi Sasuke🥷",
+   "source": "https://x.com/Sarut0biSasuke/status/2132138999632343248",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 32,
+   "name": "Solstice Lantern Drift",
+   "url": "https://solstice-lantern-drift.multiballer.chatgpt.site/",
+   "author": "Alex Gopoian",
+   "source": "https://x.com/HumblyAlex/status/2132134906192863515",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 33,
+   "name": "Paris Metro Driver",
+   "url": "https://www.aigameshare.com/games/paris-metro-driver?play=1&mode=fullscreen",
+   "author": "Nil Ni 👶🦊🗝🎮🐷💎🎆",
+   "source": "https://x.com/_nilni/status/2131881125442420767",
+   "genre": "life",
+   "genre_name": "生活模拟"
+  },
+  {
+   "id": 34,
+   "name": "Pelican Run",
+   "url": "https://pelicanrun.pages.dev/",
+   "author": "曼达洛人",
+   "source": "https://x.com/MacArray/status/2131737379740496167",
+   "genre": "jump",
+   "genre_name": "跳跃平台"
+  },
+  {
+   "id": 35,
+   "name": "Shotmaker",
+   "url": "https://three-point-club-shotmaker.vercel.app/",
+   "author": "Derya Unutmaz, MD",
+   "source": "https://x.com/DeryaTR_/status/2132218410947756193",
+   "genre": "sports",
+   "genre_name": "体育竞技"
+  },
+  {
+   "id": 36,
+   "name": "Sunwind",
+   "url": "https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site",
+   "author": "Token Gremlin",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "sports",
+   "genre_name": "体育竞技"
+  },
+  {
+   "id": 37,
+   "name": "Downhill Mountain Biking",
+   "url": "https://bike.daracloud.uk",
+   "author": "Creator unlisted",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "sports",
+   "genre_name": "体育竞技"
+  },
+  {
+   "id": 38,
+   "name": "Frostline: Snow Chase",
+   "url": "https://frostline-snow-chase.iamsonic-huang.chatgpt.site",
+   "author": "iamsonic-huang",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "sports",
+   "genre_name": "体育竞技"
+  },
+  {
+   "id": 39,
+   "name": "Formula Racer",
+   "url": "https://formula.mindblown.ai",
+   "author": "Mindblown",
+   "source": "https://neongamewall.com/game/formula-racer",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 40,
+   "name": "SHUTO: EDENFALL",
+   "url": "https://shuto-edenfall.tokengremlin.chatgpt.site/",
+   "author": "Token Gremlin",
+   "source": "https://x.com/TokenGremlin/status/2132062028676112460",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 41,
+   "name": "STRADA · Passo Sera",
+   "url": "https://strada-passo-sera.lexn8.chatgpt.site/",
+   "author": "Leon Lin",
+   "source": "https://x.com/LexnLin/status/2132279413462974506",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 42,
+   "name": "Windup Bay",
+   "url": "https://windupbay.vercel.app/",
+   "author": "Derya Unutmaz, MD",
+   "source": "https://x.com/DeryaTR_/status/2131878174145528269",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 43,
+   "name": "Shibuya Afterglow",
+   "url": "https://sites.uravation.com/shibuya-afterglow",
+   "author": "すぐる / ChatGPTガチ勢 𝕏",
+   "source": "https://x.com/SuguruKun_ai/status/2131953259095204072",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 44,
+   "name": "Slow Lane",
+   "url": "https://slowlane-omega.vercel.app/",
+   "author": "Prasad Pilla",
+   "source": "https://x.com/prasad_pilla/status/2131765295484424657",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 45,
+   "name": "Bonbon Rally",
+   "url": "https://bonbon-rally.vercel.app/",
+   "author": "贪狼",
+   "source": "https://x.com/0xTanlang/status/2131949235105128635",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 46,
+   "name": "Bonjour High",
+   "url": "https://bonjour-high.vercel.app/",
+   "author": "Kris Lachance",
+   "source": "https://x.com/KrisLachance/status/2131879754135408709",
+   "genre": "sports",
+   "genre_name": "体育竞技"
+  },
+  {
+   "id": 47,
+   "name": "Fastlane Open World Racing",
+   "url": "https://tesana.com/game/fastlane-open-world-racing/play",
+   "author": "S",
+   "source": "https://x.com/Rubzem/status/2131878649125343465",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 48,
+   "name": "SKYRIFT: Sky City Racing · Astrocade",
+   "url": "https://www.astrocade.com/games/skyrift-sky-city-racing/01M9MGKR15QHM0BNX8JVHV96E6",
+   "author": "Astrocade",
+   "source": "https://x.com/PlayAstrocade/status/2131795096723206491",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 49,
+   "name": "Dubai Open World Racing",
+   "url": "https://racemycity.com/",
+   "author": "Anurag Bhagsain",
+   "source": "https://x.com/abhagsain/status/2131659049246581024",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 50,
+   "name": "Sunbreak GT",
+   "url": "https://sunbreak-gt.vercel.app/",
+   "author": "贪狼",
+   "source": "https://x.com/0xTanlang/status/2131751172973400122",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 51,
+   "name": "Low Sun 3.0",
+   "url": "https://low-sun-five.vercel.app/",
+   "author": "Lovis Odin",
+   "source": "https://x.com/OdinLovis/status/2132738320530919862",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 52,
+   "name": "SUNDIVE",
+   "url": "https://sundive-pulse.silkensardine6.chatgpt.site/play",
+   "author": "404",
+   "source": "https://x.com/404gen_/status/2132527390609842605",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 53,
+   "name": "TORQ",
+   "url": "https://lab.37degr.ee/torq",
+   "author": "Puru",
+   "source": "https://x.com/madebypuru/status/2132717293893198328",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 54,
+   "name": "Tu Barrio Street Racing",
+   "url": "https://davidhurtadoai.github.io/tu-barrio-street-racing/",
+   "author": "David Hurt",
+   "source": "https://x.com/dhtoran/status/2132729711939768725",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 55,
+   "name": "Quarter Mile",
+   "url": "https://nitzan.games/desktop-games/quarter-mile/index.html",
+   "author": "nitzanwilnai",
+   "source": "https://x.com/nitzanwilnai/status/2132684424563261890",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 56,
+   "name": "APEX · San Francisco 2086",
+   "url": "https://sf-f1.vercel.app/",
+   "author": "Aljosa",
+   "source": "https://x.com/innovv/status/2132523747529879975",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 57,
+   "name": "Slipstream · Kestrel Pass",
+   "url": "https://slipstream-kestrel-run.jetcoot.chatgpt.site/",
+   "author": "Val ⟠",
+   "source": "https://x.com/jvstme_ophyxial/status/2132721844398481643",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 58,
+   "name": "Nitro Drift Arena 3D",
+   "url": "https://playgama.com/game/74dgvcu5gjdutn?from=playgama-ai",
+   "author": "mim232007",
+   "source": "https://x.com/mim232007/status/2132861094352077102",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 59,
+   "name": "Coast Rush",
+   "url": "https://coastrushplay.com/",
+   "author": "Bilal Karim",
+   "source": "https://x.com/Bilalkarim253/status/2132867346511323259",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 60,
+   "name": "Aurora Atelier",
+   "url": "https://thefuturrjfhejh.github.io/aurora-atelier/Aurora.html?v=51",
+   "author": "Happy Albert",
+   "source": "https://x.com/SadAlbert10/status/2133264841557324229",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 61,
+   "name": "Japanese Village",
+   "url": "https://koharu-village.pages.dev",
+   "author": "Creator unlisted",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 62,
+   "name": "Spider-Man–Style Town",
+   "url": "https://beyond-the-spiderverse.vercel.app",
+   "author": "Creator unlisted",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 63,
+   "name": "Slopwater",
+   "url": "https://games.tslop.org/slopwater/",
+   "author": "tslop",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 64,
+   "name": "Afterlight: Piscine des Ormes",
+   "url": "https://afterlight-piscine-des-ormes.openai.chatgpt.site",
+   "author": "Thomas Ricouard",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 65,
+   "name": "The Wandering House",
+   "url": "https://patch.gg/blendi/the-wandering-house",
+   "author": "blendi",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 66,
+   "name": "Four Realms Above the Clouds",
+   "url": "https://lambent-frangollo-b5122a.netlify.app",
+   "author": "Creator unlisted",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 67,
+   "name": "Gulmarg: Kashmir",
+   "url": "https://gulmarg-kashmir.netlify.app",
+   "author": "Creator unlisted",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 68,
+   "name": "Veyra",
+   "url": "https://games.algobear.ai/veyra",
+   "author": "Rahil Bhansali",
+   "source": "https://x.com/rahilbhansali/status/2132383217286013312",
+   "genre": "fly",
+   "genre_name": "飞行模拟"
+  },
+  {
+   "id": 69,
+   "name": "Starcream",
+   "url": "https://starcream.space/",
+   "author": "deyvium",
+   "source": "https://x.com/deyvium/status/2132133088125931774",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 70,
+   "name": "BaroviAstra",
+   "url": "https://lazyluigi.github.io/BaroviAstra/",
+   "author": "Lazy Luigy",
+   "source": "https://x.com/theLazyLuigi/status/2131795643161252294",
+   "genre": "fly",
+   "genre_name": "飞行模拟"
+  },
+  {
+   "id": 71,
+   "name": "Changfeng · Mech Flight",
+   "url": "https://changfeng-guizang.op7418.chatgpt.site/",
+   "author": "歸藏(guizang.ai)",
+   "source": "https://x.com/op7418/status/2132077646934888751",
+   "genre": "fly",
+   "genre_name": "飞行模拟"
+  },
+  {
+   "id": 72,
+   "name": "Great Tomorrow Astrocade",
+   "url": "https://www.astrocade.com/games/great-tomorrow-astrocade/01M9JKZ0SJNT9CH3GKP4P0WETY",
+   "author": "VibeCreAI",
+   "source": "https://x.com/VibeCreAI/status/2131875000630051148",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 73,
+   "name": "Oboromachi · Play v121",
+   "url": "https://play-v121.workspace-999917.chatgpt.site/",
+   "author": "フライングマン",
+   "source": "https://x.com/EMPTYgamefoo/status/2131601376056934424",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 74,
+   "name": "Oasis 3ditions",
+   "url": "https://3ditions.com/watch/dune-oasis/",
+   "author": "Chetan Ankola",
+   "source": "https://x.com/chetanankola/status/2132068458120847505",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 75,
+   "name": "Voidbloom",
+   "url": "https://alwayspriyesh.github.io/voidbloom/",
+   "author": "Priy",
+   "source": "https://x.com/alwayspriyesh/status/2131764510654640587",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 76,
+   "name": "Port Solana",
+   "url": "https://rezait00.github.io/port-solana/",
+   "author": "Rez",
+   "source": "https://x.com/RezAIT00/status/2132096974149104007",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 77,
+   "name": "ABYSSAL: The Last Transmission",
+   "url": "https://abyssal.shwetakaushal.com/",
+   "author": "Shweta Kaushal",
+   "source": "https://x.com/shweta__kaushal/status/2132137879363297455",
+   "genre": "horror",
+   "genre_name": "恐怖惊悚"
+  },
+  {
+   "id": 78,
+   "name": "Halcyon Reach",
+   "url": "https://www.astrocade.com/games/halcyon-reach/01M9MV9Y39CZA95YBFTSRQH3P0",
+   "author": "Astrocade",
+   "source": "https://x.com/PlayAstrocade/status/2131949947163717930",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 79,
+   "name": "SOL",
+   "url": "https://app.usecrayon.ai/play/sol",
+   "author": "Crayon",
+   "source": "https://x.com/usecrayon/status/2131821598143566268",
+   "genre": "fly",
+   "genre_name": "飞行模拟"
+  },
+  {
+   "id": 80,
+   "name": "Asgard Flying Sim",
+   "url": "https://app.usecrayon.ai/play/asgard-sunwing",
+   "author": "Aniket J",
+   "source": "https://x.com/aniketjart/status/2132272999688737101",
+   "genre": "fly",
+   "genre_name": "飞行模拟"
+  },
+  {
+   "id": 81,
+   "name": "Fishing Light Islands",
+   "url": "https://yuguang-islands.pages.dev/",
+   "author": "摸鱼局长 / MoyuChief",
+   "source": "https://x.com/Jason23818126/status/2131924566218006818",
+   "genre": "sports",
+   "genre_name": "体育竞技"
+  },
+  {
+   "id": 82,
+   "name": "Dvaraka",
+   "url": "https://dvaraka-3d.vercel.app/",
+   "author": "Shravan Tickoo",
+   "source": "https://x.com/shravantickoo23/status/2132741927288336392",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 83,
+   "name": "Afterimages 07 · Old South Bank",
+   "url": "https://zingy-medley-nwg6.here.now/",
+   "author": "ToAPIs",
+   "source": "https://x.com/MaddieSmitxfs1/status/2132875105172939214",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 84,
+   "name": "Last Train · Shinjuku v3",
+   "url": "https://demo.csadvan.com/ai_game3/v3.html",
+   "author": "佐田圭一朗｜事業構想×AI設計",
+   "source": "https://x.com/stimulus48/status/2132902498562437278",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 85,
+   "name": "Aftershock",
+   "url": "https://spawn.co/@mattshumer/aftershock",
+   "author": "Matt Shumer",
+   "source": "https://x.com/mattshumer_/status/2131579748094501333",
+   "genre": "shooters",
+   "genre_name": "射击战斗"
+  },
+  {
+   "id": 86,
+   "name": "FOUNDRY SHIFT",
+   "url": "https://foundry-shift.vraserx.chatgpt.site",
+   "author": "VraserX",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "shooters",
+   "genre_name": "射击战斗"
+  },
+  {
+   "id": 87,
+   "name": "BLACK RAIN: Requiem",
+   "url": "https://blackrain-last-district-7gz.tokengremlin.chatgpt.site",
+   "author": "Token Gremlin",
+   "source": "https://x.com/TokenGremlin/status/2131546330287784256",
+   "genre": "shooters",
+   "genre_name": "射击战斗"
+  },
+  {
+   "id": 88,
+   "name": "Laser Drone vs. Spiders",
+   "url": "https://railgun-drone-game.vercel.app",
+   "author": "Creator unlisted",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "shooters",
+   "genre_name": "射击战斗"
+  },
+  {
+   "id": 89,
+   "name": "Buenos Aires Shootout",
+   "url": "https://sudestada.firt.chatgpt.site",
+   "author": "Creator unlisted",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "shooters",
+   "genre_name": "射击战斗"
+  },
+  {
+   "id": 90,
+   "name": "Pocket Fleet",
+   "url": "https://aigame.news/zh/games/pocket-fleet",
+   "author": "Creator unlisted",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "shooters",
+   "genre_name": "射击战斗"
+  },
+  {
+   "id": 91,
+   "name": "Corvin '56",
+   "url": "https://1956.litbase.hu",
+   "author": "Arthur",
+   "source": "https://neongamewall.com/game/corvin-56",
+   "genre": "shooters",
+   "genre_name": "射击战斗"
+  },
+  {
+   "id": 92,
+   "name": "LAST LIGHT: MANHATTAN",
+   "url": "https://play-last-light.kumodeckreview.chatgpt.site",
+   "author": "ノトフ",
+   "source": "https://neongamewall.com/game/last-light-manhattan",
+   "genre": "shooters",
+   "genre_name": "射击战斗"
+  },
+  {
+   "id": 93,
+   "name": "Six Shot Sheriff",
+   "url": "https://sixshotsheriff.com/",
+   "author": "Chong-U",
+   "source": "https://x.com/chongdashu/status/2131715650477584773",
+   "genre": "shooters",
+   "genre_name": "射击战斗"
+  },
+  {
+   "id": 94,
+   "name": "Iron Harbor City",
+   "url": "https://iron-harbor-city.notf0208.chatgpt.site/",
+   "author": "ノトフ（川本龍）／DreamCore",
+   "source": "https://x.com/notf/status/2131562506388955328",
+   "genre": "shooters",
+   "genre_name": "射击战斗"
+  },
+  {
+   "id": 95,
+   "name": "GEMs Cave Shooter",
+   "url": "https://gems-cave-shooter.flourishingseal128.chatgpt.site/",
+   "author": "Don",
+   "source": "https://x.com/DonPudgy/status/2132360189563027528",
+   "genre": "shooters",
+   "genre_name": "射击战斗"
+  },
+  {
+   "id": 96,
+   "name": "Giantess Arena",
+   "url": "https://arena.gtsfun.com/",
+   "author": "GiantessPlayground",
+   "source": "https://x.com/gtsplayground/status/2131813319468302489",
+   "genre": "action",
+   "genre_name": "动作 / 格斗"
+  },
+  {
+   "id": 97,
+   "name": "Jiangwan Last Train",
+   "url": "https://jiangwan-last-train.vercel.app/",
+   "author": "贪狼",
+   "source": "https://x.com/0xTanlang/status/2131767279511805982",
+   "genre": "shooters",
+   "genre_name": "射击战斗"
+  },
+  {
+   "id": 98,
+   "name": "Dead Signal",
+   "url": "https://deadsignalzombies.com/",
+   "author": "Luke Stuart",
+   "source": "https://x.com/Lukestuartai/status/2132687571327066265",
+   "genre": "shooters",
+   "genre_name": "射击战斗"
+  },
+  {
+   "id": 99,
+   "name": "Mossmere",
+   "url": "https://mossmere.netlify.app",
+   "author": "Ethan Mollick",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "life",
+   "genre_name": "生活模拟"
+  },
+  {
+   "id": 100,
+   "name": "Whisker Bay",
+   "url": "https://play.blcnyy.dev/whisker-bay",
+   "author": "Ömer Balkan (BLCNYY)",
+   "source": "https://x.com/BLCNYY/status/2131511491702518091",
+   "genre": "life",
+   "genre_name": "生活模拟"
+  },
+  {
+   "id": 101,
+   "name": "Be a Duck",
+   "url": "https://ducksphere.com/game/duck-simulator",
+   "author": "Creator unlisted",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "life",
+   "genre_name": "生活模拟"
+  },
+  {
+   "id": 102,
+   "name": "Métro Paris Simulator",
+   "url": "https://metro-paris-simulator.openai.chatgpt.site",
+   "author": "Creator unlisted",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "life",
+   "genre_name": "生活模拟"
+  },
+  {
+   "id": 103,
+   "name": "Stillwater Aquarium",
+   "url": "https://stillwater-aquarium.vercel.app",
+   "author": "Creator unlisted",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "life",
+   "genre_name": "生活模拟"
+  },
+  {
+   "id": 104,
+   "name": "Seaside Convenience Store",
+   "url": "https://bubbbly.com/games/konbini.html",
+   "author": "Creator unlisted",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "life",
+   "genre_name": "生活模拟"
+  },
+  {
+   "id": 105,
+   "name": "Self-Evolving Town",
+   "url": "https://admirable-profiterole-8df2f4.netlify.app",
+   "author": "Creator unlisted",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "life",
+   "genre_name": "生活模拟"
+  },
+  {
+   "id": 106,
+   "name": "Pixtown",
+   "url": "https://pixtown.asfarlab.fun",
+   "author": "Asfar Sadewa (@ashthepeasant)",
+   "source": "https://x.com/ashthepeasant/status/2131587217126547506",
+   "genre": "life",
+   "genre_name": "生活模拟"
+  },
+  {
+   "id": 107,
+   "name": "Gali Gali Market",
+   "url": "https://gali-gali-market.vercel.app/",
+   "author": "Dennison",
+   "source": "https://x.com/DennisonBertram/status/2131773351743926700",
+   "genre": "life",
+   "genre_name": "生活模拟"
+  },
+  {
+   "id": 108,
+   "name": "Eternity Mart: Night Shift",
+   "url": "https://eternity-mart-night-shift.openai.chatgpt.site/",
+   "author": "angel",
+   "source": "https://x.com/angelbrodin/status/2131849794754908369",
+   "genre": "story",
+   "genre_name": "叙事冒险"
+  },
+  {
+   "id": 109,
+   "name": "Joyce Pocket Cat",
+   "url": "https://joyce-pocket-cat.metricflare.chatgpt.site/",
+   "author": "Joyce_💖",
+   "source": "https://x.com/joyce24beats/status/2132019358495076491",
+   "genre": "life",
+   "genre_name": "生活模拟"
+  },
+  {
+   "id": 110,
+   "name": "Hydro",
+   "url": "https://patch.gg/blendi/hydro",
+   "author": "Blendi",
+   "source": "https://x.com/BlendiByl/status/2131872051397062794",
+   "genre": "creative",
+   "genre_name": "创意实验"
+  },
+  {
+   "id": 111,
+   "name": "Pelagos",
+   "url": "https://pelagos.zcw44.com/",
+   "author": "zcw",
+   "source": "https://x.com/zwb44/status/2131778634713080109",
+   "genre": "life",
+   "genre_name": "生活模拟"
+  },
+  {
+   "id": 112,
+   "name": "The Lake and the Fish",
+   "url": "https://lake-evolution-kit26.sparklingnashi64.chatgpt.site/",
+   "author": "Crypto Kit",
+   "source": "https://x.com/KittaKitka/status/2133246837834281128",
+   "genre": "life",
+   "genre_name": "生活模拟"
+  },
+  {
+   "id": 113,
+   "name": "Driving Through a Van Gogh Painting",
+   "url": "https://sepehr071.github.io/sunflower-drive",
+   "author": "sepehr071",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 114,
+   "name": "Vintage Fiat Mountain Drive",
+   "url": "https://viktorkav.com.br/apoio/uno-com-escada/astra-6-3/",
+   "author": "Creator unlisted",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 115,
+   "name": "Jozi Rush",
+   "url": "https://jozi-rush-by-thami.thami.chatgpt.site",
+   "author": "thami",
+   "source": "https://x.com/thami_tsa/status/2131589720597807214",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 116,
+   "name": "Ikorodu Garage",
+   "url": "https://ikorodu-garage.pages.dev",
+   "author": "Creator unlisted",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 117,
+   "name": "Afterglow Mumbai",
+   "url": "https://yashasvi0427.github.io/afterglow-mumbai/",
+   "author": "Yashasvi Singh",
+   "source": "https://x.com/yaashasviii/status/2132765665249603808",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 118,
+   "name": "Nightline · Coast Drive",
+   "url": "https://nightline-coast-drive.basicdough1.chatgpt.site/",
+   "author": "Morax",
+   "source": "https://x.com/Morax_Hub/status/2133184325386441114",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 119,
+   "name": "Monaco Riviera Time Trial",
+   "url": "https://monaco-riviera-time-trial.brainy-rice-4552.chatgpt.site/",
+   "author": "寒塘poolmoon",
+   "source": "https://x.com/poolmoon6/status/2133014022861766979",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 120,
+   "name": "Kathmandu",
+   "url": "https://safa-temp.vercel.app/",
+   "author": "Saksham Kandel",
+   "source": "https://x.com/thesaks_/status/2133164353738416393",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 121,
+   "name": "AFTERBURN",
+   "url": "https://afterburn-gold.vercel.app/",
+   "author": "Fame",
+   "source": "https://x.com/thatsavant/status/2133413497325142429",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 122,
+   "name": "School Run",
+   "url": "https://playschoolrun.com/",
+   "author": "Anthony Wymond",
+   "source": "https://x.com/anthonywymond/status/2133363783485771855",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 123,
+   "name": "Everything Eater",
+   "url": "https://everything-eater-3d.stunninglark33.chatgpt.site",
+   "author": "Creator unlisted",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "arcade",
+   "genre_name": "街机休闲"
+  },
+  {
+   "id": 124,
+   "name": "Duskward · Boss Challenge",
+   "url": "https://duskward-3js.vercel.app",
+   "author": "Creator unlisted",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "action",
+   "genre_name": "动作 / 格斗"
+  },
+  {
+   "id": 125,
+   "name": "Swing City / 2.5D",
+   "url": "https://swing.earthtojake.com/",
+   "author": "Jake Fitzgerald",
+   "source": "https://x.com/earthtojake/status/2131870709098107222",
+   "genre": "jump",
+   "genre_name": "跳跃平台"
+  },
+  {
+   "id": 126,
+   "name": "SKYRIFT",
+   "url": "https://immike.github.io/SKYRIFT/",
+   "author": "Mike Borowski",
+   "source": "https://x.com/DistrictCrypto/status/2132653484373942493",
+   "genre": "shooters",
+   "genre_name": "射击战斗"
+  },
+  {
+   "id": 127,
+   "name": "Miralan / Inkbloom",
+   "url": "https://inkbloom.contenthornbill32.chatgpt.site/",
+   "author": "frivolous",
+   "source": "https://x.com/Mirror59483561/status/2132687122671013987",
+   "genre": "action",
+   "genre_name": "动作 / 格斗"
+  },
+  {
+   "id": 128,
+   "name": "Duskward · Combat VFX",
+   "url": "https://playduskward.com/",
+   "author": "Mohamed Ashraf",
+   "source": "https://x.com/MohammedAshraf/status/2132580143944319407",
+   "genre": "action",
+   "genre_name": "动作 / 格斗"
+  },
+  {
+   "id": 129,
+   "name": "Exotherm",
+   "url": "https://play.exotherm.app",
+   "author": "Chris Rupp",
+   "source": "https://x.com/HomeFreeHatGuy/status/2133395917118332981",
+   "genre": "creative",
+   "genre_name": "创意实验"
+  },
+  {
+   "id": 130,
+   "name": "Infinite Blade Realm",
+   "url": "https://infinite-blade-realm.artistichutch8.chatgpt.site/",
+   "author": "株式会社Emu-One｜Fire Beast｜",
+   "source": "https://x.com/EmuOne1/status/2133235123357368693",
+   "genre": "action",
+   "genre_name": "动作 / 格斗"
+  },
+  {
+   "id": 131,
+   "name": "Pattern Cards",
+   "url": "https://set-game-bay.vercel.app",
+   "author": "Creator unlisted",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "puzzle",
+   "genre_name": "益智解谜"
+  },
+  {
+   "id": 132,
+   "name": "Puzzle with Your Past Self",
+   "url": "https://futsalife24-bot.github.io/echo-play/",
+   "author": "Creator unlisted",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "puzzle",
+   "genre_name": "益智解谜"
+  },
+  {
+   "id": 133,
+   "name": "Spanworks",
+   "url": "https://spanworks.vercel.app/",
+   "author": "Klaus",
+   "source": "https://x.com/askKlaus/status/2132389998959681544",
+   "genre": "puzzle",
+   "genre_name": "益智解谜"
+  },
+  {
+   "id": 134,
+   "name": "Tiny Detective Agency",
+   "url": "https://kids.zseven.cn/detective/",
+   "author": "xkayshen",
+   "source": "https://x.com/kayshen_xu/status/2131632030350008814",
+   "genre": "puzzle",
+   "genre_name": "益智解谜"
+  },
+  {
+   "id": 135,
+   "name": "POND PIXELS",
+   "url": "https://dock-or-crash.pages.dev/ep85/",
+   "author": "ちょびっツ",
+   "source": "https://x.com/Chobits_____/status/2132736207142711483",
+   "genre": "puzzle",
+   "genre_name": "益智解谜"
+  },
+  {
+   "id": 136,
+   "name": "POND WORDS",
+   "url": "https://dock-or-crash.pages.dev/ep83/",
+   "author": "ちょびっツ",
+   "source": "https://x.com/Chobits_____/status/2132727221102227473",
+   "genre": "puzzle",
+   "genre_name": "益智解谜"
+  },
+  {
+   "id": 137,
+   "name": "REWIND",
+   "url": "https://playrewind.pages.dev/",
+   "author": "Divyansh",
+   "source": "https://x.com/wtfdivyanshh/status/2132733203756830975",
+   "genre": "puzzle",
+   "genre_name": "益智解谜"
+  },
+  {
+   "id": 138,
+   "name": "OpenShanshui",
+   "url": "https://flowith-ai.github.io/OpenShanshui/examples/web/",
+   "author": "Derek Nee（flowith）",
+   "source": "https://github.com/flowith-ai/OpenShanshui",
+   "genre": "creative",
+   "genre_name": "创意实验"
+  },
+  {
+   "id": 139,
+   "name": "4KB Animation",
+   "url": "https://demobench.janekm.com",
+   "author": "Creator unlisted",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "creative",
+   "genre_name": "创意实验"
+  },
+  {
+   "id": 140,
+   "name": "Wind Through 40,000 Leaves",
+   "url": "https://github.com/lovisdotio/living-trees",
+   "author": "lovisdotio",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "creative",
+   "genre_name": "创意实验"
+  },
+  {
+   "id": 141,
+   "name": "Moth Radio Opera",
+   "url": "https://moth-radio-night-band.fondagate65.chatgpt.site",
+   "author": "Creator unlisted",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "creative",
+   "genre_name": "创意实验"
+  },
+  {
+   "id": 142,
+   "name": "Wake Up",
+   "url": "https://spawn.co/@robot/wake-up",
+   "author": "Creator unlisted",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "creative",
+   "genre_name": "创意实验"
+  },
+  {
+   "id": 143,
+   "name": "Fireworks Painting",
+   "url": "https://fire.bbshare.cc",
+   "author": "Creator unlisted",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "creative",
+   "genre_name": "创意实验"
+  },
+  {
+   "id": 144,
+   "name": "Emberfall: The Hollow Below",
+   "url": "https://emberfall-hollow-playtest.openai.chatgpt.site",
+   "author": "Thomas Ricouard (@Dimillian)",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "story",
+   "genre_name": "叙事冒险"
+  },
+  {
+   "id": 145,
+   "name": "Vespers of the Drowned",
+   "url": "https://vespers-requiem.tokengremlin.chatgpt.site",
+   "author": "Token Gremlin",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "story",
+   "genre_name": "叙事冒险"
+  },
+  {
+   "id": 146,
+   "name": "Vesperborn",
+   "url": "https://vesperborn.vercel.app/",
+   "author": "Avid",
+   "source": "https://x.com/Av1dlive/status/2132106300284878972",
+   "genre": "action",
+   "genre_name": "动作 / 格斗"
+  },
+  {
+   "id": 147,
+   "name": "Ashen Pass",
+   "url": "https://ashenpass.com/",
+   "author": "Daniel Nguyen",
+   "source": "https://x.com/daniel_nguyenx/status/2132135005736579397",
+   "genre": "action",
+   "genre_name": "动作 / 格斗"
+  },
+  {
+   "id": 148,
+   "name": "Vesper 3D",
+   "url": "https://vesper-3d.vercel.app/",
+   "author": "tandavas",
+   "source": "https://x.com/tandavas/status/2131685855060512934",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 149,
+   "name": "Ashen Bell III",
+   "url": "https://ashen-bell-iii.tokengremlin.chatgpt.site/",
+   "author": "Token Gremlin",
+   "source": "https://x.com/TokenGremlin/status/2133285790893633568",
+   "genre": "story",
+   "genre_name": "叙事冒险"
+  },
+  {
+   "id": 150,
+   "name": "3D Rampage",
+   "url": "https://web-app-100-site.pages.dev/apps/902/",
+   "author": "アプリし者",
+   "source": "https://x.com/apurishimono/status/2132045379659264412",
+   "genre": "action",
+   "genre_name": "动作 / 格斗"
+  },
+  {
+   "id": 151,
+   "name": "HolyMolly 3D Prototype",
+   "url": "https://game.holymolly.ai/artifact/r/run_DkTLnOue3QWG/index.html?lang=en",
+   "author": "HolyMolly",
+   "source": "https://x.com/HolyMolly_AI/status/2131813199985192998",
+   "genre": "indie",
+   "genre_name": "独立游戏"
+  },
+  {
+   "id": 152,
+   "name": "Emerald Fable",
+   "url": "https://emerald-fable-f7hd.here.now/",
+   "author": "阿零",
+   "source": "https://x.com/awe0_io/status/2132098601501507747",
+   "genre": "strategy",
+   "genre_name": "策略推演"
+  },
+  {
+   "id": 153,
+   "name": "Apex Court",
+   "url": "https://apex-court.brandontroberts.chatgpt.site/",
+   "author": "Brandon Roberts",
+   "source": "https://x.com/brandontroberts/status/2131530332562149711",
+   "genre": "sports",
+   "genre_name": "体育竞技"
+  },
+  {
+   "id": 154,
+   "name": "Fortsembly",
+   "url": "https://fortsembly.com/",
+   "author": "Amiro",
+   "source": "https://x.com/Amirobtw/status/2133213653923246401",
+   "genre": "shooters",
+   "genre_name": "射击战斗"
+  },
+  {
+   "id": 155,
+   "name": "Chroma Burn",
+   "url": "https://www.astrocade.com/games/chromaburn/01M9Y1Z9NQK2FEGM5JZ9BDK5Y3",
+   "author": "Astrocade",
+   "source": "https://x.com/PlayAstrocade/status/2133262721093431310",
+   "genre": "arcade",
+   "genre_name": "街机休闲"
+  },
+  {
+   "id": 156,
+   "name": "Glass Smash",
+   "url": "https://play-glasswork-home.notf0208.chatgpt.site",
+   "author": "Creator unlisted",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "arcade",
+   "genre_name": "街机休闲"
+  },
+  {
+   "id": 157,
+   "name": "Honeydrop: Idle Pachinko",
+   "url": "https://aigameshare.com/games/honeydrop-idle-pachinko?play=1&mode=fullscreen",
+   "author": "Creator unlisted",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "life",
+   "genre_name": "生活模拟"
+  },
+  {
+   "id": 158,
+   "name": "Jamsimanyo",
+   "url": "https://tahooki.com/games/jamsimanyo/",
+   "author": "tahooki",
+   "source": "https://x.com/tahooki/status/2132721458677723490",
+   "genre": "arcade",
+   "genre_name": "街机休闲"
+  },
+  {
+   "id": 159,
+   "name": "POND FLAP",
+   "url": "https://dock-or-crash.pages.dev/ep60/",
+   "author": "ちょびっツ",
+   "source": "https://x.com/Chobits_____/status/2132561536166359538",
+   "genre": "arcade",
+   "genre_name": "街机休闲"
+  },
+  {
+   "id": 160,
+   "name": "Big Whale Hunter",
+   "url": "https://big-whale-hunter-deepline.vercel.app/",
+   "author": "Jai Toor",
+   "source": "https://x.com/jai__toor/status/2133384361437450398",
+   "genre": "life",
+   "genre_name": "生活模拟"
+  },
+  {
+   "id": 161,
+   "name": "Keyboard Skies",
+   "url": "https://kevintngo.github.io/keyboard-skies/",
+   "author": "kevintngo",
+   "source": "/game/keyboard-skies/",
+   "genre": "jump",
+   "genre_name": "跳跃平台"
+  },
+  {
+   "id": 162,
+   "name": "Flying Eaves IX.1 · River Chase",
+   "url": "https://feiyan.chuanhongli800.chatgpt.site/",
+   "author": "Jackson li",
+   "source": "https://x.com/Jackson77li/status/2132736593031311857",
+   "genre": "jump",
+   "genre_name": "跳跃平台"
+  },
+  {
+   "id": 163,
+   "name": "Rooftop Rush",
+   "url": "https://rooftop-rush-alpha.vercel.app/",
+   "author": "Fox / Building with AI",
+   "source": "https://x.com/foxnet2000/status/2132861241588900160",
+   "genre": "jump",
+   "genre_name": "跳跃平台"
+  },
+  {
+   "id": 164,
+   "name": "Tide Engine",
+   "url": "https://tideengine.vearah.com",
+   "author": "Adams",
+   "source": "https://x.com/AstriumDesign/status/2133379491368247591",
+   "genre": "jump",
+   "genre_name": "跳跃平台"
+  },
+  {
+   "id": 165,
+   "name": "Kenzu: Neon Colossus",
+   "url": "https://kenzu-neon-colossus.lambdaclass-2364.chatgpt.site/",
+   "author": "Kenzu: Shadow and Light",
+   "source": "https://x.com/gamesbyforge/status/2133327602547098037",
+   "genre": "jump",
+   "genre_name": "跳跃平台"
+  },
+  {
+   "id": 166,
+   "name": "Pond Connect Four",
+   "url": "https://dock-or-crash.pages.dev/ep94/",
+   "author": "ちょびっツ",
+   "source": "https://x.com/Chobits_____/status/2132788696428716151",
+   "genre": "table",
+   "genre_name": "桌面棋牌"
+  },
+  {
+   "id": 167,
+   "name": "Pond Reversi",
+   "url": "https://dock-or-crash.pages.dev/ep95/",
+   "author": "ちょびっツ",
+   "source": "https://x.com/Chobits_____/status/2132793955419099421",
+   "genre": "table",
+   "genre_name": "桌面棋牌"
+  },
+  {
+   "id": 168,
+   "name": "Pond Tic-Tac-Toe",
+   "url": "https://dock-or-crash.pages.dev/ep97/",
+   "author": "ちょびっツ",
+   "source": "https://x.com/Chobits_____/status/2132803244967759905",
+   "genre": "table",
+   "genre_name": "桌面棋牌"
+  },
+  {
+   "id": 169,
+   "name": "Pond Checkers",
+   "url": "https://dock-or-crash.pages.dev/ep98/",
+   "author": "ちょびっツ",
+   "source": "https://x.com/Chobits_____/status/2132807951266337100",
+   "genre": "table",
+   "genre_name": "桌面棋牌"
+  },
+  {
+   "id": 170,
+   "name": "Pond Dots and Boxes",
+   "url": "https://dock-or-crash.pages.dev/ep99/",
+   "author": "ちょびっツ",
+   "source": "https://x.com/Chobits_____/status/2132813019759722647",
+   "genre": "table",
+   "genre_name": "桌面棋牌"
+  },
+  {
+   "id": 171,
+   "name": "Stay Tuned",
+   "url": "https://kevintngo.github.io/stay-tuned/",
+   "author": "kevintngo",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "horror",
+   "genre_name": "恐怖惊悚"
+  },
+  {
+   "id": 172,
+   "name": "HOLLOW WAKE 2.0",
+   "url": "https://hollow-wake.tokengremlin.chatgpt.site/",
+   "author": "Token Gremlin",
+   "source": "https://x.com/TokenGremlin/status/2132350678731215344",
+   "genre": "horror",
+   "genre_name": "恐怖惊悚"
+  },
+  {
+   "id": 173,
+   "name": "Bohmerwald Horror Hotel",
+   "url": "https://u-zastavky-3d.artistictang8.chatgpt.site/",
+   "author": "Kryštof Kolar 🇨🇿",
+   "source": "https://x.com/SRichtung/status/2132607735321563192",
+   "genre": "horror",
+   "genre_name": "恐怖惊悚"
+  },
+  {
+   "id": 174,
+   "name": "Last Signal",
+   "url": "https://www.playdrop.ai/@olivier/last-signal",
+   "author": "Olivier Michon",
+   "source": "https://x.com/oliviermichon/status/2133416328773996893",
+   "genre": "horror",
+   "genre_name": "恐怖惊悚"
+  },
+  {
+   "id": 175,
+   "name": "Tidal Coil: Dragon Snake",
+   "url": "https://aigameshare.com/games/tidal-coil-dragon-snake-game?play=1&mode=fullscreen",
+   "author": "Creator unlisted",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "arcade",
+   "genre_name": "街机休闲"
+  },
+  {
+   "id": 176,
+   "name": "GiftDrop",
+   "url": "https://gift-drop-3nf.pages.dev",
+   "author": "Pavel Sharanda",
+   "source": "https://x.com/psharanda/status/2133217837430845886",
+   "genre": "arcade",
+   "genre_name": "街机休闲"
+  },
+  {
+   "id": 177,
+   "name": "Retro War",
+   "url": "https://arcade.ronkiehn.dev/retro-war",
+   "author": "rawn",
+   "source": "https://x.com/reallyrawn/status/2133385782601937381",
+   "genre": "shooters",
+   "genre_name": "射击战斗"
+  },
+  {
+   "id": 178,
+   "name": "Driver Larry",
+   "url": "https://driver-larry.turbolarry.chatgpt.site/",
+   "author": "realpb",
+   "source": "https://x.com/p91953100/status/2133380513222029795",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 179,
+   "name": "Moonpaws: Northern Forest",
+   "url": "https://moonpaws-northern-forest.alina3am.chatgpt.site",
+   "author": "alina3am",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "story",
+   "genre_name": "叙事冒险"
+  },
+  {
+   "id": 180,
+   "name": "Cloud Crown Valley",
+   "url": "https://ygg.lanshuagent.com",
+   "author": "Creator unlisted",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "story",
+   "genre_name": "叙事冒险"
+  },
+  {
+   "id": 181,
+   "name": "El Camino de Brochero",
+   "url": "https://ezefdeil.github.io/el-camino-de-brochero/",
+   "author": "Eze Fdeil 💡",
+   "source": "/game/brochero/",
+   "genre": "story",
+   "genre_name": "叙事冒险"
+  },
+  {
+   "id": 182,
+   "name": "Robot Ring Flight",
+   "url": "https://astraboy-sky-circuit.vercel.app",
+   "author": "Creator unlisted",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "fly",
+   "genre_name": "飞行模拟"
+  },
+  {
+   "id": 183,
+   "name": "Tiger Mountain Flight",
+   "url": "https://tiger-mountain-flight.zachweezy.chatgpt.site/",
+   "author": "Zachary Wiesenthal",
+   "source": "https://x.com/zweasel_r/status/2132704273997910198",
+   "genre": "fly",
+   "genre_name": "飞行模拟"
+  },
+  {
+   "id": 184,
+   "name": "Windwing",
+   "url": "https://satyaxbt.github.io/play-windwing/",
+   "author": "satyaxbt",
+   "source": "https://x.com/satyaXBT/status/2133072128232538283",
+   "genre": "fly",
+   "genre_name": "飞行模拟"
+  },
+  {
+   "id": 185,
+   "name": "Sunbreak Skate Bay",
+   "url": "https://sunbreak-skate-bay.toastydish.chatgpt.site",
+   "author": "toastydish",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "sports",
+   "genre_name": "体育竞技"
+  },
+  {
+   "id": 186,
+   "name": "Ridgeline",
+   "url": "https://ridgeline.lol/",
+   "author": "klöss",
+   "source": "https://x.com/kloss_xyz/status/2132729783993946162",
+   "genre": "sports",
+   "genre_name": "体育竞技"
+  },
+  {
+   "id": 187,
+   "name": "Gimnasia La Plata Stadium Tour",
+   "url": "https://tribunatripera.com/estadio",
+   "author": "S૯ცค",
+   "source": "https://x.com/sebastia_me/status/2132586889399996751",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 188,
+   "name": "Rotating Pixel Porsche",
+   "url": "https://github.com/danielwh2/sprite-stacking",
+   "author": "Creator unlisted",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "creative",
+   "genre_name": "创意实验"
+  },
+  {
+   "id": 189,
+   "name": "AI Girls 3D-to-Pixel Tennis",
+   "url": "https://fanhhh1103.github.io/ai-girls-3d-to-pixel-tennis/",
+   "author": "赛博画师阿凡Evan",
+   "source": "/game/pixel-tennis/",
+   "genre": "sports",
+   "genre_name": "体育竞技"
+  },
+  {
+   "id": 190,
+   "name": "Starglade Astra",
+   "url": "https://kevintngo.github.io/starglade-astra/",
+   "author": "Kevin Ngo",
+   "source": "https://x.com/kevin_t_ngo/status/2132721218138866059",
+   "genre": "strategy",
+   "genre_name": "策略推演"
+  },
+  {
+   "id": 191,
+   "name": "Mil Hojas",
+   "url": "https://m4ndingo.github.io/games/mil-hojas/",
+   "author": "mndg",
+   "source": "https://x.com/m_ndingo/status/2133151072961138699",
+   "genre": "strategy",
+   "genre_name": "策略推演"
+  },
+  {
+   "id": 192,
+   "name": "Chronicle of Conquest",
+   "url": "https://chronicleofconquest.com/",
+   "author": "Matt Popovich",
+   "source": "https://x.com/mpopv/status/2132564316478177399",
+   "genre": "strategy",
+   "genre_name": "策略推演"
+  },
+  {
+   "id": 193,
+   "name": "Contested Order: Europe",
+   "url": "https://contested-order-europe.vercel.app/",
+   "author": "Aaron Watson 🎥",
+   "source": "https://x.com/AaronWatson59/status/2133335337782935796",
+   "genre": "strategy",
+   "genre_name": "策略推演"
+  },
+  {
+   "id": 194,
+   "name": "Pocket Mumbai",
+   "url": "https://pocketmumbai.online/",
+   "author": "Third Man",
+   "source": "https://x.com/thirdmanx/status/2132561773006033071",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 195,
+   "name": "Umeda Underground Maze",
+   "url": "https://umeda.zizly.co/",
+   "author": "スミヒロは酒飲み🍶",
+   "source": "https://x.com/sumihiro/status/2132627814503661784",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 196,
+   "name": "HUNDRED",
+   "url": "https://dock-or-crash.pages.dev/ep100/",
+   "author": "ちょびっツ",
+   "source": "https://x.com/Chobits_____/status/2132817833159712851",
+   "genre": "social",
+   "genre_name": "社交互动"
+  },
+  {
+   "id": 197,
+   "name": "Kriosity · Seven Mini Games",
+   "url": "https://games.kriosity.in",
+   "author": "Mist🌿",
+   "source": "https://x.com/shivadhali1/status/2132860974646657415",
+   "genre": "social",
+   "genre_name": "社交互动"
+  },
+  {
+   "id": 198,
+   "name": "Atlas",
+   "url": "https://atlas-by-talkaboutdesign.designhunt.chatgpt.site/",
+   "author": "Max",
+   "source": "https://x.com/talkaboutdesign/status/2132988563956408321",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 199,
+   "name": "Rick and Morty",
+   "url": "https://rick-and-morty-game-ten.vercel.app/",
+   "author": "konstantinpaulus",
+   "source": "https://x.com/konstipaulus/status/2133218342785720624",
+   "genre": "story",
+   "genre_name": "叙事冒险"
+  },
+  {
+   "id": 200,
+   "name": "Snow Castle",
+   "url": "https://eliz-ice-kingdom-northstar.sparklingnashi64.chatgpt.site/",
+   "author": "Crypto Kit",
+   "source": "https://x.com/KittaKitka/status/2133246837834281128",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 201,
+   "name": "Christmas Adventure",
+   "url": "https://teachermadeapps.pages.dev/games/christmas-adventure/",
+   "author": "Vik K",
+   "source": "https://x.com/pyzoman1/status/2133367137594909046",
+   "genre": "social",
+   "genre_name": "社交互动"
+  },
+  {
+   "id": 202,
+   "name": "Retro Arcade Cards",
+   "url": "https://truco-argentino-pampa-arcade.firt.chatgpt.site",
+   "author": "Creator unlisted",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "table",
+   "genre_name": "桌面棋牌"
+  },
+  {
+   "id": 203,
+   "name": "Pirate Ship Battle",
+   "url": "https://blacktide.ododo1981.chatgpt.site",
+   "author": "Creator unlisted",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "fly",
+   "genre_name": "飞行模拟"
+  },
+  {
+   "id": 204,
+   "name": "Downtown Stunts",
+   "url": "https://name-downtown-stunts.finance501456.chatgpt.site",
+   "author": "ImagineArt_X",
+   "source": "https://x.com/ImagineArt_X/status/2131581983147048972",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 205,
+   "name": "Riff Riot",
+   "url": "https://riff-riot-iota.vercel.app/",
+   "author": "Donsie",
+   "source": "https://x.com/The_Donsie/status/2132741053513908643",
+   "genre": "creative",
+   "genre_name": "创意实验"
+  },
+  {
+   "id": 206,
+   "name": "The Toy Court",
+   "url": "https://the-toy-court.pageofzk.chatgpt.site/",
+   "author": "KevinZeka",
+   "source": "https://x.com/zekagaga/status/2132741587918864770",
+   "genre": "social",
+   "genre_name": "社交互动"
+  },
+  {
+   "id": 207,
+   "name": "Midtown Mayhem",
+   "url": "https://ryft.fun/games/mug9nw-midtown-mayhem",
+   "author": "Nomad",
+   "source": "https://x.com/wilhelmsenchris/status/2132740967782293904",
+   "genre": "action",
+   "genre_name": "动作 / 格斗"
+  },
+  {
+   "id": 208,
+   "name": "Sea Worthy",
+   "url": "https://sea-worthy-marina.moistjewel16.chatgpt.site/",
+   "author": "Mike Pellehgreenoh",
+   "source": "https://x.com/Django445/status/2132559300065157348",
+   "genre": "sports",
+   "genre_name": "体育竞技"
+  },
+  {
+   "id": 209,
+   "name": "Çanakkale 1915: Son Telgraf",
+   "url": "https://canakkale-1915-son-telgraf.alibeyyoutube.chatgpt.site/",
+   "author": "Futbol",
+   "source": "https://x.com/oynucaztv/status/2132722991788081363",
+   "genre": "story",
+   "genre_name": "叙事冒险"
+  },
+  {
+   "id": 210,
+   "name": "OVERSLOP",
+   "url": "https://overslop.nathanschroeder.dev/",
+   "author": "Nathan Schroeder",
+   "source": "https://x.com/nater02/status/2132513214852456497",
+   "genre": "shooters",
+   "genre_name": "射击战斗"
+  },
+  {
+   "id": 211,
+   "name": "Paper Atlas",
+   "url": "https://paper-atlas-a-letter-home.andrewwaterworth366.chatgpt.site/",
+   "author": "audioandy",
+   "source": "https://x.com/ajwaterworth/status/2132618176521277714",
+   "genre": "creative",
+   "genre_name": "创意实验"
+  },
+  {
+   "id": 212,
+   "name": "SILK & CHROME",
+   "url": "https://silk-and-chrome.auburnclay16.chatgpt.site/",
+   "author": "Carlos Corrales",
+   "source": "https://x.com/_ccorrales_/status/2132575095511982554",
+   "genre": "action",
+   "genre_name": "动作 / 格斗"
+  },
+  {
+   "id": 213,
+   "name": "Loop Park",
+   "url": "https://nikhilramesh.org/loop-park/",
+   "author": "Nikhil Ramesh",
+   "source": "https://x.com/nikutopian/status/2132569812887089484",
+   "genre": "social",
+   "genre_name": "社交互动"
+  },
+  {
+   "id": 214,
+   "name": "Tidebound: Sunshard Isles",
+   "url": "https://tidebound-sunshard-isles.tweedychaff128.chatgpt.site/",
+   "author": "Ark",
+   "source": "https://x.com/quimedesu/status/2132548653008953793",
+   "genre": "jump",
+   "genre_name": "跳跃平台"
+  },
+  {
+   "id": 215,
+   "name": "POND BRIDGE",
+   "url": "https://dock-or-crash.pages.dev/ep72/",
+   "author": "ちょびっツ",
+   "source": "https://x.com/Chobits_____/status/2132655117619118466",
+   "genre": "puzzle",
+   "genre_name": "益智解谜"
+  },
+  {
+   "id": 216,
+   "name": "Mandato",
+   "url": "https://mandato.g4oscloud.com/?jornada=b",
+   "author": "Joao Vitor",
+   "source": "https://x.com/joaovitor2763/status/2132619805899297096",
+   "genre": "life",
+   "genre_name": "生活模拟"
+  },
+  {
+   "id": 217,
+   "name": "Yuanhai · Ocean Voyage",
+   "url": "https://yuanghai-ocean-voyage.curvedfolio19.chatgpt.site/",
+   "author": "joey",
+   "source": "https://x.com/tiantangmunaiyi/status/2132664955388240208",
+   "genre": "fly",
+   "genre_name": "飞行模拟"
+  },
+  {
+   "id": 218,
+   "name": "The Arcade",
+   "url": "https://arcade.dude.work/",
+   "author": "The Dude",
+   "source": "https://x.com/TheDudee/status/2132712461342322877",
+   "genre": "social",
+   "genre_name": "社交互动"
+  },
+  {
+   "id": 219,
+   "name": "Old Town in Southern China After Rain",
+   "url": "https://fanhhh1103.github.io/rainy-chinese-alley-3d/",
+   "author": "赛博画师阿凡Evan",
+   "source": "https://x.com/evanpunk2077/status/2132675010368061453",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 220,
+   "name": "Pinevale Alpine Railway",
+   "url": "https://pinevale-alpine-railway.richard-mart-0470.chatgpt.site/",
+   "author": "饮冰室书童",
+   "source": "https://x.com/alanzwxie/status/2132674059494367310",
+   "genre": "life",
+   "genre_name": "生活模拟"
+  },
+  {
+   "id": 221,
+   "name": "Nintendo Space World 1996",
+   "url": "https://spaceworld.homerow.club/",
+   "author": "Miami Slice",
+   "source": "https://x.com/miamislice/status/2132655944488378419",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 222,
+   "name": "House of the Ninth Bell",
+   "url": "https://house-of-the-ninth-bell.yashasvi-0427.chatgpt.site/",
+   "author": "Yashasvi Singh",
+   "source": "https://x.com/testingitalll/status/2132603552317276164",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 223,
+   "name": "TT Roadster 8N",
+   "url": "https://tt-roadster-8n-3d.fine-elk-8486.chatgpt.site/",
+   "author": "Hugo Sáez 👨‍💻",
+   "source": "https://x.com/hu9osaez/status/2132587904744513577",
+   "genre": "creative",
+   "genre_name": "创意实验"
+  },
+  {
+   "id": 224,
+   "name": "Lumen Basin",
+   "url": "https://lumen-basin-3d-n7q.workspace-553057.chatgpt.site/",
+   "author": "FS方式",
+   "source": "https://x.com/tQAFj8Dlwj2HUxt/status/2132656339700879646",
+   "genre": "creative",
+   "genre_name": "创意实验"
+  },
+  {
+   "id": 225,
+   "name": "Apartment 20",
+   "url": "https://apartment20.determinedaria8.chatgpt.site/",
+   "author": "Alexandre Morgand",
+   "source": "https://x.com/Almorgand/status/2132551121755643947",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 226,
+   "name": "Siwang Island · Four Shores",
+   "url": "https://gicp.fun/s/zpw1jz/",
+   "author": "JoJo",
+   "source": "https://x.com/jojo76156103/status/2132845039063810552",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 227,
+   "name": "Online Tennis",
+   "url": "https://tennis.adorable.run",
+   "author": "Benjamin Dobler",
+   "source": "https://x.com/richapps/status/2132857642292846882",
+   "genre": "sports",
+   "genre_name": "体育竞技"
+  },
+  {
+   "id": 228,
+   "name": "Finn",
+   "url": "https://www.samaote.com/game/finn/",
+   "author": "Sam Aoteman",
+   "source": "https://x.com/samaote/status/2132839960680300790",
+   "genre": "story",
+   "genre_name": "叙事冒险"
+  },
+  {
+   "id": 229,
+   "name": "FireSilicon Mech",
+   "url": "https://super.firesilicon.com/arena",
+   "author": "Moss",
+   "source": "https://x.com/pv_moss/status/2132845747204956620",
+   "genre": "action",
+   "genre_name": "动作 / 格斗"
+  },
+  {
+   "id": 230,
+   "name": "Pond Gomoku",
+   "url": "https://dock-or-crash.pages.dev/ep96/",
+   "author": "ちょびっツ",
+   "source": "https://x.com/Chobits_____/status/2132798309442146535",
+   "genre": "table",
+   "genre_name": "桌面棋牌"
+  },
+  {
+   "id": 231,
+   "name": "16 Worlds · Elimination",
+   "url": "https://opengame.io/g/zunpkg3h46?c=12f77e",
+   "author": "Miguel (Meticulai)",
+   "source": "https://x.com/MeticulAi/status/2132852738375688354",
+   "genre": "horror",
+   "genre_name": "恐怖惊悚"
+  },
+  {
+   "id": 232,
+   "name": "Dark Agents",
+   "url": "https://playdarkagents.com/",
+   "author": "Oblomovius",
+   "source": "https://x.com/oblomovius/status/2132840910622978521",
+   "genre": "puzzle",
+   "genre_name": "益智解谜"
+  },
+  {
+   "id": 233,
+   "name": "Pond Crossword",
+   "url": "https://dock-or-crash.pages.dev/ep88/",
+   "author": "ちょびっツ",
+   "source": "https://x.com/Chobits_____/status/2132753568805630362",
+   "genre": "puzzle",
+   "genre_name": "益智解谜"
+  },
+  {
+   "id": 234,
+   "name": "Pond Memory",
+   "url": "https://dock-or-crash.pages.dev/ep89/",
+   "author": "ちょびっツ",
+   "source": "https://x.com/Chobits_____/status/2132758916643934415",
+   "genre": "puzzle",
+   "genre_name": "益智解谜"
+  },
+  {
+   "id": 235,
+   "name": "Pond Sliding",
+   "url": "https://dock-or-crash.pages.dev/ep91/",
+   "author": "ちょびっツ",
+   "source": "https://x.com/Chobits_____/status/2132770182372483133",
+   "genre": "puzzle",
+   "genre_name": "益智解谜"
+  },
+  {
+   "id": 236,
+   "name": "Pond Word Search",
+   "url": "https://dock-or-crash.pages.dev/ep92/",
+   "author": "ちょびっツ",
+   "source": "https://x.com/Chobits_____/status/2132778273168101457",
+   "genre": "puzzle",
+   "genre_name": "益智解谜"
+  },
+  {
+   "id": 237,
+   "name": "Pond Hangman",
+   "url": "https://dock-or-crash.pages.dev/ep93/",
+   "author": "ちょびっツ",
+   "source": "https://x.com/Chobits_____/status/2132783174141001845",
+   "genre": "puzzle",
+   "genre_name": "益智解谜"
+  },
+  {
+   "id": 238,
+   "name": "Zombie Fire Lane",
+   "url": "https://zombiefirelane.com",
+   "author": "Dylan Cole",
+   "source": "https://x.com/dyn_cole/status/2133206241702805927",
+   "genre": "shooters",
+   "genre_name": "射击战斗"
+  },
+  {
+   "id": 239,
+   "name": "Cold Signal",
+   "url": "https://x3js.com/creations/cold-signal",
+   "author": "mert",
+   "source": "https://x.com/jamir_io/status/2133219275695366316",
+   "genre": "shooters",
+   "genre_name": "射击战斗"
+  },
+  {
+   "id": 240,
+   "name": "Liveblocks Multiplayer Transport",
+   "url": "https://liveblocks.io/examples/transport-game/nextjs-transport-game/preview?dub_id=0LbQPgV32izFpeC0",
+   "author": "Chris Nicholas",
+   "source": "https://x.com/ctnicholasdev/status/2133212898059301289",
+   "genre": "social",
+   "genre_name": "社交互动"
+  },
+  {
+   "id": 241,
+   "name": "Inhabitats",
+   "url": "https://inhabitats.solo.engineer/",
+   "author": "Solo Engineer",
+   "source": "https://x.com/_solo_engineer/status/2133217469452235166",
+   "genre": "life",
+   "genre_name": "生活模拟"
+  },
+  {
+   "id": 242,
+   "name": "Sunbreak",
+   "url": "https://sunbreak.reinvent-labs.com/",
+   "author": "Lyren_o",
+   "source": "https://x.com/0xAIlabs/status/2133151904012091895",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 243,
+   "name": "Age of Vibe Coders / Earthworks RTS",
+   "url": "https://linuskon.github.io/earthworks-rts/",
+   "author": "Linus Konetschnig",
+   "source": "https://x.com/Linus_K_AI/status/2132961487602040982",
+   "genre": "strategy",
+   "genre_name": "策略推演"
+  },
+  {
+   "id": 244,
+   "name": "Aftertide",
+   "url": "https://aftertide.chuanhongli800.chatgpt.site",
+   "author": "Jackson li",
+   "source": "https://x.com/Jackson77li/status/2133094635354640620",
+   "genre": "fly",
+   "genre_name": "飞行模拟"
+  },
+  {
+   "id": 245,
+   "name": "Monsoon",
+   "url": "https://monsoon.quickcric.online/",
+   "author": "Do Bhai, Ek Sawaal",
+   "source": "https://x.com/DoBhaiEkSawaal/status/2133168657773760639",
+   "genre": "creative",
+   "genre_name": "创意实验"
+  },
+  {
+   "id": 246,
+   "name": "Puff Hop",
+   "url": "https://games.aretebase.com/puffhop/",
+   "author": "Nitin",
+   "source": "https://x.com/nitininit/status/2133378295714717806",
+   "genre": "jump",
+   "genre_name": "跳跃平台"
+  },
+  {
+   "id": 247,
+   "name": "Eat Everything",
+   "url": "https://eat-everything-two.vercel.app/",
+   "author": "Anas Lakhani",
+   "source": "https://x.com/anaslakhanidev/status/2133368061239648422",
+   "genre": "arcade",
+   "genre_name": "街机休闲"
+  },
+  {
+   "id": 248,
+   "name": "Powderhound",
+   "url": "https://powderhound.radiantbay2.chatgpt.site",
+   "author": "Ege",
+   "source": "https://x.com/egeberkina/status/2133264343282413905",
+   "genre": "sports",
+   "genre_name": "体育竞技"
+  },
+  {
+   "id": 249,
+   "name": "Pengcheng Fuxian Lu · Mobile",
+   "url": "https://shenzhen-shanhai.juicyfox8.chatgpt.site",
+   "author": "Kernel",
+   "source": "https://x.com/KernelAILab/status/2133398898861339094",
+   "genre": "story",
+   "genre_name": "叙事冒险"
+  },
+  {
+   "id": 250,
+   "name": "Mermaid Lagoon · Astrocade",
+   "url": "https://www.astrocade.com/games/mermaid-lagoon/01MA0AAR5F1BPJF158K6EKBQ9A",
+   "author": "VibeCreAI",
+   "source": "https://x.com/VibeCreAI/status/2133417333011911070",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 251,
+   "name": "Purrsuit",
+   "url": "https://purrsuit.danieldafoe.com",
+   "author": "Daniel R. Dafoe",
+   "source": "https://x.com/danieldafoe/status/2133366305134940610",
+   "genre": "arcade",
+   "genre_name": "街机休闲"
+  },
+  {
+   "id": 252,
+   "name": "Tokyo Subway Simulator",
+   "url": "https://tokyo-subway-sim-13r.virtualreality602693.chatgpt.site/",
+   "author": "Nameiseuforico",
+   "source": "https://x.com/Nameiseuforico/status/2131607966805823801",
+   "genre": "life",
+   "genre_name": "生活模拟"
+  },
+  {
+   "id": 253,
+   "name": "Breakwater",
+   "url": "https://rezait00.github.io/breakwater/",
+   "author": "RezAIT00",
+   "source": "https://x.com/RezAIT00/status/2131490871396663501",
+   "genre": "fly",
+   "genre_name": "飞行模拟"
+  },
+  {
+   "id": 254,
+   "name": "Guizang Isle",
+   "url": "https://guizang-isle.op7418.chatgpt.site/",
+   "author": "歸藏 (Guizang)",
+   "source": "https://x.com/op7418/status/2131590027503436112",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 255,
+   "name": "Jeep Pass",
+   "url": "https://starknightt.github.io/jeep-pass/",
+   "author": "Prasenjit",
+   "source": "https://x.com/prasenx/status/2131745326801498354",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 256,
+   "name": "Pocket Atlas",
+   "url": "https://pocketatlas.vercel.app/",
+   "author": "yorkeccak",
+   "source": "https://x.com/yorkeccak/status/2131731409853370508",
+   "genre": "sports",
+   "genre_name": "体育竞技"
+  },
+  {
+   "id": 257,
+   "name": "Pocket QB · Web Edition",
+   "url": "https://pocket-qb-game.weathered-boat-4f14.workers.dev/",
+   "author": "alexbbritton22",
+   "source": "https://x.com/alexbbritton22/status/2131802898938102259",
+   "genre": "sports",
+   "genre_name": "体育竞技"
+  },
+  {
+   "id": 258,
+   "name": "Skybreak",
+   "url": "https://millzach.github.io/skybreak/",
+   "author": "ZryMiller",
+   "source": "https://x.com/ZryMiller/status/2131918853018144772",
+   "genre": "indie",
+   "genre_name": "独立游戏"
+  },
+  {
+   "id": 259,
+   "name": "SKYRIFT: Sky City Racing",
+   "url": "https://www.astrocade.com/s/KcKHjOFiUR",
+   "author": "canadiangamer123",
+   "source": "https://x.com/PlayAstrocade/status/2131795096723206491",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 260,
+   "name": "Startup Kid",
+   "url": "https://startupkid.space.fast/",
+   "author": "Dave Martin",
+   "source": "https://x.com/itsdavemartin/status/2131731302869336080",
+   "genre": "life",
+   "genre_name": "生活模拟"
+  },
+  {
+   "id": 261,
+   "name": "Caldera Quay",
+   "url": "https://caldera-quay.tokyoaivisuals.club/",
+   "author": "KanaWorks_AI",
+   "source": "https://x.com/KanaWorks_AI/status/2131642861619917060",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 262,
+   "name": "SKYRIFT",
+   "url": "https://skyrift.lucian-sw-kim.chatgpt.site/",
+   "author": "lucian__03",
+   "source": "https://x.com/lucian__03/status/2131674140650426604",
+   "genre": "indie",
+   "genre_name": "独立游戏"
+  },
+  {
+   "id": 263,
+   "name": "BREAK",
+   "url": "https://action-3d.cheekygleam4096.chatgpt.site/",
+   "author": "ice_n_game",
+   "source": "https://x.com/ice_n_game/status/2131776728871887106",
+   "genre": "action",
+   "genre_name": "动作 / 格斗"
+  },
+  {
+   "id": 264,
+   "name": "SHIFTFORGE",
+   "url": "https://mechabot.pplx.app/",
+   "author": "Aravind Srinivas",
+   "source": "https://x.com/AravSrinivas/status/2131850007171244512",
+   "genre": "action",
+   "genre_name": "动作 / 格斗"
+  },
+  {
+   "id": 265,
+   "name": "Sora · Dream Flight",
+   "url": "https://sora.fayazahmed.com/",
+   "author": "fayazara",
+   "source": "https://x.com/fayazara/status/2131825089796825113",
+   "genre": "fly",
+   "genre_name": "飞行模拟"
+  },
+  {
+   "id": 266,
+   "name": "Breakwater: Skyfall",
+   "url": "https://breakwater-zakc58.rive.to/",
+   "author": "Guido Rosso",
+   "source": "https://x.com/guidorosso/status/2131833286834245657",
+   "genre": "indie",
+   "genre_name": "独立游戏"
+  },
+  {
+   "id": 267,
+   "name": "Starfall Vale",
+   "url": "https://patch.gg/rehan/starfall-vale",
+   "author": "rehan_shei",
+   "source": "https://x.com/rehan_shei/status/2131525096200437919",
+   "genre": "story",
+   "genre_name": "叙事冒险"
+  },
+  {
+   "id": 268,
+   "name": "Back Door",
+   "url": "https://www.spawn.co/@25th/back-door/play",
+   "author": "25THPRMR",
+   "source": "https://x.com/25THPRMR/status/2131526072986460421",
+   "genre": "indie",
+   "genre_name": "独立游戏"
+  },
+  {
+   "id": 269,
+   "name": "Afterburn · Rocket Racing",
+   "url": "https://afterburn-racing.vercel.app/",
+   "author": "akshdeeps_001",
+   "source": "https://x.com/akshdeeps_001/status/2131787642203451597",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 270,
+   "name": "CRASHOUT",
+   "url": "https://spawn.co/@ministryovtrvth/crashout",
+   "author": "MinistryOvTrvth",
+   "source": "https://x.com/MinistryOvTrvth/status/2131900230790775258",
+   "genre": "indie",
+   "genre_name": "独立游戏"
+  },
+  {
+   "id": 271,
+   "name": "Microduck Goal",
+   "url": "https://microduck-goal.vercel.app/",
+   "author": "galaad_neau",
+   "source": "https://x.com/galaad_neau/status/2131606732275073333",
+   "genre": "sports",
+   "genre_name": "体育竞技"
+  },
+  {
+   "id": 272,
+   "name": "Koharu Village",
+   "url": "https://playkoharu.online/",
+   "author": "Paarangat",
+   "source": "https://x.com/jimohuoshan/status/2131635897103970778",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 273,
+   "name": "EasyGolf 3D",
+   "url": "https://www.easygolf3d.com/",
+   "author": "teovito",
+   "source": "https://x.com/teovito/status/2131663447129829818",
+   "genre": "sports",
+   "genre_name": "体育竞技"
+  },
+  {
+   "id": 274,
+   "name": "Patrol: Autumn Flight",
+   "url": "https://patrol-autumn-flight.pages.dev/",
+   "author": "dragono64v",
+   "source": "https://x.com/dragono64v/status/2131658169990746173",
+   "genre": "fly",
+   "genre_name": "飞行模拟"
+  },
+  {
+   "id": 275,
+   "name": "Unleash the Avatar",
+   "url": "https://unleash-the-avatar.vm3.chatgpt.site/",
+   "author": "Varun Mayya",
+   "source": "https://x.com/waiting4_asi/status/2131851833543180320",
+   "genre": "action",
+   "genre_name": "动作 / 格斗"
+  },
+  {
+   "id": 276,
+   "name": "Afterlight and Torii",
+   "url": "https://afterlight-and-torii.jack07240618.chatgpt.site/",
+   "author": "jackQwe0724",
+   "source": "https://x.com/jackQwe0724/status/2131800456435552457",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 277,
+   "name": "The Silent Ward",
+   "url": "https://silent-ward-404.ryofuu333.chatgpt.site/",
+   "author": "rrr1250962",
+   "source": "https://x.com/rrr1250962/status/2131775608896336001",
+   "genre": "horror",
+   "genre_name": "恐怖惊悚"
+  },
+  {
+   "id": 278,
+   "name": "Wildrush Bahia Sol",
+   "url": "https://wildrush-bahia-sol.peachy-dune-2958.chatgpt.site/",
+   "author": "SinaninhoPawmi",
+   "source": "https://x.com/SinaninhoPawmi/status/2131781946824888367",
+   "genre": "indie",
+   "genre_name": "独立游戏"
+  },
+  {
+   "id": 279,
+   "name": "Astra 6.3 3D Worlds",
+   "url": "https://astra63-3d-worlds.midori-tatsuta.workers.dev/",
+   "author": "Midori Tatsuta",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 280,
+   "name": "Bellmore",
+   "url": "https://games.tslop.org/bellmore/",
+   "author": "Theo",
+   "source": "https://x.com/jev_chat/status/2131549854115811765",
+   "genre": "indie",
+   "genre_name": "独立游戏"
+  },
+  {
+   "id": 281,
+   "name": "Breakwater: The Pelagos Campaign",
+   "url": "https://breakwater-campaign.jay-2fd.workers.dev/",
+   "author": "jay-2fd",
+   "source": "https://x.com/jev_chat/status/2131549854115811765",
+   "genre": "strategy",
+   "genre_name": "策略推演"
+  },
+  {
+   "id": 282,
+   "name": "Dino Run",
+   "url": "https://cllassroom.app/",
+   "author": "anatoli_o",
+   "source": "https://x.com/anatoli_o/status/2131902565675884678",
+   "genre": "arcade",
+   "genre_name": "街机休闲"
+  },
+  {
+   "id": 283,
+   "name": "FROSTLINE",
+   "url": "https://ai-game-king-98.rocky-star-8859.chatgpt.site/frost.html",
+   "author": "AI游戏大王",
+   "source": "https://x.com/BystAnd3rs/status/2131771316634046948",
+   "genre": "sports",
+   "genre_name": "体育竞技"
+  },
+  {
+   "id": 284,
+   "name": "Kuroshio Grand Tank",
+   "url": "https://kuroshio-aquarium.midori-tatsuta.workers.dev/",
+   "author": "midori_tatsuta",
+   "source": "https://x.com/jev_chat/status/2131549854115811765",
+   "genre": "life",
+   "genre_name": "生活模拟"
+  },
+  {
+   "id": 285,
+   "name": "RIFTCROWN",
+   "url": "https://ai-game-king-98.rocky-star-8859.chatgpt.site/crowns.html",
+   "author": "AI游戏大王",
+   "source": "https://x.com/BystAnd3rs/status/2131771316634046948",
+   "genre": "indie",
+   "genre_name": "独立游戏"
+  },
+  {
+   "id": 286,
+   "name": "SlopQWOP",
+   "url": "https://games.tslop.org/slopqwop/",
+   "author": "Theo",
+   "source": "https://x.com/jev_chat/status/2131549854115811765",
+   "genre": "sports",
+   "genre_name": "体育竞技"
+  },
+  {
+   "id": 287,
+   "name": "SUNBREAK",
+   "url": "https://ai-game-king-98.rocky-star-8859.chatgpt.site/sunbreak.html",
+   "author": "AI游戏大王",
+   "source": "https://x.com/BystAnd3rs/status/2131771316634046948",
+   "genre": "indie",
+   "genre_name": "独立游戏"
+  },
+  {
+   "id": 288,
+   "name": "Sunbreak Ultra",
+   "url": "https://sunbreak-arcade.jay-2fd.workers.dev/ultra/",
+   "author": "jay-2fd",
+   "source": "https://x.com/jev_chat/status/2131549854115811765",
+   "genre": "indie",
+   "genre_name": "独立游戏"
+  },
+  {
+   "id": 289,
+   "name": "Sunwake",
+   "url": "https://sunwake.sixfingerpunch.com/",
+   "author": "Richard Davey",
+   "source": "https://x.com/jev_chat/status/2131549854115811765",
+   "genre": "indie",
+   "genre_name": "独立游戏"
+  },
+  {
+   "id": 290,
+   "name": "Throne of Cinders",
+   "url": "https://ai-game-king-98.rocky-star-8859.chatgpt.site/throne.html",
+   "author": "AI游戏大王",
+   "source": "https://x.com/BystAnd3rs/status/2131771316634046948",
+   "genre": "story",
+   "genre_name": "叙事冒险"
+  },
+  {
+   "id": 291,
+   "name": "Uno com Escada",
+   "url": "https://viktorkav.com.br/apoio/uno-com-escada/fable/",
+   "author": "ViktorKav",
+   "source": "https://x.com/ViktorKav/status/2122647483281015155",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 292,
+   "name": "Sword Across the Stars",
+   "url": "https://ai-game-king-98.rocky-star-8859.chatgpt.site/xinghe.html",
+   "author": "AI游戏大王",
+   "source": "https://x.com/BystAnd3rs/status/2131771316634046948",
+   "genre": "story",
+   "genre_name": "叙事冒险"
+  },
+  {
+   "id": 293,
+   "name": "Hug Garden",
+   "url": "https://ai-game-king-98.rocky-star-8859.chatgpt.site/garden.html",
+   "author": "AI游戏大王",
+   "source": "https://x.com/BystAnd3rs/status/2131771316634046948",
+   "genre": "life",
+   "genre_name": "生活模拟"
+  },
+  {
+   "id": 294,
+   "name": "Storm Passage, a Boat Game in a Storm",
+   "url": "https://storm-passage.pages.dev",
+   "author": "goldtooth.exe",
+   "source": "https://x.com/0xGoldTooth/status/2132183321002029304",
+   "genre": "fly",
+   "genre_name": "飞行模拟"
+  },
+  {
+   "id": 295,
+   "name": "Spider-Man Game in the Spider-Verse Style",
+   "url": "https://swingverse.app",
+   "author": "Jake Fitzgerald",
+   "source": "https://x.com/earthtojake/status/2131870709098107222",
+   "genre": "action",
+   "genre_name": "动作 / 格斗"
+  },
+  {
+   "id": 296,
+   "name": "Retraites Géantes, a Satirical Pension Game",
+   "url": "https://vincentflibustier.com/retraitesgeantes/",
+   "author": "Vincent Flibustier 👽",
+   "source": "https://x.com/vinceflibustier/status/2132208081438163182",
+   "genre": "indie",
+   "genre_name": "独立游戏"
+  },
+  {
+   "id": 297,
+   "name": "Aegis, an Iron Man-Style 3D Game",
+   "url": "https://aegis.mnimiy.com/",
+   "author": "Mnimiy",
+   "source": "https://x.com/Mnilax/status/2132578313331941823",
+   "genre": "action",
+   "genre_name": "动作 / 格斗"
+  },
+  {
+   "id": 298,
+   "name": "Flappy syumai 3D, Made Before Bed",
+   "url": "https://flappy3d.syum.ai/",
+   "author": "syumai",
+   "source": "https://x.com/__syumai/status/2132171565714604428",
+   "genre": "arcade",
+   "genre_name": "街机休闲"
+  },
+  {
+   "id": 299,
+   "name": "High Steel, Destruction in 1928 New York",
+   "url": "https://high-steel.openai.chatgpt.site",
+   "author": "eric provencher",
+   "source": "https://x.com/pvncher/status/2132910079196426255",
+   "genre": "action",
+   "genre_name": "动作 / 格斗"
+  },
+  {
+   "id": 300,
+   "name": "Vacuum Up Akihabara, a Browser Game Demo",
+   "url": "https://akiba-vacuum.haizai-info.workers.dev/",
+   "author": "廃材🧱ʰªⁱᶻªⁱ",
+   "source": "https://x.com/haiz_ai/status/2132124044703273370",
+   "genre": "arcade",
+   "genre_name": "街机休闲"
+  },
+  {
+   "id": 301,
+   "name": "Boores, a Roguelike with Original Characters",
+   "url": "https://boos.quest/boores",
+   "author": "BOOTOSHI 👑",
+   "source": "https://x.com/KingBootoshi/status/2131933175576428966",
+   "genre": "story",
+   "genre_name": "叙事冒险"
+  },
+  {
+   "id": 302,
+   "name": "Kestrel, a Spider-Man-Style Browser Game",
+   "url": "https://kestrel-open-skies.kestrelstudios.workers.dev/",
+   "author": "Shazeb",
+   "source": "https://x.com/16_shazeb/status/2133292838419148951",
+   "genre": "action",
+   "genre_name": "动作 / 格斗"
+  },
+  {
+   "id": 303,
+   "name": "Vesper: Beyond the Reach, a Space Exploration Game",
+   "url": "https://vesper-beyond-the-reach.filipe.chatgpt.site/",
+   "author": "Filipe Almeida",
+   "source": "https://x.com/filipe_almeida/status/2131819558705262653",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 304,
+   "name": "Vector Wake, a Multiplayer Fighter Jet Game",
+   "url": "https://vector-wake.vercel.app/",
+   "author": "wyfi",
+   "source": "https://x.com/wyyfi/status/2133065937825955888",
+   "genre": "fly",
+   "genre_name": "飞行模拟"
+  },
+  {
+   "id": 305,
+   "name": "Supervillain Game with a Destructible City",
+   "url": "https://supervillain.up.railway.app/",
+   "author": "Gabe Kauffman",
+   "source": "https://x.com/Gabe_Kauffman/status/2132222678937358841",
+   "genre": "action",
+   "genre_name": "动作 / 格斗"
+  },
+  {
+   "id": 306,
+   "name": "Path of Emi, Bring Back the Stars",
+   "url": "https://path-of-emi.jmica.chatgpt.site/",
+   "author": "Jarod Mica",
+   "source": "https://x.com/Jarods_Journey/status/2133512171388850348",
+   "genre": "story",
+   "genre_name": "叙事冒险"
+  },
+  {
+   "id": 307,
+   "name": "Ki Rush: Battle for Namek, a Dragon Ball Z Side-Scroller",
+   "url": "https://kirush.netlify.app/",
+   "author": "Mysterymoses",
+   "source": "https://x.com/Mysterymoses/status/2131607225030541595",
+   "genre": "action",
+   "genre_name": "动作 / 格斗"
+  },
+  {
+   "id": 308,
+   "name": "Canton Rush, a Rainy-Night Guangzhou Runner",
+   "url": "https://canton-rush-zh.zhongzy9712.chatgpt.site/",
+   "author": "麻酱AI实验室",
+   "source": "https://x.com/zhongying14/status/2133184405212410063",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 309,
+   "name": "Black Hollow, a Werewolf Game",
+   "url": "https://black-hollow.exactscout16384.chatgpt.site/",
+   "author": "DAD",
+   "source": "https://x.com/dad_was_here/status/2133153540507844974",
+   "genre": "horror",
+   "genre_name": "恐怖惊悚"
+  },
+  {
+   "id": 310,
+   "name": "Voltitan, a Growing Electric Kaiju Game",
+   "url": "https://voltitan-arcade.kenyax.chatgpt.site/",
+   "author": "signi",
+   "source": "https://x.com/signi0x/status/2132752287269626345",
+   "genre": "action",
+   "genre_name": "动作 / 格斗"
+  },
+  {
+   "id": 311,
+   "name": "Sunset Run, a GTA-Style Game Starring the Author's Dad",
+   "url": "https://playsunsetrun.com/",
+   "author": "Divij",
+   "source": "https://x.com/divijshrivastav/status/2133567297822622093",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 312,
+   "name": "The Binding of Tpot, a Teapot Shopping Roguelike",
+   "url": "https://the-binding-of-tpot.br11k.dev/",
+   "author": "Nikolay Konovalov",
+   "source": "https://x.com/br11k_dev/status/2133420382170268034",
+   "genre": "story",
+   "genre_name": "叙事冒险"
+  },
+  {
+   "id": 313,
+   "name": "No Flat Ground, an Urban Downhill Bike Racing Sim",
+   "url": "https://split82.itch.io/no-flat-ground",
+   "author": "Jan “Split” Ilavsky",
+   "source": "https://x.com/Split82/status/2133258388536701074",
+   "genre": "sports",
+   "genre_name": "体育竞技"
+  },
+  {
+   "id": 314,
+   "name": "Fayfa Rush, a Mountain Racing Game in Saudi Arabia",
+   "url": "https://fayfa-rush.n200n.chatgpt.site",
+   "author": "نواف / Nawaf",
+   "source": "https://x.com/NawafAi_/status/2132919590774816879",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 315,
+   "name": "Hell Yeah! Knights on Bikes, a Racing Game",
+   "url": "https://playertwo.plus/game/hell-yeah-knights-on-bikes",
+   "author": "The Dude",
+   "source": "https://x.com/TheDudee/status/2132581322409538003",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 316,
+   "name": "Open-World Racing on Dubai Roads",
+   "url": "https://racing.sideprojects.fun",
+   "author": "Anurag Bhagsain",
+   "source": "https://x.com/abhagsain/status/2131659049246581024",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 317,
+   "name": "Hell Rally, a Heavy Metal Racing Game",
+   "url": "https://hellrally-by-jav.vercel.app/",
+   "author": "Jav",
+   "source": "https://x.com/javpixel_art/status/2132507591414554981",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 318,
+   "name": "Tidewall, a Speedboat Game on a Wall of Water",
+   "url": "https://bench-portal.pages.dev/games/tidewall-astra63/",
+   "author": "Alexey Fateev",
+   "source": "https://x.com/superalesha/status/2132651330653372839",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 319,
+   "name": "Nordschleife Time Attack, a Racing Simulator",
+   "url": "https://nordschleife-time-attack.davidiach.chatgpt.site/",
+   "author": "David Iach",
+   "source": "https://x.com/davidiach/status/2132185828801552811",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 320,
+   "name": "Kirino GoKart, a Browser Kart Racing Game",
+   "url": "https://gokart.kirinoloot.com/",
+   "author": "RomanXXX",
+   "source": "https://x.com/Roman88XXX/status/2133500358836019324",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 321,
+   "name": "Midnight Run, a Cyberpunk Driving Game in Bangkok",
+   "url": "https://midnigh-game.up.railway.app/",
+   "author": "seft",
+   "source": "https://x.com/seftsaint/status/2133460542237073458",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 322,
+   "name": "World in Reverse, a Bridge-Rewinding Racing Game",
+   "url": "https://bench-portal.pages.dev/games/world-in-reverse-astra63/",
+   "author": "Alexey Fateev",
+   "source": "https://x.com/superalesha/status/2132584623146447236",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 323,
+   "name": "Gridhour, a Multiplayer Open-World Racer",
+   "url": "https://gridhour.gg/?v=1",
+   "author": "aryan / 🐂",
+   "source": "https://x.com/_0xaryan/status/2131764358275604868",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 324,
+   "name": "Nordring, a Circuit Racing Game",
+   "url": "https://racer.polyworld.workers.dev/?circuit=spa",
+   "author": "Creator unlisted",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 325,
+   "name": "Aurora 5, a Vibe Coded Driving Game",
+   "url": "https://thefuturrjfhejh.github.io/aurora-atelier/?v=52",
+   "author": "Happy Albert",
+   "source": "https://x.com/SadAlbert10/status/2133508947982303716",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 326,
+   "name": "Maximum Suspension, an Off-Road Driving Game",
+   "url": "https://www.echohive.ai/experiments/maximum-suspension",
+   "author": "echo.hive",
+   "source": "https://x.com/hive_echo/status/2133152154059690020",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 327,
+   "name": "Grow Race 3D, a Highway Racing Game on Remix",
+   "url": "https://remix.gg/g/grow-race-3d",
+   "author": "abbamusa",
+   "source": "https://x.com/Ibrahim68824060/status/2133555906260406342",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 328,
+   "name": "NVDA Rush: Racing on Nvidia's Stock Chart",
+   "url": "https://nvda-rush.yonggang-ren.chatgpt.site/",
+   "author": "Sloemars",
+   "source": "https://x.com/sloemars/status/2131762020999385568",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 329,
+   "name": "Tesla Roadster 2 Racing Demo",
+   "url": "https://race.aicando.xyz/",
+   "author": "Gantrol",
+   "source": "https://x.com/gantrols/status/2132048950534582416",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 330,
+   "name": "Linha de Maré, an Arcade Racer Made on a Phone",
+   "url": "https://linha-de-mare-arcade.hycept.chatgpt.site",
+   "author": "Hyce 🇵🇹🇩🇪🇪🇺",
+   "source": "https://x.com/HyCe/status/2132043067167322511",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 331,
+   "name": "Nightline Zero Sprint, a Midnight Highway Bike Race",
+   "url": "https://nightline-zero-sprint.loyalball65.chatgpt.site",
+   "author": "Anjingheng",
+   "source": "https://x.com/jinghengAn/status/2133010329475088799",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 332,
+   "name": "Travel Pakistan, a Road Trip Game",
+   "url": "https://travelpk.qgames.app/",
+   "author": "Qaiser Mehmood",
+   "source": "https://x.com/qaisertri/status/2132971420305277041",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 333,
+   "name": "Wrally, a Costa Brava Rally Game",
+   "url": "https://wrally.vercel.app/",
+   "author": "Fran Bosquet",
+   "source": "https://x.com/frbosquet/status/2132952265174475033",
+   "genre": "racing",
+   "genre_name": "竞速驾驶"
+  },
+  {
+   "id": 334,
+   "name": "Fishing Boat Through a Night Storm",
+   "url": "https://starknightt.github.io/storm-run",
+   "author": "Prasenjit",
+   "source": "https://x.com/prasenx/status/2131815679796052441",
+   "genre": "fly",
+   "genre_name": "飞行模拟"
+  },
+  {
+   "id": 335,
+   "name": "Rubcraft, a Prettier Minecraft-Style Game",
+   "url": "https://lazyluigi.github.io/Rubcraft/",
+   "author": "Lazy Luigy",
+   "source": "https://x.com/theLazyLuigi/status/2132220618103992455",
+   "genre": "life",
+   "genre_name": "生活模拟"
+  },
+  {
+   "id": 336,
+   "name": "Tenochtitlan, an Eagle Flight Over the Aztec City",
+   "url": "https://nim442.github.io/cdmx-eagle/",
+   "author": "nim",
+   "source": "https://x.com/eminimnim/status/2132952592451829777",
+   "genre": "fly",
+   "genre_name": "飞行模拟"
+  },
+  {
+   "id": 337,
+   "name": "Smoov, a Mining Town Life Sim",
+   "url": "https://slop.cc/smoov",
+   "author": "bone",
+   "source": "https://x.com/boneGPT/status/2132173400059564392",
+   "genre": "life",
+   "genre_name": "生活模拟"
+  },
+  {
+   "id": 338,
+   "name": "Summit Valley: A Ski Resort Tycoon",
+   "url": "https://summit-valley.vercel.app/",
+   "author": "Nat Eliason",
+   "source": "https://x.com/nateliason/status/2131740942574973122",
+   "genre": "life",
+   "genre_name": "生活模拟"
+  },
+  {
+   "id": 339,
+   "name": "Flight Game with Your Phone as the Stick",
+   "url": "https://typegpu-kit-slipstream.vercel.app/",
+   "author": "Konrad Reczko",
+   "source": "https://x.com/reczko_konrad/status/2131610510432842090",
+   "genre": "fly",
+   "genre_name": "飞行模拟"
+  },
+  {
+   "id": 340,
+   "name": "Selene, a Lunar Lander Game",
+   "url": "https://games.melihkarakelle.com/selene/",
+   "author": "Melih Karakelle",
+   "source": "https://x.com/MelihKarakelle/status/2132017797848809979",
+   "genre": "fly",
+   "genre_name": "飞行模拟"
+  },
+  {
+   "id": 341,
+   "name": "A Cozy Capybara Game in a Japanese Seaside Town",
+   "url": "https://palcade.ai/worlds/21e824b0-25ac-4140-b78e-b2e0c53b3fba",
+   "author": "Justine Moore",
+   "source": "https://x.com/venturetwins/status/2133280621531365417",
+   "genre": "life",
+   "genre_name": "生活模拟"
+  },
+  {
+   "id": 342,
+   "name": "Osaka After Rain, a First-Person Night Walk",
+   "url": "https://osaka-after-rain.vercel.app",
+   "author": "Alfin",
+   "source": "https://x.com/AlfinCodes/status/2133184252644913433",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 343,
+   "name": "Far Orbit, a Browser Space Sandbox",
+   "url": "https://leolemon777.github.io/far-orbit/",
+   "author": "LeoChenX",
+   "source": "https://x.com/leo114119/status/2131633900615250043",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 344,
+   "name": "FROSTLINE 07, a Walkable Polar Spaceport",
+   "url": "https://frostline-07-polar-port.netlify.app/",
+   "author": "れんの実験メモ",
+   "source": "https://x.com/ren_gamebits/status/2133299064997556664",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 345,
+   "name": "Higashiyama at Blue Hour, a Walk Through Kyoto After Rain",
+   "url": "https://alive-einstein.github.io/higashiyama-blue-hour/",
+   "author": "Alive Einstein",
+   "source": "https://x.com/alive_einstein/status/2133567918260863244",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 346,
+   "name": "Ash in Shibuya, a Night Walk Through Tokyo",
+   "url": "https://ash-in-shibuya.vercel.app/",
+   "author": "Ash_creates",
+   "source": "https://x.com/Ash700461187134/status/2133539521224692088",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 347,
+   "name": "Fortsembly · Assembly Edition",
+   "url": "https://fortsembly.a-miro.com/",
+   "author": "Amiro",
+   "source": "https://x.com/Amirobtw/status/2132180111092769076",
+   "genre": "shooters",
+   "genre_name": "射击战斗"
+  },
+  {
+   "id": 348,
+   "name": "DeGods Multiplayer FPS in the Browser",
+   "url": "https://pastagotsauce.com",
+   "author": "Pasta",
+   "source": "https://x.com/pastagotsauce/status/2132291168033714448",
+   "genre": "shooters",
+   "genre_name": "射击战斗"
+  },
+  {
+   "id": 349,
+   "name": "SKYFRAY",
+   "url": "https://seeconever.github.io/skyfray/",
+   "author": "seeconvm",
+   "source": "/game/skyfray/",
+   "genre": "shooters",
+   "genre_name": "射击战斗"
+  },
+  {
+   "id": 350,
+   "name": "Redshift '96, a '90s-Style FPS on Mars",
+   "url": "https://app.thinklet.io/t/redshift-96-317189",
+   "author": "Christopher J. DiMarco",
+   "source": "https://x.com/chrisjdimarco/status/2131955922134253886",
+   "genre": "shooters",
+   "genre_name": "射击战斗"
+  },
+  {
+   "id": 351,
+   "name": "Sky of Iron, a Fighter and Tank Battle Game",
+   "url": "https://sky-of-iron.wallas.dev",
+   "author": "Wallas",
+   "source": "https://x.com/notwallas/status/2133067863829180924",
+   "genre": "shooters",
+   "genre_name": "射击战斗"
+  },
+  {
+   "id": 352,
+   "name": "Sunfall: Curse of the Nile, a Tomb Shooter",
+   "url": "https://sunfall-curse-of-the-nile.sholzie.chatgpt.site",
+   "author": "Sola Awodiya",
+   "source": "https://x.com/Solaawodiya/status/2133028621849952687",
+   "genre": "shooters",
+   "genre_name": "射击战斗"
+  },
+  {
+   "id": 353,
+   "name": "Kitsune: Path of Spirits, a 3D World in One HTML File",
+   "url": "https://kitsune-path-of-spirits.keenporcupine129.chatgpt.site",
+   "author": "Harukjan",
+   "source": "https://x.com/Haruk9an/status/2132259186822230108",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 354,
+   "name": "Pengcheng Fuxian Lu, a Shenzhen Xianxia Game",
+   "url": "https://lead-feels-p4pec.ship.place/",
+   "author": "Kernel",
+   "source": "https://x.com/KernelAILab/status/2133157691635941737",
+   "genre": "story",
+   "genre_name": "叙事冒险"
+  },
+  {
+   "id": 355,
+   "name": "GPT Tricky, an SSX Tricky-Style Snowboarding Game",
+   "url": "https://gpt-tricky.captions-9844.chatgpt.site",
+   "author": "Julian",
+   "source": "https://x.com/sirlifehacker/status/2132164049672757512",
+   "genre": "sports",
+   "genre_name": "体育竞技"
+  },
+  {
+   "id": 356,
+   "name": "Pocket QB, a Football Drive Game",
+   "url": "https://playpocketqb.com/",
+   "author": "Alex Britton",
+   "source": "https://x.com/alexbbritton22/status/2131802898938102259",
+   "genre": "sports",
+   "genre_name": "体育竞技"
+  },
+  {
+   "id": 357,
+   "name": "Fallline, a Downhill Mountain Bike Game",
+   "url": "https://fallline-9zo.pages.dev/",
+   "author": "BananaOfMercy",
+   "source": "https://x.com/BananaOfMercy/status/2132060849145819221",
+   "genre": "sports",
+   "genre_name": "体育竞技"
+  },
+  {
+   "id": 358,
+   "name": "Real American Football, a Brutal Madden-Style Game",
+   "url": "https://www.spawn.co/@whoami/real-american-football",
+   "author": "BT !",
+   "source": "https://x.com/gutterbt/status/2131911501330190362",
+   "genre": "sports",
+   "genre_name": "体育竞技"
+  },
+  {
+   "id": 359,
+   "name": "Powderline, a Snowboard Superpipe Game",
+   "url": "https://powderline.island-digital.net",
+   "author": "PixelMind",
+   "source": "https://x.com/pixelmind0/status/2132916065277763670",
+   "genre": "sports",
+   "genre_name": "体育竞技"
+  },
+  {
+   "id": 360,
+   "name": "Frostline, a 3D SkiFree",
+   "url": "https://frostline-ski.vercel.app/",
+   "author": "joao wenzel",
+   "source": "https://x.com/jay_wooow/status/2133003724390044132",
+   "genre": "sports",
+   "genre_name": "体育竞技"
+  },
+  {
+   "id": 361,
+   "name": "Parallax, a First-Person Parkour Game",
+   "url": "https://parallax.dannylimanseta.com/",
+   "author": "Danny Limanseta",
+   "source": "https://x.com/DannyLimanseta/status/2132134233363873956",
+   "genre": "jump",
+   "genre_name": "跳跃平台"
+  },
+  {
+   "id": 362,
+   "name": "Boba Rising Tower, a Roblox Tower Climb",
+   "url": "https://www.roblox.com/share?code=a7d3a4c8f2bf4f4d85affca93d8ea0ce&type=ExperienceDetails&stamp=1797395184721",
+   "author": "jason yeh",
+   "source": "https://x.com/jasonoliver/status/2133055020748947755",
+   "genre": "jump",
+   "genre_name": "跳跃平台"
+  },
+  {
+   "id": 363,
+   "name": "Kip, a Platformer Made for a Kid",
+   "url": "https://spawn.co/@alphawolf/kip/play",
+   "author": "AlphaWolf",
+   "source": "https://x.com/AlphaWolfPRMR/status/2132099270639579543",
+   "genre": "jump",
+   "genre_name": "跳跃平台"
+  },
+  {
+   "id": 364,
+   "name": "Siege, 10,000 Soldiers in One HTML File",
+   "url": "https://sael.net/siege",
+   "author": "Ryan Sael",
+   "source": "https://x.com/RyanSael/status/2132077682850755055",
+   "genre": "strategy",
+   "genre_name": "策略推演"
+  },
+  {
+   "id": 365,
+   "name": "Scribble Siege, a 2D War Game Where the Better Strategy Wins",
+   "url": "https://games.beginnersblog.org/",
+   "author": "Beginnersblog",
+   "source": "https://x.com/beginnersblog1/status/2133469959506551018",
+   "genre": "strategy",
+   "genre_name": "策略推演"
+  },
+  {
+   "id": 366,
+   "name": "Pixel Tank, a Tower Defense Game",
+   "url": "https://ge-mub.com/pixel-tank/",
+   "author": "himakiti",
+   "source": "https://x.com/himakiti2022/status/2132045907134947578",
+   "genre": "strategy",
+   "genre_name": "策略推演"
+  },
+  {
+   "id": 367,
+   "name": "Puzzle Rooms for the Open Game Jam",
+   "url": "https://opengame.io/g/suti97dhmt",
+   "author": "VA",
+   "source": "https://x.com/vietanhbuilds/status/2131734217952522699",
+   "genre": "puzzle",
+   "genre_name": "益智解谜"
+  },
+  {
+   "id": 368,
+   "name": "Screwball Scramble, a Digital Version of the Toy",
+   "url": "https://screwball-scramble-codex.vercel.app/",
+   "author": "Sebastian Parra",
+   "source": "https://x.com/Sebastian_Parra/status/2133014668264276474",
+   "genre": "puzzle",
+   "genre_name": "益智解谜"
+  },
+  {
+   "id": 369,
+   "name": "Anime Fighting Game, First Draft",
+   "url": "https://www.astrocade.com/s/qee5OcuxDP",
+   "author": "Alex Michael",
+   "source": "https://x.com/alexmmmmichael/status/2132511568579747850",
+   "genre": "action",
+   "genre_name": "动作 / 格斗"
+  },
+  {
+   "id": 370,
+   "name": "GU Unchained, a Fighting Game",
+   "url": "https://gu-unchained.vercel.app",
+   "author": "𝐌𝐀𝐈𝐒𝐎𝐍💀🤙",
+   "source": "https://x.com/tMAIS0N/status/2131760428476928465",
+   "genre": "action",
+   "genre_name": "动作 / 格斗"
+  },
+  {
+   "id": 371,
+   "name": "Tokyo Showcase, Built in Roblox",
+   "url": "https://www.roblox.com/games/103428066114188/Tokyo-Showcase",
+   "author": "rplz🐋",
+   "source": "https://x.com/rplzrplz/status/2131561585781174766",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 372,
+   "name": "RMS Titanic, a Walk Around the Ship",
+   "url": "https://titanic.polyworld.workers.dev/",
+   "author": "Creator unlisted",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 373,
+   "name": "Les Catalan Rooms, a Short Christmas Horror Game",
+   "url": "https://catalanrooms.cat/",
+   "author": "Arnau Font",
+   "source": "https://x.com/senyorfont/status/2132916688987586816",
+   "genre": "horror",
+   "genre_name": "恐怖惊悚"
+  },
+  {
+   "id": 374,
+   "name": "Hushwater, Riding a River Elder Through the Clouds",
+   "url": "https://hushwater.chirostudio.xyz/",
+   "author": "Chiro Visuals",
+   "source": "https://x.com/chirovisuals/status/2133286175762718731",
+   "genre": "fly",
+   "genre_name": "飞行模拟"
+  },
+  {
+   "id": 375,
+   "name": "Paper Snow in One Shot",
+   "url": "https://k2s1.github.io/paper-snow",
+   "author": "K2S",
+   "source": "https://x.com/k2sbhai/status/2131773419624796487",
+   "genre": "creative",
+   "genre_name": "创意实验"
+  },
+  {
+   "id": 376,
+   "name": "LUNE, a First-Person Dream on a SoHo Street",
+   "url": "https://dream.hello.cx/",
+   "author": "Creator unlisted",
+   "source": "https://github.com/Maynor996/awesome-gpt-6.3-astra-game",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 377,
+   "name": "Lux, a Catholic Game",
+   "url": "https://lux.refugia.download",
+   "author": "adrian",
+   "source": "https://x.com/SipsWithSerra/status/2133038078810054844",
+   "genre": "story",
+   "genre_name": "叙事冒险"
+  },
+  {
+   "id": 378,
+   "name": "Ravenlight Spire, a Small Game Made in a Day",
+   "url": "https://ravenlight-spire.terese1993.workers.dev/",
+   "author": "R.Alili",
+   "source": "https://x.com/R_alilili/status/2131698906891526265",
+   "genre": "indie",
+   "genre_name": "独立游戏"
+  },
+  {
+   "id": 379,
+   "name": "A Casual Game Made in 5 Minutes",
+   "url": "https://bespoke-hamster-ce0e77.netlify.app/",
+   "author": "Muskan Khan",
+   "source": "https://x.com/_muskan_verse/status/2131677914819334306",
+   "genre": "arcade",
+   "genre_name": "街机休闲"
+  },
+  {
+   "id": 380,
+   "name": "Mermaid Lagoon, an Underwater World on Astrocade",
+   "url": "https://www.astrocade.com/s/OcPQi6P6ly",
+   "author": "VibeCreAI",
+   "source": "https://x.com/VibeCreAI/status/2133417333011911070",
+   "genre": "worlds",
+   "genre_name": "3D 世界"
+  },
+  {
+   "id": 381,
+   "name": "Paws and Alibis, a Cat Chaos Game",
+   "url": "https://paws-and-alibis.ouyanghw.chatgpt.site",
+   "author": "阿哈在折腾",
+   "source": "https://x.com/dagehahafo/status/2131946376368214027",
+   "genre": "arcade",
+   "genre_name": "街机休闲"
+  },
+  {
+   "id": 382,
+   "name": "Iskele, a Small Web Game",
+   "url": "https://iskele.brawnyrhea8193.chatgpt.site/",
+   "author": "Nuri Can Aksu",
+   "source": "https://x.com/qyphor/status/2131887714186178762",
+   "genre": "indie",
+   "genre_name": "独立游戏"
+  },
+  {
+   "id": 383,
+   "name": "A Science Museum Game for Kids",
+   "url": "https://rika.jr-genius.jp/",
+   "author": "フランキー｜AIで学びを遊びに",
+   "source": "https://x.com/soldier12e21/status/2133524277316211072",
+   "genre": "social",
+   "genre_name": "社交互动"
+  },
+  {
+   "id": 384,
+   "name": "Velora, a Short Musical Flight Game",
+   "url": "https://velora-vol-musical.pulssart.chatgpt.site",
+   "author": "Adrien Donot",
+   "source": "https://x.com/pulssart/status/2131755294380159194",
+   "genre": "fly",
+   "genre_name": "飞行模拟"
+  },
+  {
+   "id": 385,
+   "name": "Tinybug Hotel, a Bug-Catching Game for Two",
+   "url": "https://tinybug-hotel.drybread.studio",
+   "author": "Wei Li",
+   "source": "https://x.com/lweili/status/2132800475229729253",
+   "genre": "life",
+   "genre_name": "生活模拟"
+  },
+  {
+   "id": 386,
+   "name": "Christmas Delivery, a Secret Santa Game in Makati",
+   "url": "https://alexiscollado.com/christmasdelivery",
+   "author": "alexis 🏸",
+   "source": "https://x.com/alexiscollado/status/2133437051395866870",
+   "genre": "arcade",
+   "genre_name": "街机休闲"
+  }
+ ]
+}

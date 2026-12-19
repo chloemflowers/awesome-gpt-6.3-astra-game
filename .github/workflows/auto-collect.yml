@@ -1,4 +1,4 @@
-name: Daily Collect Astra Games
+name: Daily Sync Astra Game Directory
 
 on:
   schedule:
@@ -18,12 +18,10 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Collect games
+      - name: Sync community game directory from PlayGamer
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          MAX_NEW: "25"
-          MAX_REPOS: "60"
-        run: python3 scripts/collect_games.py
+          PLAYGAMER_BASE: https://playgamer.headbop.live
+        run: python3 scripts/collect_directory.py
 
       - name: Commit and push if changed
         run: |
@@ -31,10 +29,10 @@ jobs:
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add -A
-            COUNT=$(python3 -c "import json; print(json.load(open('games/manifest.json'))['total'])")
-            git commit -m "auto: daily collect Astra games (total $COUNT)"
+            COUNT=$(python3 -c "import json; print(json.load(open('directory/directory.json'))['total'])")
+            git commit -m "auto: sync community game directory (total $COUNT links)"
             git push
-            echo "Pushed. Total games: $COUNT"
+            echo "Pushed. Total links: $COUNT"
           else
-            echo "No new games today"
+            echo "Directory unchanged today"
           fi
