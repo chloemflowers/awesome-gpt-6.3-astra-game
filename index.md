@@ -658,7 +658,7 @@ npx skills add flowith-ai/awesome-gpt-6.3-astra
 
 | 社区 | 简介 | 链接 |
 | :--- | :--- | :--- |
-| **LINUX DO** | 新的理想型社区 · Where possible begins | [https://linux.do](https://linux.do) · [GitHub 组织](https://github.com/linux-do) |
+| <img src="https://avatars.githubusercontent.com/linux-do" width="28" alt="LINUX DO"> **LINUX DO** | 新的理想型社区 · Where possible begins，佬友们在这里交流 | [https://linux.do](https://linux.do) · [GitHub 组织](https://github.com/linux-do) |
 
 ---
 
