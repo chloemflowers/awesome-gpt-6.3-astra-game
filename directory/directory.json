@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-19 17:23",
- "total": 388,
+ "updated": "2026-12-19 17:25",
+ "total": 386,
  "sources": {
   "flowith-ai/awesome-gpt-6.3-astra": 33,
   "momozi1996/awesome-gpt-6.3-astra-games": 204,
   "fengyiqicoder/awesome-gpt-6.3-astra": 229,
-  "JackChen-me/awesome-gpt-6.3-astra-games": 11
+  "JackChen-me/awesome-gpt-6.3-astra-games": 9
  },
  "entries": [
   {
@@ -3281,31 +3281,13 @@
    "id": 385
   },
   {
-   "name": "Submit it with your prompt",
-   "url": "https://agentplugins.pro/ai-games/gpt-6-3-astra/submit/",
-   "author": "",
-   "source": "",
-   "upstream": "JackChen-me",
-   "upstream_site": "agentplugins.pro",
-   "id": 386
-  },
-  {
    "name": "Underwater Infiltration Mission on Its Own Engine",
    "url": "https://agentplugins.pro/ai-games/gpt-6-3-astra/underwater-infiltration-mission/",
    "author": "",
    "source": "",
    "upstream": "JackChen-me",
    "upstream_site": "agentplugins.pro",
-   "id": 387
-  },
-  {
-   "name": "Watch all 377 on agentplugins.pro →",
-   "url": "https://agentplugins.pro/ai-games/gpt-6-3-astra/",
-   "author": "",
-   "source": "",
-   "upstream": "JackChen-me",
-   "upstream_site": "agentplugins.pro",
-   "id": 388
+   "id": 386
   }
  ]
 }
