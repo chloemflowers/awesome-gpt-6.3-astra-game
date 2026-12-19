@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19 17:05",
- "total": 386,
+ "updated": "2026-12-19 17:06",
+ "total": 412,
  "source": "https://playgamer.headbop.live/",
  "entries": [
   {
@@ -3476,6 +3476,240 @@
    "source": "https://x.com/alexiscollado/status/2133437051395866870",
    "genre": "arcade",
    "genre_name": "街机休闲"
+  },
+  {
+   "id": 387,
+   "name": "clgeometrydashscratch",
+   "url": "https://chloemflowers.github.io/awesome-gpt-6.3-astra-game/games/g001.html",
+   "author": "chipmunkgeodash-sys",
+   "source": "https://github.com/chipmunkgeodash-sys/astral-memes",
+   "genre": "awesome-repo",
+   "genre_name": "awesome-repo"
+  },
+  {
+   "id": 388,
+   "name": "Aura Farmer",
+   "url": "https://chloemflowers.github.io/awesome-gpt-6.3-astra-game/games/g002.html",
+   "author": "harshit-dixit-ai",
+   "source": "https://github.com/harshit-dixit-ai/aura-farmer-6-3",
+   "genre": "awesome-repo",
+   "genre_name": "awesome-repo"
+  },
+  {
+   "id": 389,
+   "name": "瓜体实验室",
+   "url": "https://chloemflowers.github.io/awesome-gpt-6.3-astra-game/games/g003.html",
+   "author": "Ayi1337",
+   "source": "https://github.com/Ayi1337/gpt6-astra-one-shot-games",
+   "genre": "awesome-repo",
+   "genre_name": "awesome-repo"
+  },
+  {
+   "id": 390,
+   "name": "jelajah-antariksa",
+   "url": "https://chloemflowers.github.io/awesome-gpt-6.3-astra-game/games/g006.html",
+   "author": "RafiulM",
+   "source": "https://github.com/RafiulM/gpt-6.3-astra-jelajah-antariksa",
+   "genre": "awesome-repo",
+   "genre_name": "awesome-repo"
+  },
+  {
+   "id": 391,
+   "name": "Minceraft-I-NotMine V6",
+   "url": "https://chloemflowers.github.io/awesome-gpt-6.3-astra-game/games/g008.html",
+   "author": "chipmunkgeodash-sys",
+   "source": "https://github.com/chipmunkgeodash-sys/astral-memes",
+   "genre": "awesome-repo",
+   "genre_name": "awesome-repo"
+  },
+  {
+   "id": 392,
+   "name": "北京故宫雪景水晶球",
+   "url": "https://chloemflowers.github.io/awesome-gpt-6.3-astra-game/games/g010.html",
+   "author": "XinyuWang250428",
+   "source": "https://github.com/XinyuWang250428/gpt6-Astra_3.js",
+   "genre": "awesome-repo",
+   "genre_name": "awesome-repo"
+  },
+  {
+   "id": 393,
+   "name": "木漏时光",
+   "url": "https://chloemflowers.github.io/awesome-gpt-6.3-astra-game/games/g011.html",
+   "author": "XinyuWang250428",
+   "source": "https://github.com/XinyuWang250428/gpt6-Astra_3.js",
+   "genre": "awesome-repo",
+   "genre_name": "awesome-repo"
+  },
+  {
+   "id": 394,
+   "name": "晨雾稻田水车村",
+   "url": "https://chloemflowers.github.io/awesome-gpt-6.3-astra-game/games/g012.html",
+   "author": "XinyuWang250428",
+   "source": "https://github.com/XinyuWang250428/gpt6-Astra_3.js",
+   "genre": "awesome-repo",
+   "genre_name": "awesome-repo"
+  },
+  {
+   "id": 395,
+   "name": "雨后紫藤溪谷温室",
+   "url": "https://chloemflowers.github.io/awesome-gpt-6.3-astra-game/games/g013.html",
+   "author": "XinyuWang250428",
+   "source": "https://github.com/XinyuWang250428/gpt6-Astra_3.js",
+   "genre": "awesome-repo",
+   "genre_name": "awesome-repo"
+  },
+  {
+   "id": 396,
+   "name": "clterritorialio",
+   "url": "https://chloemflowers.github.io/awesome-gpt-6.3-astra-game/games/g014.html",
+   "author": "chipmunkgeodash-sys",
+   "source": "https://github.com/chipmunkgeodash-sys/astral-memes",
+   "genre": "awesome-repo",
+   "genre_name": "awesome-repo"
+  },
+  {
+   "id": 397,
+   "name": "雨夜便利店",
+   "url": "https://chloemflowers.github.io/awesome-gpt-6.3-astra-game/games/g015.html",
+   "author": "XinyuWang250428",
+   "source": "https://github.com/XinyuWang250428/gpt6-Astra_3.js",
+   "genre": "awesome-repo",
+   "genre_name": "awesome-repo"
+  },
+  {
+   "id": 398,
+   "name": "海风之屿",
+   "url": "https://chloemflowers.github.io/awesome-gpt-6.3-astra-game/games/g016.html",
+   "author": "XinyuWang250428",
+   "source": "https://github.com/XinyuWang250428/gpt6-Astra_3.js",
+   "genre": "awesome-repo",
+   "genre_name": "awesome-repo"
+  },
+  {
+   "id": 399,
+   "name": "apex-rush",
+   "url": "https://chloemflowers.github.io/awesome-gpt-6.3-astra-game/games/g019.html",
+   "author": "AdamWen95",
+   "source": "https://github.com/AdamWen95/game-remakes",
+   "genre": "awesome-repo",
+   "genre_name": "awesome-repo"
+  },
+  {
+   "id": 400,
+   "name": "cargo-strike",
+   "url": "https://chloemflowers.github.io/awesome-gpt-6.3-astra-game/games/g021.html",
+   "author": "AdamWen95",
+   "source": "https://github.com/AdamWen95/game-remakes",
+   "genre": "awesome-repo",
+   "genre_name": "awesome-repo"
+  },
+  {
+   "id": 401,
+   "name": "mosswing",
+   "url": "https://chloemflowers.github.io/awesome-gpt-6.3-astra-game/games/g025.html",
+   "author": "Ayi1337",
+   "source": "https://github.com/Ayi1337/gpt6-astra-one-shot-games",
+   "genre": "awesome-repo",
+   "genre_name": "awesome-repo"
+  },
+  {
+   "id": 402,
+   "name": "voxel-minecraft",
+   "url": "https://chloemflowers.github.io/awesome-gpt-6.3-astra-game/games/g051.html",
+   "author": "swissmarley",
+   "source": "https://github.com/swissmarley/webgames",
+   "genre": "awesome-repo",
+   "genre_name": "awesome-repo"
+  },
+  {
+   "id": 403,
+   "name": "neon-strike",
+   "url": "https://chloemflowers.github.io/awesome-gpt-6.3-astra-game/games/g052.html",
+   "author": "phuc-ducthang-dev",
+   "source": "https://github.com/phuc-ducthang-dev/pubg-astra-6",
+   "genre": "awesome-repo",
+   "genre_name": "awesome-repo"
+  },
+  {
+   "id": 404,
+   "name": "astraea orbital hangar shmup",
+   "url": "https://chloemflowers.github.io/awesome-gpt-6.3-astra-game/games/g054.html",
+   "author": "andredonadia-debug",
+   "source": "https://github.com/andredonadia-debug/astraea_orbital_hangar_shmup",
+   "genre": "awesome-repo",
+   "genre_name": "awesome-repo"
+  },
+  {
+   "id": 405,
+   "name": "Afterglow",
+   "url": "https://chloemflowers.github.io/awesome-gpt-6.3-astra-game/games/g056.html",
+   "author": "JangYeongSil69420",
+   "source": "https://github.com/JangYeongSil69420/astra-6.3-game",
+   "genre": "awesome-repo",
+   "genre_name": "awesome-repo"
+  },
+  {
+   "id": 406,
+   "name": "frostwake-fisheries",
+   "url": "https://chloemflowers.github.io/awesome-gpt-6.3-astra-game/games/g064.html",
+   "author": "swissmarley",
+   "source": "https://github.com/swissmarley/webgames",
+   "genre": "awesome-repo",
+   "genre_name": "awesome-repo"
+  },
+  {
+   "id": 407,
+   "name": "vanta-pulse",
+   "url": "https://chloemflowers.github.io/awesome-gpt-6.3-astra-game/games/g073.html",
+   "author": "swissmarley",
+   "source": "https://github.com/swissmarley/webgames",
+   "genre": "awesome-repo",
+   "genre_name": "awesome-repo"
+  },
+  {
+   "id": 408,
+   "name": "casino-game",
+   "url": "https://chloemflowers.github.io/awesome-gpt-6.3-astra-game/games/g087.html",
+   "author": "swissmarley",
+   "source": "https://github.com/swissmarley/webgames",
+   "genre": "awesome-repo",
+   "genre_name": "awesome-repo"
+  },
+  {
+   "id": 409,
+   "name": "sunwing-coast",
+   "url": "https://chloemflowers.github.io/awesome-gpt-6.3-astra-game/games/g090.html",
+   "author": "swissmarley",
+   "source": "https://github.com/swissmarley/webgames",
+   "genre": "awesome-repo",
+   "genre_name": "awesome-repo"
+  },
+  {
+   "id": 410,
+   "name": "JELLYVERSE — Choose your calm",
+   "url": "https://chloemflowers.github.io/awesome-gpt-6.3-astra-game/games/g092.html",
+   "author": "zee5ha9",
+   "source": "https://github.com/zee5ha9/GPT6-Astra-game",
+   "genre": "awesome-repo",
+   "genre_name": "awesome-repo"
+  },
+  {
+   "id": 411,
+   "name": "clevilglitch",
+   "url": "https://chloemflowers.github.io/awesome-gpt-6.3-astra-game/games/g094.html",
+   "author": "chipmunkgeodash-sys",
+   "source": "https://github.com/chipmunkgeodash-sys/astral-memes",
+   "genre": "awesome-repo",
+   "genre_name": "awesome-repo"
+  },
+  {
+   "id": 412,
+   "name": "clobbyonlyup",
+   "url": "https://chloemflowers.github.io/awesome-gpt-6.3-astra-game/games/g109.html",
+   "author": "chipmunkgeodash-sys",
+   "source": "https://github.com/chipmunkgeodash-sys/astral-memes",
+   "genre": "awesome-repo",
+   "genre_name": "awesome-repo"
   }
  ]
 }
