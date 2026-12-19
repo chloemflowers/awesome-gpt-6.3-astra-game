@@ -45,7 +45,7 @@ GENRE_NAMES = {
     "horror": "恐怖惊悚", "indie": "独立游戏", "jump": "跳跃平台", "life": "生活模拟",
     "puzzle": "益智解谜", "racing": "竞速驾驶", "shooters": "射击战斗", "social": "社交互动",
     "sports": "体育竞技", "story": "叙事冒险", "strategy": "策略推演", "table": "桌面棋牌",
-    "worlds": "3D 世界",
+    "worlds": "3D 世界", "awesome-repo": "仓库收录游戏",
 }
 
 
