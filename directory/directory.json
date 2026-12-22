@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 06:49",
+ "updated": "2026-12-22 12:17",
  "total": 433,
  "sources": {
   "flowith-ai/awesome-gpt-6.3-astra": 33,
@@ -19,13 +19,22 @@
    "id": 1
   },
   {
+   "name": "BREAKLINE",
+   "url": "https://breakline-mako-bay.bengyp12.chatgpt.site",
+   "author": "Ben Paton",
+   "source": "https://vibegamer.io/game/breakline",
+   "upstream": "vibegamer.io",
+   "genre_hint": "Sports、Arcade、3D",
+   "id": 2
+  },
+  {
    "name": "BayHem",
    "url": "https://bayhem.top/",
    "author": "MiszterSoul",
    "source": "https://vibegamer.io/game/bayhem",
    "upstream": "vibegamer.io",
    "genre_hint": "Simulation、Sandbox、Multiplayer",
-   "id": 2
+   "id": 3
   },
   {
    "name": "Bellmore",
@@ -34,7 +43,7 @@
    "source": "https://vibegamer.io/game/bellmore",
    "upstream": "vibegamer.io",
    "genre_hint": "3D、Open world、Adventure",
-   "id": 3
+   "id": 4
   },
   {
    "name": "Berlin Apartment",
@@ -43,7 +52,7 @@
    "source": "https://vibegamer.io/game/berlin-apartment",
    "upstream": "vibegamer.io",
    "genre_hint": "3D、Cosy、Simulation",
-   "id": 4
+   "id": 5
   },
   {
    "name": "Bicycle Kicks",
@@ -52,7 +61,7 @@
    "source": "https://vibegamer.io/game/bicycle-kicks",
    "upstream": "vibegamer.io",
    "genre_hint": "Sports、Football、Multiplayer",
-   "id": 5
+   "id": 6
   },
   {
    "name": "Bits & Bobbers",
@@ -61,7 +70,7 @@
    "source": "https://vibegamer.io/game/bits-bobbers",
    "upstream": "vibegamer.io",
    "genre_hint": "Cosy、Simulation、Multiplayer",
-   "id": 6
+   "id": 7
   },
   {
    "name": "Blackridge Rock Crawler",
@@ -70,15 +79,6 @@
    "source": "https://vibegamer.io/game/blackridge-rock-crawler",
    "upstream": "vibegamer.io",
    "genre_hint": "Simulation、Driving、3D",
-   "id": 7
-  },
-  {
-   "name": "Breakwater",
-   "url": "https://rezait00.github.io/breakwater/",
-   "author": "RezAIT00",
-   "source": "https://vibegamer.io/game/breakwater",
-   "upstream": "vibegamer.io",
-   "genre_hint": "FPS、Shooter、3D",
    "id": 8
   },
   {
