@@ -83,65 +83,61 @@ def collect_stats():
     return stats
 
 
-def main():
-    if not os.path.exists(README):
-        log("README.md 不存在，跳过")
-        return
-    text = open(README, encoding="utf-8").read()
+def refresh_file(path, stats, today, total, raw):
+    """Refresh one README variant (Chinese / English / any future language)."""
+    text = open(path, encoding="utf-8").read()
     orig = text
-    stats = collect_stats()
-    today = datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d")
+    is_en = os.path.basename(path) != "README.md"
 
-    # 1) 顶部「数据刷新」日期
+    # 1) 顶部「数据刷新」日期（中英文兼容）
     text = re.sub(
         r"(整理时间：\d{4}-\d{2}-\d{2}\s*·\s*数据刷新：)\d{4}-\d{2}-\d{2}",
-        lambda m: m.group(1) + today,
-        text,
+        lambda m: m.group(1) + today, text,
     )
-    if "数据刷新：" not in text:
+    text = re.sub(
+        r"(Curated:\s*\d{4}-\d{2}-\d{2}\s*·\s*Stats refreshed:\s*)\d{4}-\d{2}-\d{2}",
+        lambda m: m.group(1) + today, text,
+    )
+    if "数据刷新：" not in text and "Stats refreshed:" not in text:
         text = re.sub(
             r"(整理时间：\d{4}-\d{2}-\d{2})",
-            lambda m: m.group(1) + " · 数据刷新：" + today,
-            text,
-            count=1,
+            lambda m: m.group(1) + " · 数据刷新：" + today, text, count=1,
+        )
+        text = re.sub(
+            r"(Curated:\s*\d{4}-\d{2}-\d{2})",
+            lambda m: m.group(1) + " · Stats refreshed: " + today, text, count=1,
         )
 
-    # 2) 多源合并表「说明」列 star 数（逐行处理，避免误伤标点）
+    # 2) 多源合并表「说明」列 star 数（逐行处理，兼容中英文标点）
     lines = text.splitlines(keepends=True)
     for idx, line in enumerate(lines):
         for name, key in SOURCE_STAR_REPOS.items():
             info = stats.get(key)
             if not info or info["stars"] is None:
                 continue
-            prefix = f"| **{name}** | "
-            if not line.startswith(prefix):
-                continue
             m = re.match(r"^(\| \*\*" + re.escape(name) + r"\*\* \| \d+ \| )", line)
             if not m:
                 continue
             head, desc = line[:m.end()], line[m.end():]
             stars_tag = str(info["stars"]) + "★"
-            if re.match(r"^\d+★，?", desc):
-                desc = re.sub(r"^\d+★，?", stars_tag + "，", desc)
+            sm = re.match(r"^(\d+)★([，,]?\s*)", desc)
+            if sm:
+                desc = stars_tag + sm.group(2) + desc[sm.end():]
             else:
-                desc = stars_tag + "，" + desc
+                desc = stars_tag + (", " if is_en else "，") + desc
             lines[idx] = head + desc
     text = "".join(lines)
 
-    # 3) 去重后合计 / 原始条目数
-    if os.path.exists(DATA):
-        try:
-            data = json.load(open(DATA, encoding="utf-8"))
-            total = data.get("total")
-            raw = sum(data.get("sources", {}).values())
-            if isinstance(total, int):
-                text = re.sub(
-                    r"(去重后合计 \*\*)\d+( 款\*\*（原始 )\d+( 条)",
-                    lambda m: f"{m.group(1)}{total}{m.group(2)}{raw}{m.group(3)}",
-                    text,
-                )
-        except Exception as e:
-            log("读取 directory.json 失败: " + str(e))
+    # 3) 去重后合计 / 原始条目数（中英文兼容）
+    if isinstance(total, int):
+        text = re.sub(
+            r"(去重后合计 \*\*)\d+( 款\*\*（原始 )\d+( 条)",
+            lambda m: f"{m.group(1)}{total}{m.group(2)}{raw}{m.group(3)}", text,
+        )
+        text = re.sub(
+            r"(\*\*)\d+( games\*\* after deduplication \()\d+( raw entries)",
+            lambda m: f"{m.group(1)}{total}{m.group(2)}{raw}{m.group(3)}", text,
+        )
 
     # 4) GitHub 玩法仓库精选表 star 数
     for name, info in stats.items():
@@ -151,7 +147,7 @@ def main():
         text = re.sub(pat, lambda m, s=str(info["stars"]): m.group(1) + s + m.group(3),
                       text, flags=re.M)
 
-    # 5) fengyiqicoder 作品 / 视频演示数（从其仓库 description 解析）
+    # 5) fengyiqicoder 作品 / 视频演示数
     fy = stats.get("fengyiqicoder/awesome-gpt-6.3-astra")
     if fy:
         m = re.search(r"(\d+)\s+live works\s*\+\s*(\d+)\s+video demos", fy["description"])
@@ -159,19 +155,44 @@ def main():
             live, videos = m.group(1), m.group(2)
             text = re.sub(
                 r"(\| \[fengyiqicoder/awesome-gpt-6\.3-astra\]\([^)]+\) \| \d+ \| )\d+ 个作品 \+ \d+ 个视频演示",
-                lambda mm: mm.group(1) + f"{live} 个作品 + {videos} 个视频演示",
-                text,
+                lambda mm: mm.group(1) + f"{live} 个作品 + {videos} 个视频演示", text,
+            )
+            text = re.sub(
+                r"(\| \[fengyiqicoder/awesome-gpt-6\.3-astra\]\([^)]+\) \| \d+ \| )\d+ live works \+ \d+ video demos",
+                lambda mm: mm.group(1) + f"{live} live works + {videos} video demos", text,
             )
 
     if text == orig:
-        log("README 统计已是最新，无需改动")
+        log(f"{os.path.basename(path)} 已是最新")
+        return False
+    if not DRY_RUN:
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(text)
+    log(f"{os.path.basename(path)} 统计已刷新" + (" [DRY_RUN]" if DRY_RUN else ""))
+    return True
+
+
+def main():
+    files = [p for p in [os.path.join(ROOT, "README.md"), os.path.join(ROOT, "README.en.md")]
+             if os.path.exists(p)]
+    if not files:
+        log("未找到 README 文件，跳过")
         return
-    if DRY_RUN:
-        log("[DRY_RUN] README 有更新但未写盘")
-        return
-    with open(README, "w", encoding="utf-8") as f:
-        f.write(text)
-    log("README 统计已刷新（star / 去重总数 / 日期）")
+    stats = collect_stats()
+    today = datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d")
+    total, raw = None, None
+    if os.path.exists(DATA):
+        try:
+            data = json.load(open(DATA, encoding="utf-8"))
+            total = data.get("total")
+            raw = sum(data.get("sources", {}).values())
+        except Exception as e:
+            log("读取 directory.json 失败: " + str(e))
+    changed = 0
+    for p in files:
+        if refresh_file(p, stats, today, total, raw):
+            changed += 1
+    log(f"共处理 {len(files)} 个语言版本，{changed} 个有更新")
 
 
 if __name__ == "__main__":
