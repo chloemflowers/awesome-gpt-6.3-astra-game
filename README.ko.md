@@ -423,13 +423,13 @@
 
 | 소스 | 수록 항목 | 설명 |
 |---|---:|---|
-| **flowith-ai/awesome-gpt-6.3-astra** | 33 | 901★, 매일 갱신, 중국어 제목 + X 원문 |
-| **momozi1996/awesome-gpt-6.3-astra-games** | 204 | 253★, 모델 선언을 확인한 실제 진입점 대형 목록 |
-| **fengyiqicoder/awesome-gpt-6.3-astra** | 229 | 48★, 다국어 awesome 목록의 게임 분책 |
+| **flowith-ai/awesome-gpt-6.3-astra** | 33 | 907★, 매일 갱신, 중국어 제목 + X 원문 |
+| **momozi1996/awesome-gpt-6.3-astra-games** | 204 | 255★, 모델 선언을 확인한 실제 진입점 대형 목록 |
+| **fengyiqicoder/awesome-gpt-6.3-astra** | 229 | 58★, 다국어 awesome 목록의 게임 분책 |
 | **JackChen-me/awesome-gpt-6.3-astra-games** | 9 | AgentPlugins에 수록된 플레이 가능 페이지 |
 | **vibegamer.io** | 100 | `sitemap.xml`에서 모델 페이지를 발견하고 상세 페이지 구조화 데이터에서 실제 직링크 추출 |
 
-중복 제거 후 **433개**(원본 575건, 플레이 가능 URL 정규화 기준 중복 제거). 전체 데이터는 [`directory/directory.json`](directory/directory.json) 참고.
+중복 제거 후 **615개**(원본 913건, 플레이 가능 URL 정규화 기준 중복 제거). 전체 데이터는 [`directory/directory.json`](directory/directory.json) 참고.
 
 > 🤖 **매일 자동 동기화**: GitHub Actions(`auto-collect.yml`)가 매일 베이징 시간 00:00에 위 5개 공개 소스를 읽어 게임명 / 플레이 가능 URL / 작성자 / 출처를 파싱하고 URL 기준으로 중복을 제거한 뒤 디렉터리 데이터와 포털 페이지를 재생성합니다. 변경이 있을 때만 커밋합니다. VibeGamer 진입 경로는 `sitemap.xml`로 자동 발견되며 하드코딩이 필요 없습니다. Actions 페이지에서 수동 실행도 가능합니다. 동기화 로직은 [`scripts/sync_upstream.py`](scripts/sync_upstream.py), README의 스타 수·합계 자동 갱신은 `scripts/refresh_readme_stats.py`를 참고하세요.
 >
@@ -583,18 +583,18 @@ Report: when done (or stuck), write PLAYTHROUGH.md — timeline of key decisions
 
 | 저장소 | Stars | 특징 |
 |---|:---:|---|
-| [flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra) | 901 | ⭐ 가장 방대한 X 작품 색인: 약 2,900건 + 364건 Recipe, 12개 분류, agent skill 포함 |
+| [flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra) | 907 | ⭐ 가장 방대한 X 작품 색인: 약 2,900건 + 364건 Recipe, 12개 분류, agent skill 포함 |
 | [w1379/Edinburgh-Through-the-Lens](https://github.com/w1379/Edinburgh-Through-the-Lens) | 317 | Astra + Codex + Blender로 비 오는 에든버러 구시가 재현 |
-| [momozi1996/awesome-gpt-6.3-astra-games](https://github.com/momozi1996/awesome-gpt-6.3-astra-games) | 253 | 154+ 브라우저 미니게임 + 165개 원본 프롬프트 단위 |
+| [momozi1996/awesome-gpt-6.3-astra-games](https://github.com/momozi1996/awesome-gpt-6.3-astra-games) | 255 | 154+ 브라우저 미니게임 + 165개 원본 프롬프트 단위 |
 | [BeatAPI/awesome-3d-prompts](https://github.com/BeatAPI/awesome-3d-prompts) | 103 | 306개 3D 프롬프트 + Persistent 청사진(Blender / Three.js) |
 | [cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases](https://github.com/cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases) | 152 | 11개 언어의 커뮤니티 사례 및 사용 가이드 |
-| [VR-Jobs/ChatGPT-6.3-Astra-1000-Video-Prompts](https://github.com/VR-Jobs/ChatGPT-6.3-Astra-1000-Video-Prompts) | 75 | 815명 크리에이터의 1,000개 영상 사례, 중영 이중언어 참고 프롬프트 |
+| [VR-Jobs/ChatGPT-6.3-Astra-1000-Video-Prompts](https://github.com/VR-Jobs/ChatGPT-6.3-Astra-1000-Video-Prompts) | 77 | 815명 크리에이터의 1,000개 영상 사례, 중영 이중언어 참고 프롬프트 |
 | [carpentry-liu/awesome-astra-3d](https://github.com/carpentry-liu/awesome-astra-3d) | 55 | 3D 갤러리 + 소스(Blender / Three.js / Unreal) |
-| [fengyiqicoder/awesome-gpt-6.3-astra](https://github.com/fengyiqicoder/awesome-gpt-6.3-astra) | 48 | 473개 작품 + 233개 영상 데모, 링크 검증 완료 |
+| [fengyiqicoder/awesome-gpt-6.3-astra](https://github.com/fengyiqicoder/awesome-gpt-6.3-astra) | 58 | 473개 작품 + 233개 영상 데모, 링크 검증 완료 |
 | [anstapnever/astra-animation-styles](https://github.com/anstapnever/astra-animation-styles) | 23 | 12가지 애니메이션 스타일, 복사 즉시 사용 |
 | [BeatAPI/awesome-gpt-6-3-astra-prompts](https://github.com/BeatAPI/awesome-gpt-6-3-astra-prompts) | 25 | 검증된 128개 프롬프트 + 9개 엔지니어링 청사진 |
 | [yangzhou-chaofan/awesome-gpt6-astra-game-prompts](https://github.com/yangzhou-chaofan/awesome-gpt6-astra-game-prompts) | 16 | 6가지 플레이북 + 프롬프트 프레임 |
-| [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | 729 | 코딩 에이전트를 영상 스튜디오로 바꾸는 오픈소스 스킬 팩 |
+| [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | 730 | 코딩 에이전트를 영상 스튜디오로 바꾸는 오픈소스 스킬 팩 |
 
 ---
 
