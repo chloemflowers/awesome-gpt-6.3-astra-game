@@ -11,7 +11,8 @@ GPT-6.3 Astra 游戏 · 多上游仓库同步脚本
   2. momozi1996/awesome-gpt-6.3-astra-games : 01-...游戏链接.md (Markdown 表格)
   3. fengyiqicoder/awesome-gpt-6.3-astra : all/games.md (HTML table, ~229)
   4. JackChen-me/awesome-gpt-6.3-astra-games : README.md (Changelog 里的 agentplugins 链接)
-  5. vibegamer.io : 先读 sitemap.xml 发现模型页，再读模型页结构化数据（100 款），逐条读详情页 JSON-LD 取真实直链
+  5. aigameshq/awesome-astra-games : data/games.json (338 款) —— 2026-12-22 从 Claude 仓库移入
+  6. vibegamer.io : 先读 sitemap.xml 发现模型页，再读模型页结构化数据（100 款），逐条读详情页 JSON-LD 取真实直链
 
 去重：规范化 URL（小写 host、去 utm_/ref 参数、去尾斜杠）作为 key。
 字段：name / url / author / source(X原帖) / upstream / genre。
@@ -52,6 +53,7 @@ UPSTREAMS = [
     ("momozi1996", "awesome-gpt-6.3-astra-games", "01-GPT-6.3-Astra-游戏链接.md"),
     ("fengyiqicoder", "awesome-gpt-6.3-astra", "all/games.md"),
     ("JackChen-me", "awesome-gpt-6.3-astra-games", "README.md"),
+    ("aigameshq", "awesome-astra-games", "data/games.json"),  # 2026-12-22 从 Claude 仓库移入，338 款
 ]
 
 
@@ -228,6 +230,30 @@ def parse_jackchen(text):
     return out
 
 
+def parse_aigameshq(text):
+    """解析 aigameshq/awesome-astra-games 的 data/games.json（338 款）。"""
+    out = []
+    try:
+        data = json.loads(text)
+    except Exception:
+        return out
+    if not isinstance(data, list):
+        return out
+    for w in data:
+        if not isinstance(w, dict):
+            continue
+        url = str(w.get("url") or "").strip()
+        if not url.startswith("http"):
+            continue
+        out.append({"name": clean(str(w.get("title") or "")),
+                    "url": url, "author": clean(str(w.get("maker") or "")),
+                    "source": str(w.get("source") or "").strip(),
+                    "upstream": "aigameshq",
+                    "genre_hint": clean(str(w.get("genre") or "")),
+                    "model": clean(str(w.get("model") or ""))})
+    return out
+
+
 def discover_vibegamer_model():
     """从 sitemap.xml 发现 GPT-6.3 Astra 模型页，避免硬编码路径。"""
     index = fetch_web(VIBEGAMER_SITEMAP, max_bytes=200000)
@@ -286,7 +312,8 @@ def parse_vibegamer_detail(text, detail_url, fallback_name=""):
 PARSERS = {("flowith-ai", "data/projects.json"): parse_flowith,
            ("momozi1996", "01-GPT-6.3-Astra-游戏链接.md"): parse_momozi,
            ("fengyiqicoder", "all/games.md"): parse_fengyi,
-           ("JackChen-me", "README.md"): parse_jackchen}
+           ("JackChen-me", "README.md"): parse_jackchen,
+           ("aigameshq", "data/games.json"): parse_aigameshq}
 
 
 def build_portal(entries, updated):
