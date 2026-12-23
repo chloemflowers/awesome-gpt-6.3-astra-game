@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 05:13",
+ "updated": "2026-12-24 05:00",
  "total": 623,
  "sources": {
   "flowith-ai/awesome-gpt-6.3-astra": 33,
@@ -128,13 +128,22 @@
    "id": 13
   },
   {
+   "name": "Dark Veil",
+   "url": "https://playdarkveil.com/game/",
+   "author": "",
+   "source": "https://vibegamer.io/game/dark-veil",
+   "upstream": "vibegamer.io",
+   "genre_hint": "Shooter、Horror、3D",
+   "id": 14
+  },
+  {
    "name": "Eldermere",
    "url": "https://patch.gg/play/blendi/eldermere",
    "author": "Blendi",
    "source": "https://vibegamer.io/game/eldermere",
    "upstream": "vibegamer.io",
    "genre_hint": "Open world、Adventure、Dark fantasy",
-   "id": 14
+   "id": 15
   },
   {
    "name": "FROSTLINE",
@@ -143,7 +152,7 @@
    "source": "https://vibegamer.io/game/frostline",
    "upstream": "vibegamer.io",
    "genre_hint": "Racing、Driving、3D",
-   "id": 15
+   "id": 16
   },
   {
    "name": "Glühwerk",
@@ -152,7 +161,7 @@
    "source": "https://vibegamer.io/game/gl-hwerk",
    "upstream": "vibegamer.io",
    "genre_hint": "Puzzle、Strategy、Adventure",
-   "id": 16
+   "id": 17
   },
   {
    "name": "Guizang Isle",
@@ -161,7 +170,7 @@
    "source": "https://vibegamer.io/game/guizang-isle",
    "upstream": "vibegamer.io",
    "genre_hint": "Cosy、Sandbox、3D",
-   "id": 17
+   "id": 18
   },
   {
    "name": "Hearthback",
@@ -170,7 +179,7 @@
    "source": "https://vibegamer.io/game/hearthback",
    "upstream": "vibegamer.io",
    "genre_hint": "RPG、Adventure、Open world",
-   "id": 18
+   "id": 19
   },
   {
    "name": "Hell Yeah! Marines Drift",
@@ -179,7 +188,7 @@
    "source": "https://vibegamer.io/game/hell-yeah-marines-drift",
    "upstream": "vibegamer.io",
    "genre_hint": "Racing、Shooter、Co-op",
-   "id": 19
+   "id": 20
   },
   {
    "name": "Highwater",
@@ -188,7 +197,7 @@
    "source": "https://vibegamer.io/game/highwater",
    "upstream": "vibegamer.io",
    "genre_hint": "Adventure、Exploration、3D",
-   "id": 20
+   "id": 21
   },
   {
    "name": "Home by the Light",
@@ -197,7 +206,7 @@
    "source": "https://vibegamer.io/game/home-by-the-light",
    "upstream": "vibegamer.io",
    "genre_hint": "Adventure、Simulation、3D",
-   "id": 21
+   "id": 22
   },
   {
    "name": "Koharu Village",
@@ -206,7 +215,7 @@
    "source": "https://vibegamer.io/game/koharu-village",
    "upstream": "vibegamer.io",
    "genre_hint": "3D、Cosy、Adventure",
-   "id": 22
+   "id": 23
   },
   {
    "name": "Kuroshio Grand Tank",
@@ -215,7 +224,7 @@
    "source": "https://vibegamer.io/game/kuroshio-grand-tank",
    "upstream": "vibegamer.io",
    "genre_hint": "Simulation、Cosy、3D",
-   "id": 23
+   "id": 24
   },
   {
    "name": "Nocturne",
@@ -224,7 +233,7 @@
    "source": "https://vibegamer.io/game/nocturne",
    "upstream": "vibegamer.io",
    "genre_hint": "Adventure、3D",
-   "id": 24
+   "id": 25
   },
   {
    "name": "One Square Metre",
@@ -233,7 +242,7 @@
    "source": "https://vibegamer.io/game/one-square-metre",
    "upstream": "vibegamer.io",
    "genre_hint": "3D、Cosy、Simulation",
-   "id": 25
+   "id": 26
   },
   {
    "name": "OpenShanshui",
@@ -242,7 +251,7 @@
    "source": "https://vibegamer.io/game/openshanshui",
    "upstream": "vibegamer.io",
    "genre_hint": "3D、Flight、Open world",
-   "id": 26
+   "id": 27
   },
   {
    "name": "Pip",
@@ -251,7 +260,7 @@
    "source": "https://vibegamer.io/game/pip",
    "upstream": "vibegamer.io",
    "genre_hint": "Simulation、Cosy、3D",
-   "id": 27
+   "id": 28
   },
   {
    "name": "Pocket Arcade",
@@ -260,15 +269,6 @@
    "source": "https://vibegamer.io/game/pocket-arcade",
    "upstream": "vibegamer.io",
    "genre_hint": "Arcade、Casual、Retro",
-   "id": 28
-  },
-  {
-   "name": "Pocket Atlas",
-   "url": "https://pocketatlas.vercel.app/",
-   "author": "yorkeccak",
-   "source": "https://vibegamer.io/game/pocketatlas",
-   "upstream": "vibegamer.io",
-   "genre_hint": "Sports、Physics、Arcade",
    "id": 29
   },
   {

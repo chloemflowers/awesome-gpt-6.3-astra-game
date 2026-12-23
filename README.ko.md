@@ -6,7 +6,7 @@
 >
 > GPT-6.3 Astra는 OpenAI가 2026년 12월 중순에 출시한 플래그십 모델로, **네이티브 오디오·비디오 이해**, **Persistent 지속 모드**, **코드 기반 창작**을 앞세웁니다. 이 저장소에는 최고의 플레이북, 바로 복사할 수 있는 프롬프트 원문, 주목할 만한 오픈소스 프로젝트, X에서 화제가 된 실전 사례를 모았습니다.
 
-수집일：2026-12-17 · 업데이트：2026-12-23 · 출처는 문 끝의 [출처 및 면책](#출처-및-면책) 참고
+수집일：2026-12-17 · 업데이트：2026-12-24 · 출처는 문 끝의 [출처 및 면책](#출처-및-면책) 참고
 
 ---
 
@@ -423,9 +423,9 @@
 
 | 소스 | 수록 항목 | 설명 |
 |---|---:|---|
-| **flowith-ai/awesome-gpt-6.3-astra** | 33 | 945★, 매일 갱신, 중국어 제목 + X 원문 |
-| **momozi1996/awesome-gpt-6.3-astra-games** | 204 | 265★, 모델 선언을 확인한 실제 진입점 대형 목록 |
-| **fengyiqicoder/awesome-gpt-6.3-astra** | 229 | 85★, 다국어 awesome 목록의 게임 분책 |
+| **flowith-ai/awesome-gpt-6.3-astra** | 33 | 990★, 매일 갱신, 중국어 제목 + X 원문 |
+| **momozi1996/awesome-gpt-6.3-astra-games** | 204 | 281★, 모델 선언을 확인한 실제 진입점 대형 목록 |
+| **fengyiqicoder/awesome-gpt-6.3-astra** | 229 | 96★, 다국어 awesome 목록의 게임 분책 |
 | **JackChen-me/awesome-gpt-6.3-astra-games** | 9 | AgentPlugins에 수록된 플레이 가능 페이지 |
 | **vibegamer.io** | 100 | `sitemap.xml`에서 모델 페이지를 발견하고 상세 페이지 구조화 데이터에서 실제 직링크 추출 |
 
@@ -583,18 +583,18 @@ Report: when done (or stuck), write PLAYTHROUGH.md — timeline of key decisions
 
 | 저장소 | Stars | 특징 |
 |---|:---:|---|
-| [flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra) | 945 | ⭐ 가장 방대한 X 작품 색인: 약 2,900건 + 364건 Recipe, 12개 분류, agent skill 포함 |
-| [w1379/Edinburgh-Through-the-Lens](https://github.com/w1379/Edinburgh-Through-the-Lens) | 317 | Astra + Codex + Blender로 비 오는 에든버러 구시가 재현 |
-| [momozi1996/awesome-gpt-6.3-astra-games](https://github.com/momozi1996/awesome-gpt-6.3-astra-games) | 265 | 154+ 브라우저 미니게임 + 165개 원본 프롬프트 단위 |
-| [BeatAPI/awesome-3d-prompts](https://github.com/BeatAPI/awesome-3d-prompts) | 104 | 306개 3D 프롬프트 + Persistent 청사진(Blender / Three.js) |
-| [cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases](https://github.com/cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases) | 156 | 11개 언어의 커뮤니티 사례 및 사용 가이드 |
-| [VR-Jobs/ChatGPT-6.3-Astra-1000-Video-Prompts](https://github.com/VR-Jobs/ChatGPT-6.3-Astra-1000-Video-Prompts) | 82 | 815명 크리에이터의 1,000개 영상 사례, 중영 이중언어 참고 프롬프트 |
+| [flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra) | 990 | ⭐ 가장 방대한 X 작품 색인: 약 2,900건 + 364건 Recipe, 12개 분류, agent skill 포함 |
+| [w1379/Edinburgh-Through-the-Lens](https://github.com/w1379/Edinburgh-Through-the-Lens) | 321 | Astra + Codex + Blender로 비 오는 에든버러 구시가 재현 |
+| [momozi1996/awesome-gpt-6.3-astra-games](https://github.com/momozi1996/awesome-gpt-6.3-astra-games) | 281 | 154+ 브라우저 미니게임 + 165개 원본 프롬프트 단위 |
+| [BeatAPI/awesome-3d-prompts](https://github.com/BeatAPI/awesome-3d-prompts) | 105 | 306개 3D 프롬프트 + Persistent 청사진(Blender / Three.js) |
+| [cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases](https://github.com/cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases) | 158 | 11개 언어의 커뮤니티 사례 및 사용 가이드 |
+| [VR-Jobs/ChatGPT-6.3-Astra-1000-Video-Prompts](https://github.com/VR-Jobs/ChatGPT-6.3-Astra-1000-Video-Prompts) | 84 | 815명 크리에이터의 1,000개 영상 사례, 중영 이중언어 참고 프롬프트 |
 | [carpentry-liu/awesome-astra-3d](https://github.com/carpentry-liu/awesome-astra-3d) | 55 | 3D 갤러리 + 소스(Blender / Three.js / Unreal) |
-| [fengyiqicoder/awesome-gpt-6.3-astra](https://github.com/fengyiqicoder/awesome-gpt-6.3-astra) | 85 | 473개 작품 + 233개 영상 데모, 링크 검증 완료 |
-| [anstapnever/astra-animation-styles](https://github.com/anstapnever/astra-animation-styles) | 23 | 12가지 애니메이션 스타일, 복사 즉시 사용 |
+| [fengyiqicoder/awesome-gpt-6.3-astra](https://github.com/fengyiqicoder/awesome-gpt-6.3-astra) | 96 | 473개 작품 + 233개 영상 데모, 링크 검증 완료 |
+| [anstapnever/astra-animation-styles](https://github.com/anstapnever/astra-animation-styles) | 24 | 12가지 애니메이션 스타일, 복사 즉시 사용 |
 | [BeatAPI/awesome-gpt-6-3-astra-prompts](https://github.com/BeatAPI/awesome-gpt-6-3-astra-prompts) | 28 | 검증된 128개 프롬프트 + 9개 엔지니어링 청사진 |
 | [yangzhou-chaofan/awesome-gpt6-astra-game-prompts](https://github.com/yangzhou-chaofan/awesome-gpt6-astra-game-prompts) | 16 | 6가지 플레이북 + 프롬프트 프레임 |
-| [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | 739 | 코딩 에이전트를 영상 스튜디오로 바꾸는 오픈소스 스킬 팩 |
+| [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | 756 | 코딩 에이전트를 영상 스튜디오로 바꾸는 오픈소스 스킬 팩 |
 
 ---
 

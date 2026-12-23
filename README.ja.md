@@ -6,7 +6,7 @@
 >
 > GPT-6.3 Astra は OpenAI が 2026 年 12 月中旬にリリースしたフラッグシップモデルで、**ネイティブ音声・映像理解**、**Persistent 持続モード**、**コード駆動型創作**が特徴です。本リポジトリには、最適なプレイブック、そのままコピーできるプロンプト原文、注目のオープンソースプロジェクト、X で話題になった実例をまとめています。
 
-収集日：2026-12-17 · データ更新：2026-12-23 · 出典は文末の [出典と免責事項](#出典と免責事項) をご覧ください
+収集日：2026-12-17 · データ更新：2026-12-24 · 出典は文末の [出典と免責事項](#出典と免責事項) をご覧ください
 
 ---
 
@@ -423,9 +423,9 @@
 
 | ソース | 収録件数 | 備考 |
 |---|---:|---|
-| **flowith-ai/awesome-gpt-6.3-astra** | 33 | 945★、毎日更新、中国語タイトル + X 元投稿 |
-| **momozi1996/awesome-gpt-6.3-astra-games** | 204 | 265★、モデル宣言を確認した実エントリ一覧 |
-| **fengyiqicoder/awesome-gpt-6.3-astra** | 229 | 85★、多言語 awesome リストのゲーム分冊 |
+| **flowith-ai/awesome-gpt-6.3-astra** | 33 | 990★、毎日更新、中国語タイトル + X 元投稿 |
+| **momozi1996/awesome-gpt-6.3-astra-games** | 204 | 281★、モデル宣言を確認した実エントリ一覧 |
+| **fengyiqicoder/awesome-gpt-6.3-astra** | 229 | 96★、多言語 awesome リストのゲーム分冊 |
 | **JackChen-me/awesome-gpt-6.3-astra-games** | 9 | AgentPlugins に収録されたプレイ可能ページ |
 | **vibegamer.io** | 100 | `sitemap.xml` からモデルページを発見し、詳細ページの構造化データから直接リンクを取得 |
 
@@ -583,18 +583,18 @@ Report: when done (or stuck), write PLAYTHROUGH.md — timeline of key decisions
 
 | リポジトリ | Stars | 特徴 |
 |---|:---:|---|
-| [flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra) | 945 | ⭐ 最も網羅的な X 作品索引：約 2,900 件 + 364 件の Recipe、12 カテゴリ、agent skill 同梱 |
-| [w1379/Edinburgh-Through-the-Lens](https://github.com/w1379/Edinburgh-Through-the-Lens) | 317 | Astra + Codex + Blender で雨のエディンバラ旧市街を再現 |
-| [momozi1996/awesome-gpt-6.3-astra-games](https://github.com/momozi1996/awesome-gpt-6.3-astra-games) | 265 | 154+ ブラウザミニゲーム + 165 件の元プロンプト単位 |
-| [BeatAPI/awesome-3d-prompts](https://github.com/BeatAPI/awesome-3d-prompts) | 104 | 306 件の 3D プロンプト + Persistent ブループリント（Blender / Three.js） |
-| [cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases](https://github.com/cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases) | 156 | 11 言語のコミュニティ事例と使い方ガイド |
-| [VR-Jobs/ChatGPT-6.3-Astra-1000-Video-Prompts](https://github.com/VR-Jobs/ChatGPT-6.3-Astra-1000-Video-Prompts) | 82 | 815 名のクリエイターによる 1,000 動画事例、中英バイリンガル参照プロンプト |
+| [flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra) | 990 | ⭐ 最も網羅的な X 作品索引：約 2,900 件 + 364 件の Recipe、12 カテゴリ、agent skill 同梱 |
+| [w1379/Edinburgh-Through-the-Lens](https://github.com/w1379/Edinburgh-Through-the-Lens) | 321 | Astra + Codex + Blender で雨のエディンバラ旧市街を再現 |
+| [momozi1996/awesome-gpt-6.3-astra-games](https://github.com/momozi1996/awesome-gpt-6.3-astra-games) | 281 | 154+ ブラウザミニゲーム + 165 件の元プロンプト単位 |
+| [BeatAPI/awesome-3d-prompts](https://github.com/BeatAPI/awesome-3d-prompts) | 105 | 306 件の 3D プロンプト + Persistent ブループリント（Blender / Three.js） |
+| [cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases](https://github.com/cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases) | 158 | 11 言語のコミュニティ事例と使い方ガイド |
+| [VR-Jobs/ChatGPT-6.3-Astra-1000-Video-Prompts](https://github.com/VR-Jobs/ChatGPT-6.3-Astra-1000-Video-Prompts) | 84 | 815 名のクリエイターによる 1,000 動画事例、中英バイリンガル参照プロンプト |
 | [carpentry-liu/awesome-astra-3d](https://github.com/carpentry-liu/awesome-astra-3d) | 55 | 3D ギャラリー + ソース（Blender / Three.js / Unreal） |
-| [fengyiqicoder/awesome-gpt-6.3-astra](https://github.com/fengyiqicoder/awesome-gpt-6.3-astra) | 85 | 473 作品 + 233 動画デモ、リンク検証済み |
-| [anstapnever/astra-animation-styles](https://github.com/anstapnever/astra-animation-styles) | 23 | 12 種類のアニメーションスタイル、コピペで利用可 |
+| [fengyiqicoder/awesome-gpt-6.3-astra](https://github.com/fengyiqicoder/awesome-gpt-6.3-astra) | 96 | 473 作品 + 233 動画デモ、リンク検証済み |
+| [anstapnever/astra-animation-styles](https://github.com/anstapnever/astra-animation-styles) | 24 | 12 種類のアニメーションスタイル、コピペで利用可 |
 | [BeatAPI/awesome-gpt-6-3-astra-prompts](https://github.com/BeatAPI/awesome-gpt-6-3-astra-prompts) | 28 | 検証済み 128 プロンプト + 9 件のエンジニアリング設計図 |
 | [yangzhou-chaofan/awesome-gpt6-astra-game-prompts](https://github.com/yangzhou-chaofan/awesome-gpt6-astra-game-prompts) | 16 | 6 種類のプレイブック + プロンプトフレーム |
-| [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | 739 | コーディングエージェントを動画スタジオに変えるオープンソーススキルパック |
+| [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | 756 | コーディングエージェントを動画スタジオに変えるオープンソーススキルパック |
 
 ---
 
