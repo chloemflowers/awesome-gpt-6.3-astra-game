@@ -6,7 +6,7 @@
 >
 > GPT-6.3 Astra 是 OpenAI 于 2026 年 12 月中旬发布的旗舰模型，主打**原生音视频理解**、**Persistent 持续模式**与**代码驱动创作**。本仓库汇总其最佳玩法模板、可直接复制的 prompt 原文、热门开源项目与 X 上刷屏的实测案例。
 
-整理时间：2026-12-17 · 数据刷新：2026-12-24 · 数据来源见文末 [来源](#来源与免责)
+整理时间：2026-12-17 · 数据刷新：2026-12-25 · 数据来源见文末 [来源](#来源与免责)
 
 ---
 
@@ -423,13 +423,13 @@
 
 | 来源 | 贡献条目 | 说明 |
 |---|---:|---|
-| **flowith-ai/awesome-gpt-6.3-astra** | 33 | 990★，每日刷新，带中文标题 + X 原帖 |
-| **momozi1996/awesome-gpt-6.3-astra-games** | 204 | 281★，经模型声明核实的真实入口大表 |
-| **fengyiqicoder/awesome-gpt-6.3-astra** | 229 | 96★，多语种 awesome 列表的游戏分册 |
+| **flowith-ai/awesome-gpt-6.3-astra** | 33 | 1024★，每日刷新，带中文标题 + X 原帖 |
+| **momozi1996/awesome-gpt-6.3-astra-games** | 204 | 292★，经模型声明核实的真实入口大表 |
+| **fengyiqicoder/awesome-gpt-6.3-astra** | 229 | 103★，多语种 awesome 列表的游戏分册 |
 | **JackChen-me/awesome-gpt-6.3-astra-games** | 9 | AgentPlugins 收录的可玩页 |
 | **vibegamer.io** | 100 | 从 `sitemap.xml` 发现模型页，逐条读取详情页结构化数据取真实直链 |
 
-去重后合计 **623 款**（原始 916 条，按可玩 URL 规范化去重）。完整数据见 [`directory/directory.json`](directory/directory.json)。
+去重后合计 **602 款**（原始 848 条，按可玩 URL 规范化去重）。完整数据见 [`directory/directory.json`](directory/directory.json)。
 
 > 🤖 **每日自动同步**：本仓库配置了 GitHub Actions（`auto-collect.yml`），每天北京时间 00:00 从上述 5 个公开来源读取原始数据，解析游戏名 / 可玩 URL / 作者 / 出处，按 URL 去重合并后生成目录数据并重建门户页，有变化才提交。其中 VibeGamer 入口路径由 `sitemap.xml` 自动发现，无需硬编码。也可在 Actions 页面手动触发。同步逻辑见 [`scripts/sync_upstream.py`](scripts/sync_upstream.py)。
 >
@@ -583,18 +583,18 @@ Report: when done (or stuck), write PLAYTHROUGH.md — timeline of key decisions
 
 | 仓库 | Stars | 玩法定位 |
 |---|:---:|---|
-| [flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra) | 990 | ⭐ 最全 X 作品索引：约 2,900 件作品 + 364 件带 Recipe，12 类，自带 agent skill |
-| [w1379/Edinburgh-Through-the-Lens](https://github.com/w1379/Edinburgh-Through-the-Lens) | 321 | Astra + Codex + Blender 重建雨后爱丁堡老城 |
-| [momozi1996/awesome-gpt-6.3-astra-games](https://github.com/momozi1996/awesome-gpt-6.3-astra-games) | 281 | 154+ 浏览器小游戏 + 165 条原始指令单元 |
-| [BeatAPI/awesome-3d-prompts](https://github.com/BeatAPI/awesome-3d-prompts) | 105 | 306 条 3D prompt + Persistent 蓝图（Blender / Three.js） |
-| [cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases](https://github.com/cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases) | 158 | 11 种语言的社区案例与用法指南 |
-| [VR-Jobs/ChatGPT-6.3-Astra-1000-Video-Prompts](https://github.com/VR-Jobs/ChatGPT-6.3-Astra-1000-Video-Prompts) | 84 | 1000 个视频案例，来自 815 位创作者，中英双语参考 prompt |
+| [flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra) | 1024 | ⭐ 最全 X 作品索引：约 2,900 件作品 + 364 件带 Recipe，12 类，自带 agent skill |
+| [w1379/Edinburgh-Through-the-Lens](https://github.com/w1379/Edinburgh-Through-the-Lens) | 325 | Astra + Codex + Blender 重建雨后爱丁堡老城 |
+| [momozi1996/awesome-gpt-6.3-astra-games](https://github.com/momozi1996/awesome-gpt-6.3-astra-games) | 292 | 154+ 浏览器小游戏 + 165 条原始指令单元 |
+| [BeatAPI/awesome-3d-prompts](https://github.com/BeatAPI/awesome-3d-prompts) | 106 | 306 条 3D prompt + Persistent 蓝图（Blender / Three.js） |
+| [cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases](https://github.com/cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases) | 160 | 11 种语言的社区案例与用法指南 |
+| [VR-Jobs/ChatGPT-6.3-Astra-1000-Video-Prompts](https://github.com/VR-Jobs/ChatGPT-6.3-Astra-1000-Video-Prompts) | 87 | 1000 个视频案例，来自 815 位创作者，中英双语参考 prompt |
 | [carpentry-liu/awesome-astra-3d](https://github.com/carpentry-liu/awesome-astra-3d) | 55 | 3D 画廊 + 源码（Blender / Three.js / Unreal） |
-| [fengyiqicoder/awesome-gpt-6.3-astra](https://github.com/fengyiqicoder/awesome-gpt-6.3-astra) | 96 | 473 个作品 + 233 个视频演示，链接已校验 |
+| [fengyiqicoder/awesome-gpt-6.3-astra](https://github.com/fengyiqicoder/awesome-gpt-6.3-astra) | 103 | 473 个作品 + 233 个视频演示，链接已校验 |
 | [anstapnever/astra-animation-styles](https://github.com/anstapnever/astra-animation-styles) | 24 | 12 种动画风格，复制 prompt 即用 |
-| [BeatAPI/awesome-gpt-6-3-astra-prompts](https://github.com/BeatAPI/awesome-gpt-6-3-astra-prompts) | 28 | 128 条已验证 prompt + 9 个工程蓝图 |
-| [yangzhou-chaofan/awesome-gpt6-astra-game-prompts](https://github.com/yangzhou-chaofan/awesome-gpt6-astra-game-prompts) | 16 | 6 套玩法模板 + prompt frame |
-| [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | 756 | 把编程智能体变成视频工作室的开源技能包 |
+| [BeatAPI/awesome-gpt-6-3-astra-prompts](https://github.com/BeatAPI/awesome-gpt-6-3-astra-prompts) | 29 | 128 条已验证 prompt + 9 个工程蓝图 |
+| [yangzhou-chaofan/awesome-gpt6-astra-game-prompts](https://github.com/yangzhou-chaofan/awesome-gpt6-astra-game-prompts) | 17 | 6 套玩法模板 + prompt frame |
+| [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | 770 | 把编程智能体变成视频工作室的开源技能包 |
 
 ---
 
