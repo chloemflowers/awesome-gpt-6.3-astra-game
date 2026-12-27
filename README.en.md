@@ -6,7 +6,7 @@
 >
 > GPT-6.3 Astra is OpenAI's flagship model released in mid-December 2026, featuring **native audio/video understanding**, **Persistent mode**, and **code-driven creation**. This repo gathers the best playbook templates, copy-paste prompts, standout open-source projects, and viral real-world demos from X.
 
-Curated: 2026-12-17 · Stats refreshed: 2026-12-27 · Sources in [Sources & Disclaimer](#sources--disclaimer)
+Curated: 2026-12-17 · Stats refreshed: 2026-12-28 · Sources in [Sources & Disclaimer](#sources--disclaimer)
 
 ---
 
@@ -423,9 +423,9 @@ Curated: 2026-12-17 · Stats refreshed: 2026-12-27 · Sources in [Sources & Disc
 
 | Source | Entries | Notes |
 |---|---:|---|
-| **flowith-ai/awesome-gpt-6.3-astra** | 33 | 1069★, refreshed daily, Chinese titles + original X posts |
-| **momozi1996/awesome-gpt-6.3-astra-games** | 204 | 309★, large verified-entry table checked against model claims |
-| **fengyiqicoder/awesome-gpt-6.3-astra** | 229 | 107★, games volume of a multilingual awesome list |
+| **flowith-ai/awesome-gpt-6.3-astra** | 33 | 1081★, refreshed daily, Chinese titles + original X posts |
+| **momozi1996/awesome-gpt-6.3-astra-games** | 204 | 315★, large verified-entry table checked against model claims |
+| **fengyiqicoder/awesome-gpt-6.3-astra** | 229 | 111★, games volume of a multilingual awesome list |
 | **JackChen-me/awesome-gpt-6.3-astra-games** | 9 | Playable pages indexed by AgentPlugins |
 | **vibegamer.io** | 100 | Model page discovered via `sitemap.xml`, real direct links extracted from detail-page structured data |
 
@@ -583,18 +583,18 @@ Report: when done (or stuck), write PLAYTHROUGH.md — timeline of key decisions
 
 | Repository | Stars | Focus |
 |---|:---:|---|
-| [flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra) | 1069 | ⭐ Most complete X index: ~2,900 works + 364 with Recipes, 12 categories, bundled agent skill |
-| [w1379/Edinburgh-Through-the-Lens](https://github.com/w1379/Edinburgh-Through-the-Lens) | 328 | Astra + Codex + Blender reconstruction of rainy Old Town Edinburgh |
-| [momozi1996/awesome-gpt-6.3-astra-games](https://github.com/momozi1996/awesome-gpt-6.3-astra-games) | 309 | 154+ browser mini-games + 165 original prompt units |
-| [BeatAPI/awesome-3d-prompts](https://github.com/BeatAPI/awesome-3d-prompts) | 108 | 306 3D prompts + Persistent blueprints (Blender / Three.js) |
-| [cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases](https://github.com/cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases) | 164 | Community cases & usage guide in 11 languages |
-| [VR-Jobs/ChatGPT-6.3-Astra-1000-Video-Prompts](https://github.com/VR-Jobs/ChatGPT-6.3-Astra-1000-Video-Prompts) | 89 | 1,000 video cases from 815 creators, bilingual CN/EN reference prompts |
-| [carpentry-liu/awesome-astra-3d](https://github.com/carpentry-liu/awesome-astra-3d) | 59 | 3D gallery + source (Blender / Three.js / Unreal) |
-| [fengyiqicoder/awesome-gpt-6.3-astra](https://github.com/fengyiqicoder/awesome-gpt-6.3-astra) | 107 | 473 live works + 233 video demos, links verified |
-| [anstapnever/astra-animation-styles](https://github.com/anstapnever/astra-animation-styles) | 25 | 12 animation styles, copy-paste prompts |
-| [BeatAPI/awesome-gpt-6-3-astra-prompts](https://github.com/BeatAPI/awesome-gpt-6-3-astra-prompts) | 30 | 128 verified prompts + 9 engineering blueprints |
+| [flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra) | 1081 | ⭐ Most complete X index: ~2,900 works + 364 with Recipes, 12 categories, bundled agent skill |
+| [w1379/Edinburgh-Through-the-Lens](https://github.com/w1379/Edinburgh-Through-the-Lens) | 330 | Astra + Codex + Blender reconstruction of rainy Old Town Edinburgh |
+| [momozi1996/awesome-gpt-6.3-astra-games](https://github.com/momozi1996/awesome-gpt-6.3-astra-games) | 315 | 154+ browser mini-games + 165 original prompt units |
+| [BeatAPI/awesome-3d-prompts](https://github.com/BeatAPI/awesome-3d-prompts) | 110 | 306 3D prompts + Persistent blueprints (Blender / Three.js) |
+| [cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases](https://github.com/cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases) | 166 | Community cases & usage guide in 11 languages |
+| [VR-Jobs/ChatGPT-6.3-Astra-1000-Video-Prompts](https://github.com/VR-Jobs/ChatGPT-6.3-Astra-1000-Video-Prompts) | 93 | 1,000 video cases from 815 creators, bilingual CN/EN reference prompts |
+| [carpentry-liu/awesome-astra-3d](https://github.com/carpentry-liu/awesome-astra-3d) | 60 | 3D gallery + source (Blender / Three.js / Unreal) |
+| [fengyiqicoder/awesome-gpt-6.3-astra](https://github.com/fengyiqicoder/awesome-gpt-6.3-astra) | 111 | 473 live works + 233 video demos, links verified |
+| [anstapnever/astra-animation-styles](https://github.com/anstapnever/astra-animation-styles) | 26 | 12 animation styles, copy-paste prompts |
+| [BeatAPI/awesome-gpt-6-3-astra-prompts](https://github.com/BeatAPI/awesome-gpt-6-3-astra-prompts) | 31 | 128 verified prompts + 9 engineering blueprints |
 | [yangzhou-chaofan/awesome-gpt6-astra-game-prompts](https://github.com/yangzhou-chaofan/awesome-gpt6-astra-game-prompts) | 17 | 6 playbook templates + prompt frames |
-| [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | 814 | Open-source skill pack turning coding agents into a video studio |
+| [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | 844 | Open-source skill pack turning coding agents into a video studio |
 
 ---
 
