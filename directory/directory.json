@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 22:21",
+ "updated": "2026-12-30 06:58",
  "total": 775,
  "sources": {
   "flowith-ai/awesome-gpt-6.3-astra": 33,
@@ -7,9 +7,9 @@
   "fengyiqicoder/awesome-gpt-6.3-astra": 229,
   "JackChen-me/awesome-gpt-6.3-astra-games": 32,
   "aigameshq/awesome-astra-games": 373,
-  "vibegamer.io": 177,
+  "vibegamer.io": 178,
   "neongamewall.com": 71,
-  "astra-games.ycombinator.com": 23
+  "astra-games.ycombinator.com": 22
  },
  "entries": [
   {
@@ -153,6 +153,16 @@
    "id": 14
   },
   {
+   "name": "Bugs In The Box",
+   "url": "https://bugs-in-the-box.arisoul.org",
+   "author": "Arisoul",
+   "source": "https://vibegamer.io/game/bugs-in-the-box",
+   "upstream": "vibegamer.io",
+   "genre_hint": "Strategy、Multiplayer、Action、3D、Artillery",
+   "upstream_cover": "https://cdn.vibegamer.io/submissions/8b1824f5-3e3f-4321-bc03-a152614cb0ae-01-cover.webp",
+   "id": 15
+  },
+  {
    "name": "COAST RUSH",
    "url": "https://astra-coast-rush.stripedether5.chatgpt.site/",
    "author": "그린아트",
@@ -160,7 +170,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Racing、3D、Arcade、Action",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/d0229b2a-0070-4bca-b847-c9f16a57c5ab-coast-rush-cover.webp",
-   "id": 15
+   "id": 16
   },
   {
    "name": "CRASHOUT",
@@ -170,7 +180,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Action、Combat、3D",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/2cb1bddf-6fa7-4d78-9aa1-4829b76aff5f-crashout-cover.webp",
-   "id": 16
+   "id": 17
   },
   {
    "name": "Caldera Quay",
@@ -180,7 +190,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Racing、Driving、3D",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/2d8f4f2c-7b8c-4830-8276-5767cae66e48-caldera-quay-cover.webp",
-   "id": 17
+   "id": 18
   },
   {
    "name": "ChronoRush",
@@ -190,7 +200,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Racing、Multiplayer、3D",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/150a4a6e-a5cd-4a1a-b02c-343a8bca4a57-04_-_Sylve_-_Couverture.webp",
-   "id": 18
+   "id": 19
   },
   {
    "name": "Core Line",
@@ -200,7 +210,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Arcade、Simulation、Strategy",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/a0c6b10c-bd35-40c5-9611-10b63fa3a4f1-core-line-cover.jpg",
-   "id": 19
+   "id": 20
   },
   {
    "name": "Costco Run",
@@ -210,7 +220,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Simulation、3D、Cosy",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/7bfeae5d-a6f5-4ee1-a28f-b8f68993129b-costco-run-cover.webp",
-   "id": 20
+   "id": 21
   },
   {
    "name": "DUSTUP",
@@ -220,7 +230,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Shooter、Multiplayer、FPS",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/5f200566-580b-4bab-ab03-f5c8060123b8-dustup-cover.jpg",
-   "id": 21
+   "id": 22
   },
   {
    "name": "Dark Veil",
@@ -230,7 +240,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Shooter、Horror、3D",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/8d96e407-f2c6-4407-b5ed-a513dc766623-dark-veil-cover.jpg",
-   "id": 22
+   "id": 23
   },
   {
    "name": "Dino Run",
@@ -240,7 +250,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Runner、Arcade",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/c298a137-da31-4106-b036-88a912fdab78-dino-run-cover.webp",
-   "id": 23
+   "id": 24
   },
   {
    "name": "EasyGolf 3D",
@@ -250,7 +260,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "3D、Sports、Multiplayer",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/23eba2e5-57f1-4db2-b7f7-d9a92e69e92f-easygolf3d-cover.webp",
-   "id": 24
+   "id": 25
   },
   {
    "name": "Eldermere",
@@ -260,7 +270,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Open world、Adventure、Dark fantasy",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/63c332da-21cc-498c-a163-6f24ba399063-eldermere-cover.webp",
-   "id": 25
+   "id": 26
   },
   {
    "name": "Escalation 2029",
@@ -270,7 +280,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "RTS、Strategy、Simulation",
    "upstream_cover": "https://cdn.vibegamer.io/games/escalation-2029-cover.webp",
-   "id": 26
+   "id": 27
   },
   {
    "name": "Estate Clash",
@@ -280,7 +290,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Simulation、Strategy、Multiplayer",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/c605d5b4-1c95-4618-a761-702f8c08f948-estate-clash-cover.jpg",
-   "id": 27
+   "id": 28
   },
   {
    "name": "Extraction ZERO",
@@ -290,7 +300,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "RTS、Strategy、3D",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/fdfd3885-3ee5-40a0-a077-31c0e5ab57ef-extraction-zero-cover.webp",
-   "id": 28
+   "id": 29
   },
   {
    "name": "FROSTLINE",
@@ -300,7 +310,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Racing、Driving、3D",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/bd1621bd-c88f-47f9-8bbd-6a362ee44d46-frostline-cover.webp",
-   "id": 29
+   "id": 30
   },
   {
    "name": "Firework Letters",
@@ -310,7 +320,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Puzzle、Cosy、Party",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/1839bb92-8f3b-4771-bf66-ef2d19f3c763-firework-letters-cover.webp",
-   "id": 30
+   "id": 31
   },
   {
    "name": "Glühwerk",
@@ -320,7 +330,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Puzzle、Strategy、Adventure",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/6d65812e-cc84-4a35-9c48-e3c86d313079-gl-hwerk-cover.webp",
-   "id": 31
+   "id": 32
   },
   {
    "name": "Guizang Isle",
@@ -330,7 +340,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Cosy、Sandbox、3D",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/42699fab-ecb2-4573-a76c-c838b135f3d6-guizang-isle-cover.webp",
-   "id": 32
+   "id": 33
   },
   {
    "name": "Hearthback",
@@ -340,7 +350,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "RPG、Adventure、Open world",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/fd4264ac-0b44-4e7f-9f80-56860151463c-hearthback-cover.webp",
-   "id": 33
+   "id": 34
   },
   {
    "name": "Hell Yeah! Marines Drift",
@@ -350,7 +360,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Racing、Shooter、Co-op",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/5f15e913-7f48-46a1-8b7f-bd03750e0c3b-hell-yeah-marines-drift-cover.webp",
-   "id": 34
+   "id": 35
   },
   {
    "name": "Highwater",
@@ -360,7 +370,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Adventure、Exploration、3D",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/04ef8e45-fbaf-422e-894c-438f32904302-highwater-cover.jpg",
-   "id": 35
+   "id": 36
   },
   {
    "name": "Home by the Light",
@@ -370,7 +380,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Adventure、Simulation、3D",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/60d29d2c-b3ad-4e52-8f68-953ada307c52-home-by-the-light-cover.webp",
-   "id": 36
+   "id": 37
   },
   {
    "name": "Iron Maw",
@@ -380,7 +390,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Racing、Action、3D",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/0cbc1b43-c998-4ca0-85cd-6f8fc6ac219a-iron-maw-cover.jpg",
-   "id": 37
+   "id": 38
   },
   {
    "name": "KIDUL",
@@ -390,7 +400,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Adventure、3D、Story",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/11c2b2c7-bdd0-42ef-9dbe-a6daeaebca15-kidul-cover.jpg",
-   "id": 38
+   "id": 39
   },
   {
    "name": "Koharu Village",
@@ -400,7 +410,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "3D、Cosy、Adventure",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/a3050e59-52d8-4920-9bcb-472e246101b3-koharu-village-cover.webp",
-   "id": 39
+   "id": 40
   },
   {
    "name": "Kudowa-Zdrój",
@@ -409,8 +419,8 @@
    "source": "https://vibegamer.io/game/kudowa-zdroj",
    "upstream": "vibegamer.io",
    "genre_hint": "Exploration、3D、Simulation、Action、Open world",
-   "upstream_cover": "https://cdn.vibegamer.io/submissions/86444e43-43b0-4b2f-8c57-f9dc9e769823-01-Pump-Room.webp",
-   "id": 40
+   "upstream_cover": "https://cdn.vibegamer.io/submissions/c0c847b1-3d5a-40e7-8c5c-b79c607af6b1-01-Liczyrzepa.webp",
+   "id": 41
   },
   {
    "name": "Kuroshio Grand Tank",
@@ -420,7 +430,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Simulation、Cosy、3D",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/b19a6b98-b6c2-4ed9-97f6-7e77eae77cce-kuroshio-grand-tank-cover.webp",
-   "id": 41
+   "id": 42
   },
   {
    "name": "Kōenji Station",
@@ -430,7 +440,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Exploration、Relaxing、3D",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/da651d1d-a3c7-43a6-a780-0545c2feea6b-koenji-station-cover.jpg",
-   "id": 42
+   "id": 43
   },
   {
    "name": "Meridian",
@@ -440,7 +450,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Driving、Simulation、3D",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/8a2b2136-3568-437b-b1fc-73c4be806007-meridian-drive-cover.webp",
-   "id": 43
+   "id": 44
   },
   {
    "name": "Mirai Bay",
@@ -450,7 +460,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Fishing、Cosy、3D",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/0ad29034-4f6e-44e6-a163-202877276a38-mirai-bay-cover.jpg",
-   "id": 44
+   "id": 45
   },
   {
    "name": "Monaco Grand Prix",
@@ -460,7 +470,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Racing、Driving、3D",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/ec33fac6-a91d-4af5-8968-442ccaf5e4cc-monaco-grand-prix-cover.jpg",
-   "id": 45
+   "id": 46
   },
   {
    "name": "Mothlight",
@@ -470,7 +480,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Platformer、Cosy、Casual",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/47db5ef6-728f-45df-a10f-2e7f82738166-mothlight-cover.jpg",
-   "id": 46
+   "id": 47
   },
   {
    "name": "Nocturne",
@@ -480,7 +490,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Adventure、3D",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/1096cd6b-aac3-4ed9-8876-643e8db0a88e-nocturne-cover.webp",
-   "id": 47
+   "id": 48
   },
   {
    "name": "One Square Metre",
@@ -490,7 +500,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "3D、Cosy、Simulation",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/fedec98e-e323-4409-b73a-5773b5ccef94-one-square-metre-cover.webp",
-   "id": 48
+   "id": 49
   },
   {
    "name": "OpenShanshui",
@@ -500,7 +510,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "3D、Flight、Open world",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/3ae525a7-0aee-427c-aff4-2b6236302887-openshanshui-cover.webp",
-   "id": 49
+   "id": 50
   },
   {
    "name": "Pip",
@@ -510,7 +520,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Simulation、Cosy、3D",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/9a855c80-30d0-4f0a-83d8-d37c9a2d85ec-pip-cover.jpg",
-   "id": 50
+   "id": 51
   },
   {
    "name": "Pocket Arcade",
@@ -520,7 +530,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Arcade、Casual、Retro",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/0cf7b754-2c32-4d21-bf65-372c009aa437-pocket-arcade-cover.jpg",
-   "id": 51
+   "id": 52
   },
   {
    "name": "Pocket Atlas",
@@ -530,7 +540,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Sports、Physics、Arcade",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/611f09bd-a58e-4089-a51b-f119199a8b37-pocketatlas-cover.webp",
-   "id": 52
+   "id": 53
   },
   {
    "name": "Press It All",
@@ -540,7 +550,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Sandbox、Simulation、3D",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/10c47f62-a9f1-49ce-9ea8-fcfc2fc9b22c-press-it-all-cover.jpg",
-   "id": 53
+   "id": 54
   },
   {
    "name": "Puerto Vertical",
@@ -550,7 +560,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Racing、3D、Sports",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/c723b0bb-93ba-45a5-b0f2-b1d69a0a7333-puerto-vertical-cover.jpg",
-   "id": 54
+   "id": 55
   },
   {
    "name": "Puneri Dhavpal",
@@ -560,7 +570,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Driving、Open world、Simulation",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/e925f9ec-d04e-4d0d-95ad-12dea4db6d53-puneri-dhavpal-cover.webp",
-   "id": 55
+   "id": 56
   },
   {
    "name": "RALLY: Into the Storm",
@@ -570,7 +580,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Racing、Simulation、3D",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/eb32a52b-af46-4271-a040-1fca18546669-rally-into-the-storm-cover.webp",
-   "id": 56
+   "id": 57
   },
   {
    "name": "REDSHIFT DEMO",
@@ -580,7 +590,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Action、Shooter、3D",
    "upstream_cover": "https://cdn.vibegamer.io/games/redshift-demo/1798510081631-cover-16x9.webp",
-   "id": 57
+   "id": 58
   },
   {
    "name": "RIFTCROWN",
@@ -590,7 +600,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "RTS、Strategy、3D",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/17bcd55b-1c06-4977-883f-62b065ab3f44-riftcrown-cover.webp",
-   "id": 58
+   "id": 59
   },
   {
    "name": "Rage Room",
@@ -600,7 +610,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "3D、Physics、Sandbox",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/697915ec-7e7f-45fd-b9e1-7741464e2dee-rage-room-cover.webp",
-   "id": 59
+   "id": 60
   },
   {
    "name": "Rain Stage VIII · Apex Trails",
@@ -610,7 +620,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Racing、3D、Multiplayer",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/0099215c-f0c1-4c07-a48d-7ae00d79426a-rain-stage-viii-cover.jpg",
-   "id": 60
+   "id": 61
   },
   {
    "name": "Resonance: The Echo Isles",
@@ -620,7 +630,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Adventure、Exploration、Cosy",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/a40c6585-75a2-4160-9738-20b29cfc0e71-resonance-the-echo-isles-cover.jpg",
-   "id": 61
+   "id": 62
   },
   {
    "name": "Rock Rock Rock",
@@ -630,7 +640,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "3D、Co-op、Action",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/1ff10c1c-75e2-469c-9df6-6fa62058f5e8-rock-rock-rock-cover.webp",
-   "id": 62
+   "id": 63
   },
   {
    "name": "SHIFTFORGE",
@@ -640,7 +650,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Combat、Shooter、3D",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/a5d80f8b-b431-4c05-aeb9-5579993b8c0a-shiftforge-cover.webp",
-   "id": 63
+   "id": 64
   },
   {
    "name": "SLOP HEAVEN: ASCENSION",
@@ -650,7 +660,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Adventure、Open world、3D",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/38a96490-7c44-43bf-a39b-934f56ed4fb6-slop-heaven-ascension-cover.webp",
-   "id": 64
+   "id": 65
   },
   {
    "name": "STEEL CRAWLERS",
@@ -660,7 +670,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Action、Shooter、3D",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/37bab727-48bf-481f-9f4a-4508e503dd58-steel-crawlers-cover.jpg",
-   "id": 65
+   "id": 66
   },
   {
    "name": "STILLWILD",
@@ -670,7 +680,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Shooter、Action、3D",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/51af96c0-16a1-461b-8e3c-6cee2f8ae375-stillwild-cover.webp",
-   "id": 66
+   "id": 67
   },
   {
    "name": "SUNBREAK",
@@ -680,7 +690,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "FPS、Shooter、3D",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/8a47bd9b-f2ba-4627-ac4f-f62da2b36deb-sunbreak-cover.webp",
-   "id": 67
+   "id": 68
   },
   {
    "name": "Sand Man",
@@ -690,7 +700,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Action、3D、Arcade",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/c6814c5b-6b4b-489e-acea-ec76737be764-sand-man-cover.jpg",
-   "id": 68
+   "id": 69
   },
   {
    "name": "Schatzi & Schatzi · The Last Show",
@@ -700,7 +710,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Action、Combat、Co-op",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/cdc062a4-f929-48c2-81d8-4505c94c3587-schatzi-schatzi-the-last-show-cover.webp",
-   "id": 69
+   "id": 70
   },
   {
    "name": "Skybound Press (云上活字局)",
@@ -710,7 +720,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Platformer、Adventure、3D",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/9e35c6d1-e08e-4030-bd68-3647c979bef3-skybound-press-cover.jpg",
-   "id": 70
+   "id": 71
   },
   {
    "name": "Skyline Run",
@@ -720,7 +730,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Driving、Simulation、3D",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/d175f2ad-1e51-4f73-8111-b7b558b02018-skyline-run-cover.webp",
-   "id": 71
+   "id": 72
   },
   {
    "name": "SlopQWOP",
@@ -730,7 +740,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "3D、Physics、Sports",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/82d01f5b-3d1e-4b46-b1eb-f6d471fb0f0f-slopqwop-cover.webp",
-   "id": 72
+   "id": 73
   },
   {
    "name": "Starfall Vale",
@@ -740,7 +750,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "3D、Adventure、Sandbox",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/02874b3e-75f8-4cb2-ae20-45000bef6bfd-starfall-vale-cover.webp",
-   "id": 73
+   "id": 74
   },
   {
    "name": "Sunbreak Ultra",
@@ -750,7 +760,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Shooter、Arcade、2D",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/eebdc1c6-705e-4338-a82b-e5a8ca664b22-sunbreak-ultra-cover.webp",
-   "id": 74
+   "id": 75
   },
   {
    "name": "Sunwake",
@@ -760,7 +770,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "3D、Racing、Arcade",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/295e3093-6fb1-4ea3-a2bb-a2758098da67-sunwake-cover.webp",
-   "id": 75
+   "id": 76
   },
   {
    "name": "Tenochtitlan: Flight of the Eagle",
@@ -770,7 +780,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "3D、Flight、Open world",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/e827793c-d51b-46b5-909d-c92f8d61530c-tenochtitlan-flight-of-the-eagle-cover.webp",
-   "id": 76
+   "id": 77
   },
   {
    "name": "The Bell Pond",
@@ -780,7 +790,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Puzzle、Cosy、Casual",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/8607eb99-52da-471e-8ccc-d0bc4fee1161-the-bell-pond-cover.jpg",
-   "id": 77
+   "id": 78
   },
   {
    "name": "The Day You Were Born",
@@ -790,7 +800,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Racing、Action、3D",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/67d5a58b-5033-4892-8471-bb4926ae07e9-the-day-you-were-born-cover.jpg",
-   "id": 78
+   "id": 79
   },
   {
    "name": "The Sea That Swims",
@@ -800,7 +810,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Adventure、Flight、3D",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/3111a7e0-e5dd-4c33-b563-8b8c08c5101c-the-sea-that-swims-cover.webp",
-   "id": 79
+   "id": 80
   },
   {
    "name": "The Silent Ward",
@@ -810,7 +820,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "3D、Horror、Adventure",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/cb73b80c-365c-4be5-a56d-b86c5c62c3db-silent-ward-404-cover.webp",
-   "id": 80
+   "id": 81
   },
   {
    "name": "Throne of Cinders",
@@ -820,7 +830,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Action、RPG、Dark fantasy",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/b288c742-01f2-4ce9-821b-04990afe9e72-throne-of-cinders-cover.webp",
-   "id": 81
+   "id": 82
   },
   {
    "name": "Tiforia Football",
@@ -830,7 +840,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Football、Sports、3D、Multiplayer、Simulation",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/3cee47bd-b404-40ac-b6f0-5676b049b836-tiforia-football-cover.webp",
-   "id": 82
+   "id": 83
   },
   {
    "name": "Tokyo Subway Simulator",
@@ -840,7 +850,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Simulation、Driving、3D",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/a16f5f84-5dc9-4cc4-b4ca-e04404751c21-tokyo-subway-sim-cover.webp",
-   "id": 83
+   "id": 84
   },
   {
    "name": "Turf Earth",
@@ -850,7 +860,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Multiplayer、Cosy、Combat",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/28b59a6a-485b-46bb-8649-ab6c4b74478f-turf-earth-cover.webp",
-   "id": 84
+   "id": 85
   },
   {
    "name": "UKRAINA FPV",
@@ -860,7 +870,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Simulation、Flight、3D、Action、Combat",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/cca400c9-73f4-4fb5-9dd1-099b29b4c84d-cover.webp",
-   "id": 85
+   "id": 86
   },
   {
    "name": "Unleash the Avatar",
@@ -870,7 +880,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Action、Combat、3D",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/94049fbd-ae50-4573-bfe9-80918905526b-unleash-the-avatar-cover.webp",
-   "id": 86
+   "id": 87
   },
   {
    "name": "Uno com Escada",
@@ -880,7 +890,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "3D、Racing",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/2de515fe-9962-4de9-b1dd-f3f6d2690efa-uno-com-escada-cover.webp",
-   "id": 87
+   "id": 88
   },
   {
    "name": "Wickfall",
@@ -890,7 +900,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Platformer、Arcade、Pixel",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/e3e09eee-80c8-4e33-b32a-cd8ac243d1e4-wickfall-cover.jpg",
-   "id": 88
+   "id": 89
   },
   {
    "name": "Wildrush Bahia Sol",
@@ -900,7 +910,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Open world、Driving、Monsters",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/8eeca455-59dd-47d3-95f7-56e448d48b26-wildrush-bahia-sol-cover.webp",
-   "id": 89
+   "id": 90
   },
   {
    "name": "Wings of Atlas",
@@ -910,7 +920,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "RPG、Multiplayer、3D",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/2c1fdfaf-9e1a-4faa-9488-2ad63bf2ff1a-wings-of-atlas-cover.jpg",
-   "id": 90
+   "id": 91
   },
   {
    "name": "Wizardverse",
@@ -920,7 +930,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Flight、Racing、3D",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/d7e17fd9-b651-49a0-a758-b6a3bac6c0d1-wizardverse-cover.jpg",
-   "id": 91
+   "id": 92
   },
   {
    "name": "Wreck Chengdu",
@@ -930,7 +940,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Open world、Sandbox、Action",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/62dc5ce1-cf79-41f2-b8b1-1efc6ab80e52-wreck-chengdu-cover.webp",
-   "id": 92
+   "id": 93
   },
   {
    "name": "Wrong Corner",
@@ -940,7 +950,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Puzzle、Educational、2D",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/18bfb929-91af-4fa2-8b37-569a3af6eef3-wrong-corner-cover.webp",
-   "id": 93
+   "id": 94
   },
   {
    "name": "一年ひとふで",
@@ -950,7 +960,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Simulation、Cosy、2D",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/c90a8e4d-f58f-4536-ae19-70944619a0ca-kotoshi-no-kanji-cover.webp",
-   "id": 94
+   "id": 95
   },
   {
    "name": "剑引星河",
@@ -960,7 +970,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Action、Combat、3D",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/005348d0-0cfb-49d8-b90f-b16abd455df7-jianyin-xinghe-cover.webp",
-   "id": 95
+   "id": 96
   },
   {
    "name": "抱抱菜园",
@@ -970,7 +980,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Strategy、Cosy、3D",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/834b2db4-e78f-41b0-b948-16fbd432bf54-hugsprout-cover.webp",
-   "id": 96
+   "id": 97
   },
   {
    "name": "雾隐山门",
@@ -980,7 +990,7 @@
    "upstream": "vibegamer.io",
    "genre_hint": "Action、Roguelite、3D",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/7e236d0d-53b4-4230-aed9-091220de9ec3-wuyin-shanmen-cover.jpg",
-   "id": 97
+   "id": 98
   },
   {
    "name": "16 Worlds · 淘汰生存模式",
@@ -989,7 +999,7 @@
    "source": "https://x.com/MeticulAi/status/2132852738375688354",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 98
+   "id": 99
   },
   {
    "name": "1on1 JAM",
@@ -997,7 +1007,7 @@
    "author": "@cemnahit",
    "source": "https://x.com/cemnahit/status/2134012526132179212",
    "upstream": "fengyiqicoder",
-   "id": 99
+   "id": 100
   },
   {
    "name": "2.5D",
@@ -1006,7 +1016,7 @@
    "source": "https://x.com/earthtojake/status/2131870709098107222",
    "upstream": "fengyiqicoder",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/8ce79332dd17ce11f7befb43b7c7ae7c-spiderman-trailer-poster.jpg",
-   "id": 100
+   "id": 101
   },
   {
    "name": "20 分钟做成、不用图片 API 的游戏",
@@ -1015,7 +1025,7 @@
    "source": "https://x.com/looper_in_time/status/2131687745214914763",
    "upstream": "flowith-ai",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/e0cc2850-6e1b-4e74-9f7a-ed4c812ea526-sunflower-drive-cover.webp",
-   "id": 101
+   "id": 102
   },
   {
    "name": "29 分钟做出的赛车游戏",
@@ -1024,7 +1034,7 @@
    "source": "https://x.com/PlayAstrocade/status/2131795096723206491",
    "upstream": "flowith-ai",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/42cf00b3-04c6-4071-9b3f-54d274f317dd-skyrift-sky-city-racing-cover.jpg",
-   "id": 102
+   "id": 103
   },
   {
    "name": "3D 水族箱模拟游戏",
@@ -1033,7 +1043,7 @@
    "source": "https://x.com/DeryaTR_/status/2131476340490580220",
    "upstream": "flowith-ai",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/8dc5101b-f3eb-47a2-ac7a-e2849dda6797-stillwater-cover.webp",
-   "id": 103
+   "id": 104
   },
   {
    "name": "3D 滑板游戏 Sunbreak Skate",
@@ -1041,7 +1051,7 @@
    "author": "@meow2149",
    "source": "https://x.com/meow2149/status/2131490628240625900",
    "upstream": "flowith-ai",
-   "id": 104
+   "id": 105
   },
   {
    "name": "55 MAN",
@@ -1052,7 +1062,7 @@
    "genre_hint": "Action",
    "upstream_cover": "https://neongamewall.com/covers/55-man.jpg",
    "upstream_page": "https://neongamewall.com/game/55-man",
-   "id": 105
+   "id": 106
   },
   {
    "name": "6.3 做出并微调的游戏赛道",
@@ -1060,7 +1070,7 @@
    "author": "@CHAPTER0423",
    "source": "https://x.com/CHAPTER0423/status/2131675129444958589",
    "upstream": "flowith-ai",
-   "id": 106
+   "id": 107
   },
   {
    "name": "ABYSSAL: The Last Transmission（水下探索）",
@@ -1070,7 +1080,7 @@
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 探索",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/0abb7ccf-2be8-403f-a167-cf0899a0e332-abyssal-the-last-current-cover.jpg",
-   "id": 107
+   "id": 108
   },
   {
    "name": "AEGIS",
@@ -1079,7 +1089,7 @@
    "source": "https://x.com/Mnilax/status/2132578313331941823",
    "upstream": "fengyiqicoder",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/40d466ce-40d0-4eb0-ad33-3df1a637d29c-aegis-flight-cover.webp",
-   "id": 108
+   "id": 109
   },
   {
    "name": "AERA Orbital Lift",
@@ -1089,7 +1099,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Flight & Space",
    "model": "GPT-6.3 Astra",
-   "id": 109
+   "id": 110
   },
   {
    "name": "AFTERBURN（垂直驾驶与推进器）",
@@ -1098,7 +1108,7 @@
    "source": "https://x.com/thatsavant/status/2133413497325142429",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 110
+   "id": 111
   },
   {
    "name": "AGI Racer",
@@ -1108,7 +1118,19 @@
    "upstream": "aigameshq",
    "genre_hint": "Racing & Driving",
    "model": "GPT-6.3 Astra",
-   "id": 111
+   "id": 112
+  },
+  {
+   "name": "AGI Tennis",
+   "url": "https://agitennis.online/",
+   "author": "Sankalp Singh",
+   "source": "https://astra-games.ycombinator.com/g/agi-tennis-2ip",
+   "upstream": "astra-games.ycombinator.com",
+   "genre_hint": "",
+   "model": "GPT-6.3 Astra",
+   "upstream_cover": "https://astra-games.ycombinator.com/g/agi-tennis-2ip/card.png",
+   "upstream_page": "https://astra-games.ycombinator.com/g/agi-tennis-2ip",
+   "id": 113
   },
   {
    "name": "APEX Free Drive",
@@ -1118,7 +1140,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Racing & Driving",
    "model": "GPT-6.3 Astra",
-   "id": 112
+   "id": 114
   },
   {
    "name": "APEX: San Francisco",
@@ -1126,7 +1148,7 @@
    "author": "@handotdev",
    "source": "https://x.com/handotdev/status/2132199833381564776",
    "upstream": "fengyiqicoder",
-   "id": 113
+   "id": 115
   },
   {
    "name": "ARES: Mars Ride",
@@ -1134,7 +1156,7 @@
    "author": "@DeaglePc",
    "source": "https://x.com/DeaglePc/status/2131727399922381299",
    "upstream": "fengyiqicoder",
-   "id": 114
+   "id": 116
   },
   {
    "name": "Above the Forgotten Kingdom",
@@ -1142,7 +1164,7 @@
    "author": "@pradeepXkapoor",
    "source": "https://x.com/pradeepXkapoor/status/2132774197252464838",
    "upstream": "fengyiqicoder",
-   "id": 115
+   "id": 117
   },
   {
    "name": "Afterburn · Rocket Racing",
@@ -1151,7 +1173,7 @@
    "source": "https://x.com/akshdeeps_001/status/2131787642203451597",
    "upstream": "fengyiqicoder",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/57ecd78e-77d4-45b4-b111-9e01b0ee4a22-afterburn-racing-cover.jpg",
-   "id": 116
+   "id": 118
   },
   {
    "name": "Afterglow Mumbai（孟买驾驶）",
@@ -1160,7 +1182,7 @@
    "source": "https://x.com/yaashasviii/status/2132765665249603808",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 117
+   "id": 119
   },
   {
    "name": "Afterlight: Piscine des Ormes（泳池光影漫游）",
@@ -1170,7 +1192,7 @@
    "upstream": "momozi1996",
    "genre_hint": "探索",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/67f51a2b-a269-4fb1-ae1a-91284c6dfd13-afterlight-cover.webp",
-   "id": 118
+   "id": 120
   },
   {
    "name": "Aftershock, a Destruction Game",
@@ -1179,7 +1201,7 @@
    "source": "",
    "upstream": "JackChen-me",
    "upstream_site": "agentplugins.pro",
-   "id": 119
+   "id": 121
   },
   {
    "name": "Age of Vibe Coders / Earthworks RTS",
@@ -1188,7 +1210,7 @@
    "source": "https://x.com/Linus_K_AI/status/2132961487602040982",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 120
+   "id": 122
   },
   {
    "name": "Agent of Somebody",
@@ -1198,7 +1220,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Adventure & RPG",
    "model": "GPT-6.3 Astra",
-   "id": 121
+   "id": 123
   },
   {
    "name": "Akiba Vacuum（吸尽秋叶原）",
@@ -1207,7 +1229,7 @@
    "source": "https://x.com/haiz_ai/status/2132124044703273370",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 独立游戏",
-   "id": 122
+   "id": 124
   },
   {
    "name": "Alpine Rush",
@@ -1217,7 +1239,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Sports",
    "model": "GPT-6.3 Astra",
-   "id": 123
+   "id": 125
   },
   {
    "name": "Ancient Siege",
@@ -1225,7 +1247,7 @@
    "author": "@petergostev",
    "source": "https://x.com/petergostev/status/2131849657462456730",
    "upstream": "fengyiqicoder",
-   "id": 124
+   "id": 126
   },
   {
    "name": "Angkot Balap",
@@ -1235,7 +1257,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Racing & Driving",
    "model": "GPT-6.3 Astra",
-   "id": 125
+   "id": 127
   },
   {
    "name": "Ants of Empire",
@@ -1245,7 +1267,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Strategy",
    "model": "GPT-6.3 Astra",
-   "id": 126
+   "id": 128
   },
   {
    "name": "Apex Coast（跑车海岸）",
@@ -1254,7 +1276,7 @@
    "source": "https://x.com/Sarut0biSasuke/status/2132138999632343248",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 独立游戏",
-   "id": 127
+   "id": 129
   },
   {
    "name": "Apex Court（3D篮球）",
@@ -1263,7 +1285,7 @@
    "source": "https://x.com/brandontroberts/status/2131530332562149711",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 3D",
-   "id": 128
+   "id": 130
   },
   {
    "name": "Apex Grid, a Formula Racing Game with 40 Circuits",
@@ -1272,7 +1294,7 @@
    "source": "",
    "upstream": "JackChen-me",
    "upstream_site": "agentplugins.pro",
-   "id": 129
+   "id": 131
   },
   {
    "name": "Apex Padel VR",
@@ -1282,7 +1304,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Sports",
    "model": "GPT-6.3 Astra",
-   "id": 130
+   "id": 132
   },
   {
    "name": "Apex Rush",
@@ -1292,7 +1314,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Racing & Driving",
    "model": "GPT-6.3 Astra",
-   "id": 131
+   "id": 133
   },
   {
    "name": "Apex: Palmer Racing Simulator",
@@ -1302,7 +1324,19 @@
    "upstream": "aigameshq",
    "genre_hint": "Racing & Driving",
    "model": "GPT-6.3 Astra",
-   "id": 132
+   "id": 134
+  },
+  {
+   "name": "Are You Leaving?",
+   "url": "https://are-you-leaving.vercel.app/",
+   "author": "@SrinivasSi78619",
+   "source": "https://x.com/SrinivasSi78619/status/2137917222605713843",
+   "upstream": "astra-games.ycombinator.com",
+   "genre_hint": "",
+   "model": "GPT-6.3 Astra",
+   "upstream_cover": "https://astra-games.ycombinator.com/g/are-you-leaving-2je/card.png",
+   "upstream_page": "https://astra-games.ycombinator.com/g/are-you-leaving-2je",
+   "id": 135
   },
   {
    "name": "Asgard Flying Sim（阿斯加德飞行）",
@@ -1312,7 +1346,7 @@
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 探索",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/66a64473-3bc4-4d83-baf7-10451ceaf3d2-asgard-sunwing-cover.webp",
-   "id": 133
+   "id": 136
   },
   {
    "name": "Asgard — Sunwing",
@@ -1320,7 +1354,7 @@
    "author": "@aniketjart",
    "source": "https://x.com/aniketjart/status/2132272999688737101",
    "upstream": "fengyiqicoder",
-   "id": 134
+   "id": 137
   },
   {
    "name": "Ash Crown",
@@ -1328,7 +1362,7 @@
    "author": "@DavidPlakon",
    "source": "",
    "upstream": "fengyiqicoder",
-   "id": 135
+   "id": 138
   },
   {
    "name": "Ash in Shibuya",
@@ -1339,7 +1373,7 @@
    "genre_hint": "Exploration",
    "model": "GPT-6.3 Astra",
    "upstream_cover": "https://astra-games.ycombinator.com/g/ash-in-shibuya-2if/card.png",
-   "id": 136
+   "id": 139
   },
   {
    "name": "Ashen Bell III（骑龙中世纪RPG）",
@@ -1349,7 +1383,7 @@
    "upstream": "momozi1996",
    "genre_hint": "",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/f77ce00b-8b8d-4e70-9f0a-00219ab74fc2-ashen-bell-iii-cover.jpg",
-   "id": 137
+   "id": 140
   },
   {
    "name": "Ashen Pass（类只狼）",
@@ -1358,7 +1392,7 @@
    "source": "https://x.com/daniel_nguyenx/status/2132135005736579397",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / RPG",
-   "id": 138
+   "id": 141
   },
   {
    "name": "Asia I · Bunker City",
@@ -1366,7 +1400,7 @@
    "author": "@bnj",
    "source": "https://x.com/bnj/status/2133297057544970686",
    "upstream": "fengyiqicoder",
-   "id": 139
+   "id": 142
   },
   {
    "name": "Asterwind Online",
@@ -1376,7 +1410,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Adventure & RPG",
    "model": "GPT-6.3 Astra",
-   "id": 140
+   "id": 143
   },
   {
    "name": "Astra Vice",
@@ -1386,7 +1420,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Action",
    "model": "GPT-6.3 Astra",
-   "id": 141
+   "id": 144
   },
   {
    "name": "Astra vs Neon · JS神经网络坦克",
@@ -1395,7 +1429,7 @@
    "source": "https://x.com/bebuu_ai/status/2132846252375363699",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 142
+   "id": 145
   },
   {
    "name": "AstraLinks",
@@ -1403,7 +1437,7 @@
    "author": "@johnfurr538500",
    "source": "https://x.com/johnfurr538500/status/2131847914754601235",
    "upstream": "fengyiqicoder",
-   "id": 143
+   "id": 146
   },
   {
    "name": "Astral War",
@@ -1413,7 +1447,19 @@
    "upstream": "aigameshq",
    "genre_hint": "Shooter",
    "model": "GPT-6 Astra",
-   "id": 144
+   "id": 147
+  },
+  {
+   "name": "Asuwa: Town of Water",
+   "url": "https://asuwa-castle-town-showcase.gomafu.chatgpt.site/",
+   "author": "Hide Naga",
+   "source": "https://astra-games.ycombinator.com/g/asuwa-town-of-water-2jt",
+   "upstream": "astra-games.ycombinator.com",
+   "genre_hint": "",
+   "model": "GPT-6.3 Astra",
+   "upstream_cover": "https://astra-games.ycombinator.com/g/asuwa-town-of-water-2jt/card.png",
+   "upstream_page": "https://astra-games.ycombinator.com/g/asuwa-town-of-water-2jt",
+   "id": 148
   },
   {
    "name": "Atlas（地球规模开放世界）",
@@ -1422,7 +1468,7 @@
    "source": "https://x.com/talkaboutdesign/status/2132988563956408321",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 145
+   "id": 149
   },
   {
    "name": "Auranthe",
@@ -1433,7 +1479,7 @@
    "genre_hint": "Sandbox",
    "upstream_cover": "https://neongamewall.com/covers/auranthe.jpg",
    "upstream_page": "https://neongamewall.com/game/auranthe",
-   "id": 146
+   "id": 150
   },
   {
    "name": "Aurora Atelier（开放世界赛车）",
@@ -1442,7 +1488,7 @@
    "source": "https://x.com/SadAlbert10/status/2133264841557324229",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 147
+   "id": 151
   },
   {
    "name": "BEND IT!",
@@ -1450,7 +1496,7 @@
    "author": "@paji_a",
    "source": "https://x.com/paji_a/status/2132100514242572469",
    "upstream": "fengyiqicoder",
-   "id": 148
+   "id": 152
   },
   {
    "name": "BIND",
@@ -1460,7 +1506,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Arcade & Casual",
    "model": "GPT-6.3 Astra",
-   "id": 149
+   "id": 153
   },
   {
    "name": "BLACKSITE — Containment Breach",
@@ -1468,7 +1514,7 @@
    "author": "@AlfinCodes",
    "source": "https://x.com/AlfinCodes/status/2132760371601817730",
    "upstream": "fengyiqicoder",
-   "id": 150
+   "id": 154
   },
   {
    "name": "BLACKTIDE（海盗船炮战）",
@@ -1478,7 +1524,7 @@
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 海战",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/e9158d3f-422a-4a3f-b28b-dfb199d48e5d-blacktide-cover.webp",
-   "id": 151
+   "id": 155
   },
   {
    "name": "BREAK",
@@ -1487,7 +1533,7 @@
    "source": "https://x.com/ice_n_game/status/2131776728871887106",
    "upstream": "fengyiqicoder",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/cf1d9224-a042-410d-b7d1-5da3d382d274-break-cover.webp",
-   "id": 152
+   "id": 156
   },
   {
    "name": "Bajamar（写实FPS）",
@@ -1496,7 +1542,7 @@
    "source": "https://x.com/JuanjoSC/status/2131678778355077358",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 射击",
-   "id": 153
+   "id": 157
   },
   {
    "name": "Bakery Escape",
@@ -1504,7 +1550,7 @@
    "author": "@byaarav",
    "source": "https://x.com/byaarav/status/2132896123400736948",
    "upstream": "fengyiqicoder",
-   "id": 154
+   "id": 158
   },
   {
    "name": "Bakusou C1 — Tokyo's inner loop at 1,000 km/h",
@@ -1512,7 +1558,7 @@
    "author": "@9ura00",
    "source": "https://x.com/9ura00/status/2132500224296042728",
    "upstream": "fengyiqicoder",
-   "id": 155
+   "id": 159
   },
   {
    "name": "BaroviAstra（D&D巴洛维亚飞行）",
@@ -1521,19 +1567,7 @@
    "source": "https://x.com/theLazyLuigi/status/2131795643161252294",
    "upstream": "momozi1996",
    "genre_hint": "探索",
-   "id": 156
-  },
-  {
-   "name": "Battle Balls — Pit League",
-   "url": "https://battle-balls-pit-league.netlify.app/",
-   "author": "peto mo",
-   "source": "https://astra-games.ycombinator.com/g/battle-balls-pit-league-2gg",
-   "upstream": "astra-games.ycombinator.com",
-   "genre_hint": "",
-   "model": "GPT-6.3 Astra",
-   "upstream_cover": "https://astra-games.ycombinator.com/g/battle-balls-pit-league-2gg/card.png",
-   "upstream_page": "https://astra-games.ycombinator.com/g/battle-balls-pit-league-2gg",
-   "id": 157
+   "id": 160
   },
   {
    "name": "Bay Run San Francisco",
@@ -1543,7 +1577,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Racing & Driving",
    "model": "GPT-6.3 Astra",
-   "id": 158
+   "id": 161
   },
   {
    "name": "Baycrush",
@@ -1553,7 +1587,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Arcade & Casual",
    "model": "GPT-6.3 Astra",
-   "id": 159
+   "id": 162
   },
   {
    "name": "Bayline",
@@ -1563,7 +1597,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Simulation",
    "model": "GPT-6.3 Astra",
-   "id": 160
+   "id": 163
   },
   {
    "name": "Beautiful Lake（湖畔互动）",
@@ -1572,7 +1606,7 @@
    "source": "https://x.com/TAbrodi/status/2131879741959315526",
    "upstream": "momozi1996",
    "genre_hint": "独立游戏",
-   "id": 161
+   "id": 164
   },
   {
    "name": "Become the Wind",
@@ -1580,7 +1614,7 @@
    "author": "@sunset_evm",
    "source": "https://x.com/sunset_evm/status/2131892092071027066",
    "upstream": "fengyiqicoder",
-   "id": 162
+   "id": 165
   },
   {
    "name": "Bellmore, a Game About Bells",
@@ -1589,7 +1623,7 @@
    "source": "",
    "upstream": "JackChen-me",
    "upstream_site": "agentplugins.pro",
-   "id": 163
+   "id": 166
   },
   {
    "name": "Belly Slide",
@@ -1599,7 +1633,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Arcade & Casual",
    "model": "GPT-6.3 Astra",
-   "id": 164
+   "id": 167
   },
   {
    "name": "Bethlehem",
@@ -1610,7 +1644,7 @@
    "genre_hint": "Adventure",
    "upstream_cover": "https://neongamewall.com/covers/bethlehem.jpg",
    "upstream_page": "https://neongamewall.com/game/bethlehem",
-   "id": 165
+   "id": 168
   },
   {
    "name": "Big Whale Hunter（柯基销售经理）",
@@ -1619,7 +1653,7 @@
    "source": "https://x.com/jai__toor/status/2133384361437450398",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 166
+   "id": 169
   },
   {
    "name": "Billionaire Kart",
@@ -1629,7 +1663,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Racing & Driving",
    "model": "GPT-6.3 Astra",
-   "id": 167
+   "id": 170
   },
   {
    "name": "Blackout NYC",
@@ -1639,7 +1673,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Horror",
    "model": "GPT-6.3 Astra",
-   "id": 168
+   "id": 171
   },
   {
    "name": "Blackpool After Dark",
@@ -1649,7 +1683,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Racing & Driving",
    "model": "GPT-6.3 Astra",
-   "id": 169
+   "id": 172
   },
   {
    "name": "Blackwater: The Crossing",
@@ -1658,7 +1692,7 @@
    "source": "https://x.com/chirovisuals/status/2132553679911723053",
    "upstream": "fengyiqicoder",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/f2dfc754-2abf-431f-9ec0-1d404e0108c6-blackwater-the-crossing-cover.jpg",
-   "id": 170
+   "id": 173
   },
   {
    "name": "Blind Crest",
@@ -1669,7 +1703,7 @@
    "genre_hint": "Racing",
    "upstream_cover": "https://neongamewall.com/covers/blind-crest.jpg",
    "upstream_page": "https://neongamewall.com/game/blind-crest",
-   "id": 171
+   "id": 174
   },
   {
    "name": "Blockworld HDR",
@@ -1677,19 +1711,7 @@
    "author": "@RezAIT00",
    "source": "https://x.com/RezAIT00/status/2131483644208496761",
    "upstream": "fengyiqicoder",
-   "id": 172
-  },
-  {
-   "name": "Blubber Blitz",
-   "url": "https://asj252.github.io/blubber-blitz/",
-   "author": "an Astra Games member",
-   "source": "https://x.com/anshengjhang/status/2137754619430486345",
-   "upstream": "astra-games.ycombinator.com",
-   "genre_hint": "",
-   "model": "GPT-6.3 Astra",
-   "upstream_cover": "https://astra-games.ycombinator.com/g/blubber-blitz-2e3/card.png",
-   "upstream_page": "https://astra-games.ycombinator.com/g/blubber-blitz-2e3",
-   "id": 173
+   "id": 175
   },
   {
    "name": "Bonbon Rally（糖果赛车）",
@@ -1698,7 +1720,7 @@
    "source": "https://x.com/0xTanlang/status/2131949235105128635",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 竞速",
-   "id": 174
+   "id": 176
   },
   {
    "name": "Bonjour High（蒙特利尔滑雪）",
@@ -1707,7 +1729,7 @@
    "source": "https://x.com/KrisLachance/status/2131879754135408709",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 竞速",
-   "id": 175
+   "id": 177
   },
   {
    "name": "Borrowed Mountains",
@@ -1717,7 +1739,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Exploration",
    "model": "GPT-6.3 Astra",
-   "id": 176
+   "id": 178
   },
   {
    "name": "Brawl Arena",
@@ -1725,7 +1747,7 @@
    "author": "@beingsalluu",
    "source": "https://x.com/beingsalluu/status/2133590672271974670",
    "upstream": "fengyiqicoder",
-   "id": 177
+   "id": 179
   },
   {
    "name": "Breakline",
@@ -1736,7 +1758,7 @@
    "genre_hint": "Shooter",
    "upstream_cover": "https://neongamewall.com/covers/breakline.jpg",
    "upstream_page": "https://neongamewall.com/game/breakline",
-   "id": 178
+   "id": 180
   },
   {
    "name": "Breakridge",
@@ -1745,7 +1767,7 @@
    "source": "https://x.com/rehan_shei/status/2131575007763660863",
    "upstream": "fengyiqicoder",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/c32da62d-0e11-4428-b859-8185e80b8763-breakridge-cover.webp",
-   "id": 179
+   "id": 181
   },
   {
    "name": "Breakwater",
@@ -1753,7 +1775,7 @@
    "author": "@RezAIT00",
    "source": "https://x.com/RezAIT00/status/2131490871396663501",
    "upstream": "fengyiqicoder",
-   "id": 180
+   "id": 182
   },
   {
    "name": "Bridge Crane",
@@ -1761,7 +1783,7 @@
    "author": "@miyayu_jp",
    "source": "https://x.com/miyayu_jp/status/2131973134903316822",
    "upstream": "fengyiqicoder",
-   "id": 181
+   "id": 183
   },
   {
    "name": "Bridge-e-oo",
@@ -1771,7 +1793,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Puzzle & Board",
    "model": "GPT-6.3 Astra",
-   "id": 182
+   "id": 184
   },
   {
    "name": "Bubble Wrap Simulator",
@@ -1781,30 +1803,6 @@
    "upstream": "aigameshq",
    "genre_hint": "Arcade & Casual",
    "model": "GPT-6 Astra",
-   "id": 183
-  },
-  {
-   "name": "BugGO",
-   "url": "https://game-bug-go.vercel.app/",
-   "author": "Manh Cuong",
-   "source": "https://astra-games.ycombinator.com/g/buggo-2g7",
-   "upstream": "astra-games.ycombinator.com",
-   "genre_hint": "",
-   "model": "GPT-6.3 Astra",
-   "upstream_cover": "https://astra-games.ycombinator.com/g/buggo-2g7/card.png",
-   "upstream_page": "https://astra-games.ycombinator.com/g/buggo-2g7",
-   "id": 184
-  },
-  {
-   "name": "Burgenland Taxi",
-   "url": "https://burgenlandtaxi.com/",
-   "author": "Thomas Schranz",
-   "source": "https://astra-games.ycombinator.com/g/burgenland-taxi-2hv",
-   "upstream": "astra-games.ycombinator.com",
-   "genre_hint": "",
-   "model": "GPT-6.3 Astra",
-   "upstream_cover": "https://astra-games.ycombinator.com/g/burgenland-taxi-2hv/card.png",
-   "upstream_page": "https://astra-games.ycombinator.com/g/burgenland-taxi-2hv",
    "id": 185
   },
   {
@@ -2055,23 +2053,23 @@
    "id": 211
   },
   {
+   "name": "Copa do Farol",
+   "url": "https://copa-do-farol-sete-mares.vercel.app/",
+   "author": "Luiz Tizatto",
+   "source": "https://astra-games.ycombinator.com/g/copa-do-farol-2ji",
+   "upstream": "astra-games.ycombinator.com",
+   "genre_hint": "",
+   "model": "GPT-6.3 Astra",
+   "upstream_cover": "https://astra-games.ycombinator.com/g/copa-do-farol-2ji/card.png",
+   "upstream_page": "https://astra-games.ycombinator.com/g/copa-do-farol-2ji",
+   "id": 212
+  },
+  {
    "name": "Covelet",
    "url": "http://covelet.oooo.so",
    "author": "@cats_juice",
    "source": "https://x.com/cats_juice/status/2131682750428275027",
    "upstream": "fengyiqicoder",
-   "id": 212
-  },
-  {
-   "name": "Crosswind",
-   "url": "https://crosswind-kestrel.vercel.app/",
-   "author": "Wahab Build",
-   "source": "https://astra-games.ycombinator.com/g/crosswind-2id",
-   "upstream": "astra-games.ycombinator.com",
-   "genre_hint": "",
-   "model": "GPT-6.3 Astra",
-   "upstream_cover": "https://astra-games.ycombinator.com/g/crosswind-2id/card.png",
-   "upstream_page": "https://astra-games.ycombinator.com/g/crosswind-2id",
    "id": 213
   },
   {
@@ -2163,18 +2161,6 @@
    "id": 223
   },
   {
-   "name": "Dead Angle",
-   "url": "https://play-dead-angle.inwardgeranium8.chatgpt.site/?darkroom=1",
-   "author": "Basit Aslam",
-   "source": "https://astra-games.ycombinator.com/g/dead-angle-2h0",
-   "upstream": "astra-games.ycombinator.com",
-   "genre_hint": "",
-   "model": "GPT-6.3 Astra",
-   "upstream_cover": "https://astra-games.ycombinator.com/g/dead-angle-2h0/card.png",
-   "upstream_page": "https://astra-games.ycombinator.com/g/dead-angle-2h0",
-   "id": 224
-  },
-  {
    "name": "Dead Current",
    "url": "https://dead-current.frieslover49.chatgpt.site/",
    "author": "Luciano Minardo",
@@ -2182,7 +2168,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Horror",
    "model": "GPT-6.3 Astra",
-   "id": 225
+   "id": 224
   },
   {
    "name": "Dead Signal",
@@ -2192,7 +2178,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Shooter",
    "model": "GPT-6.3 Astra",
-   "id": 226
+   "id": 225
   },
   {
    "name": "Dead Signal: Tokyo Crossing",
@@ -2203,7 +2189,7 @@
    "genre_hint": "Shooter",
    "upstream_cover": "https://neongamewall.com/covers/dead-signal-tokyo.jpg",
    "upstream_page": "https://neongamewall.com/game/dead-signal-tokyo",
-   "id": 227
+   "id": 226
   },
   {
    "name": "Deepvein",
@@ -2211,19 +2197,7 @@
    "author": "@anstapnever",
    "source": "https://x.com/anstapnever/status/2132935824497102988",
    "upstream": "fengyiqicoder",
-   "id": 228
-  },
-  {
-   "name": "Demonhold",
-   "url": "https://game2.cuongnm.click/",
-   "author": "Manh Cuong",
-   "source": "https://astra-games.ycombinator.com/g/tr-n-ma-quan-demonhold-2g6",
-   "upstream": "astra-games.ycombinator.com",
-   "genre_hint": "",
-   "model": "GPT-6.3 Astra",
-   "upstream_cover": "https://astra-games.ycombinator.com/g/tr-n-ma-quan-demonhold-2g6/card.png",
-   "upstream_page": "https://astra-games.ycombinator.com/g/tr-n-ma-quan-demonhold-2g6",
-   "id": 229
+   "id": 227
   },
   {
    "name": "Destroy the Death Star",
@@ -2233,7 +2207,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Shooter",
    "model": "GPT-6.3 Astra",
-   "id": 230
+   "id": 228
   },
   {
    "name": "Dirtline",
@@ -2241,7 +2215,7 @@
    "author": "@dylanfeltus",
    "source": "https://x.com/dylanfeltus/status/2132504776919171438",
    "upstream": "fengyiqicoder",
-   "id": 231
+   "id": 229
   },
   {
    "name": "Dois Caras Numa Moto",
@@ -2251,7 +2225,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Horror",
    "model": "GPT-6.3 Astra",
-   "id": 232
+   "id": 230
   },
   {
    "name": "Don't Open Me",
@@ -2261,7 +2235,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Adventure & RPG",
    "model": "GPT-6.3 Astra",
-   "id": 233
+   "id": 231
   },
   {
    "name": "Doom Temple（古庙跑酷）",
@@ -2270,7 +2244,7 @@
    "source": "https://x.com/orlandopedro/status/2131820877918716030",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 独立游戏",
-   "id": 234
+   "id": 232
   },
   {
    "name": "Dracarys",
@@ -2280,7 +2254,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Action",
    "model": "GPT-6.3 Astra",
-   "id": 235
+   "id": 233
   },
   {
    "name": "Drift Park Pro-1",
@@ -2288,7 +2262,7 @@
    "author": "@Ibrahim68824060",
    "source": "https://x.com/Ibrahim68824060/status/2131731397744214426",
    "upstream": "fengyiqicoder",
-   "id": 236
+   "id": 234
   },
   {
    "name": "Drift: One Life",
@@ -2298,7 +2272,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Exploration",
    "model": "GPT-6.3 Astra",
-   "id": 237
+   "id": 235
   },
   {
    "name": "Driver Larry（Outrun风格竞速）",
@@ -2307,7 +2281,7 @@
    "source": "https://x.com/p91953100/status/2133380513222029795",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 238
+   "id": 236
   },
   {
    "name": "Dubai Open World Racing（迪拜赛车）",
@@ -2316,7 +2290,7 @@
    "source": "https://x.com/abhagsain/status/2131659049246581024",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 竞速",
-   "id": 239
+   "id": 237
   },
   {
    "name": "Duck Simulator",
@@ -2324,7 +2298,7 @@
    "author": "@validatedev",
    "source": "https://x.com/validatedev/status/2131542126462751098",
    "upstream": "fengyiqicoder",
-   "id": 240
+   "id": 238
   },
   {
    "name": "Duskward · Cinder Warden",
@@ -2332,7 +2306,7 @@
    "author": "@MohammedAshraf",
    "source": "https://x.com/MohammedAshraf/status/2132580143944319407",
    "upstream": "fengyiqicoder",
-   "id": 241
+   "id": 239
   },
   {
    "name": "Duskward: Cinder Warden",
@@ -2341,7 +2315,7 @@
    "source": "https://x.com/MohammedAshraf/status/2131510340601233874",
    "upstream": "fengyiqicoder",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/d39ded02-bc36-4d80-bafa-66c06631d878-duskward-cover.webp",
-   "id": 242
+   "id": 240
   },
   {
    "name": "Dustline",
@@ -2349,7 +2323,7 @@
    "author": "@_waheedahmad",
    "source": "https://x.com/_waheedahmad/status/2133179434199077363",
    "upstream": "fengyiqicoder",
-   "id": 243
+   "id": 241
   },
   {
    "name": "Dustline · 沙线行动",
@@ -2359,19 +2333,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Shooter",
    "model": "GPT-6.3 Astra",
-   "id": 244
-  },
-  {
-   "name": "Dynasty: Renaissance",
-   "url": "https://dynasty.moroz.sbs/dynasty-astra-2ee5af5680.mp4",
-   "author": "Dima Moroz",
-   "source": "https://astra-games.ycombinator.com/g/dynasty-renaissance-2gm",
-   "upstream": "astra-games.ycombinator.com",
-   "genre_hint": "",
-   "model": "GPT-6.3 Astra",
-   "upstream_cover": "https://astra-games.ycombinator.com/g/dynasty-renaissance-2gm/card.png",
-   "upstream_page": "https://astra-games.ycombinator.com/g/dynasty-renaissance-2gm",
-   "id": 245
+   "id": 242
   },
   {
    "name": "ECHO: Corridor of Memory",
@@ -2379,7 +2341,7 @@
    "author": "@futsalOORer",
    "source": "",
    "upstream": "fengyiqicoder",
-   "id": 246
+   "id": 243
   },
   {
    "name": "EV-LOONG Electric Racing",
@@ -2389,7 +2351,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Racing & Driving",
    "model": "GPT-6.3 Astra",
-   "id": 247
+   "id": 244
   },
   {
    "name": "EV-LOONG, Electric Car Racing on Seven Circuits",
@@ -2398,7 +2360,7 @@
    "source": "",
    "upstream": "JackChen-me",
    "upstream_site": "agentplugins.pro",
-   "id": 248
+   "id": 245
   },
   {
    "name": "Eagle's Descent",
@@ -2408,7 +2370,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Flight & Space",
    "model": "GPT-6.3 Astra",
-   "id": 249
+   "id": 246
   },
   {
    "name": "Eat Everything（七岛吞噬）",
@@ -2417,7 +2379,7 @@
    "source": "https://x.com/anaslakhanidev/status/2133368061239648422",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 250
+   "id": 247
   },
   {
    "name": "Echo Bat（蝙蝠游戏）",
@@ -2426,7 +2388,19 @@
    "source": "https://x.com/kamilbanc/status/2131776786098995525",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 独立游戏",
-   "id": 251
+   "id": 248
+  },
+  {
+   "name": "Echo Garden",
+   "url": "https://echo-garden-mind.vigilantmacaw32.chatgpt.site/",
+   "author": "Piyush Sahu",
+   "source": "https://astra-games.ycombinator.com/g/echo-garden-2j1",
+   "upstream": "astra-games.ycombinator.com",
+   "genre_hint": "",
+   "model": "GPT-6.3 Astra",
+   "upstream_cover": "https://astra-games.ycombinator.com/g/echo-garden-2j1/card.png",
+   "upstream_page": "https://astra-games.ycombinator.com/g/echo-garden-2j1",
+   "id": 249
   },
   {
    "name": "Eclipse Tokyo Afterglow",
@@ -2435,7 +2409,7 @@
    "source": "https://x.com/shimao0114/status/2132393786018038029",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 独立游戏",
-   "id": 252
+   "id": 250
   },
   {
    "name": "Egg Gambit",
@@ -2445,7 +2419,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Puzzle & Board",
    "model": "GPT-6.3 Astra",
-   "id": 253
+   "id": 251
   },
   {
    "name": "El Camino de Brochero",
@@ -2455,7 +2429,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Adventure & RPG",
    "model": "GPT-6.3 Astra",
-   "id": 254
+   "id": 252
   },
   {
    "name": "Ember Line",
@@ -2465,7 +2439,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Shooter",
    "model": "GPT-6.3 Astra",
-   "id": 255
+   "id": 253
   },
   {
    "name": "Emberfall: The Hollow Below（像素动作RPG）",
@@ -2475,7 +2449,7 @@
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / RPG",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/43f35903-a325-4fc2-8390-7b16523c2363-emberfall-hollow-cover.webp",
-   "id": 256
+   "id": 254
   },
   {
    "name": "Emerald Fable（3D塔防）",
@@ -2484,7 +2458,7 @@
    "source": "https://x.com/awe0_io/status/2132098601501507747",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 3D",
-   "id": 257
+   "id": 255
   },
   {
    "name": "Endcyclist",
@@ -2494,7 +2468,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Racing & Driving",
    "model": "GPT-6.3 Astra",
-   "id": 258
+   "id": 256
   },
   {
    "name": "Endless Road",
@@ -2505,7 +2479,7 @@
    "genre_hint": "Racing",
    "upstream_cover": "https://neongamewall.com/covers/endless-road.jpg",
    "upstream_page": "https://neongamewall.com/game/endless-road",
-   "id": 259
+   "id": 257
   },
   {
    "name": "Eternity Mart: Night Shift（便利店叙事）",
@@ -2514,7 +2488,7 @@
    "source": "https://x.com/angelbrodin/status/2131849794754908369",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 模拟",
-   "id": 260
+   "id": 258
   },
   {
    "name": "Europe 2032",
@@ -2524,7 +2498,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Racing & Driving",
    "model": "GPT-6.3 Astra",
-   "id": 261
+   "id": 259
   },
   {
    "name": "Everything Eater（万物吞噬）",
@@ -2534,7 +2508,7 @@
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 独立游戏",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/bed7f343-5508-4a9d-a865-ab6a5c67768f-everything-eater-3d-cover.webp",
-   "id": 262
+   "id": 260
   },
   {
    "name": "Exotherm（特效迭代）",
@@ -2543,7 +2517,7 @@
    "source": "https://x.com/HomeFreeHatGuy/status/2133395917118332981",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 263
+   "id": 261
   },
   {
    "name": "Explore 1675 Lahore",
@@ -2553,7 +2527,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Exploration",
    "model": "GPT-6.3 Astra",
-   "id": 264
+   "id": 262
   },
   {
    "name": "FALL LINE",
@@ -2564,7 +2538,7 @@
    "genre_hint": "Racing",
    "upstream_cover": "https://neongamewall.com/covers/fall-line-raster-rain.jpg",
    "upstream_page": "https://neongamewall.com/game/fall-line-raster-rain",
-   "id": 265
+   "id": 263
   },
   {
    "name": "FOLD HERE",
@@ -2573,7 +2547,7 @@
    "source": "https://x.com/superalesha/status/2132696899031543844",
    "upstream": "fengyiqicoder",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/77fe2241-df09-44f6-ab08-3aa89ee406bf-fold-here-cover.jpg",
-   "id": 266
+   "id": 264
   },
   {
    "name": "FOUNDRY SHIFT（6v6机器人枪战）",
@@ -2583,7 +2557,7 @@
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 射击",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/86fd04c8-c599-4c08-b465-2ef00c3cab92-foundry-shift-cover.webp",
-   "id": 267
+   "id": 265
   },
   {
    "name": "FPS",
@@ -2593,7 +2567,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Shooter",
    "model": "GPT-6.3 Astra",
-   "id": 268
+   "id": 266
   },
   {
    "name": "FRAGBYTE",
@@ -2603,7 +2577,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Shooter",
    "model": "GPT-6.3 Astra",
-   "id": 269
+   "id": 267
   },
   {
    "name": "Faceoff",
@@ -2613,7 +2587,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Sports",
    "model": "GPT-6.3 Astra",
-   "id": 270
+   "id": 268
   },
   {
    "name": "Fairway",
@@ -2623,7 +2597,19 @@
    "upstream": "aigameshq",
    "genre_hint": "Sports",
    "model": "GPT-6.3 Astra",
-   "id": 271
+   "id": 269
+  },
+  {
+   "name": "Fall Line",
+   "url": "https://snowboard-game-astra.vercel.app/",
+   "author": "Igor Frolov",
+   "source": "https://astra-games.ycombinator.com/g/fall-line-2jm",
+   "upstream": "astra-games.ycombinator.com",
+   "genre_hint": "",
+   "model": "GPT-6.3 Astra",
+   "upstream_cover": "https://astra-games.ycombinator.com/g/fall-line-2jm/card.png",
+   "upstream_page": "https://astra-games.ycombinator.com/g/fall-line-2jm",
+   "id": 270
   },
   {
    "name": "Fastlane Open World Racing",
@@ -2632,7 +2618,7 @@
    "source": "https://x.com/Rubzem/status/2131878649125343465",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 竞速",
-   "id": 272
+   "id": 271
   },
   {
    "name": "Fathom Atlas · Deep Reef Explorer",
@@ -2642,7 +2628,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Exploration",
    "model": "GPT-6.3 Astra",
-   "id": 273
+   "id": 272
   },
   {
    "name": "Final Boss",
@@ -2652,7 +2638,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Strategy",
    "model": "GPT-6.3 Astra",
-   "id": 274
+   "id": 273
   },
   {
    "name": "Finalissima",
@@ -2661,7 +2647,7 @@
    "source": "https://x.com/mindblown_ai/status/2133954944185385054",
    "upstream": "fengyiqicoder",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/60e04cdd-3064-4e8c-b983-9bb4268b8a24-finalissima-cover.webp",
-   "id": 275
+   "id": 274
   },
   {
    "name": "Find 3 Cats!",
@@ -2669,7 +2655,7 @@
    "author": "@3DVR3",
    "source": "https://x.com/3DVR3/status/2131716902364106843",
    "upstream": "fengyiqicoder",
-   "id": 276
+   "id": 275
   },
   {
    "name": "Finn（剧情游戏）",
@@ -2678,7 +2664,7 @@
    "source": "https://x.com/samaote/status/2132839960680300790",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 277
+   "id": 276
   },
   {
    "name": "Fishing Boat Through a Night Storm",
@@ -2687,7 +2673,7 @@
    "source": "",
    "upstream": "JackChen-me",
    "upstream_site": "agentplugins.pro",
-   "id": 278
+   "id": 277
   },
   {
    "name": "Flappy syumai 3D",
@@ -2695,7 +2681,7 @@
    "author": "@__syumai",
    "source": "https://x.com/__syumai/status/2132171565714604428",
    "upstream": "fengyiqicoder",
-   "id": 279
+   "id": 278
   },
   {
    "name": "Folio — Digital Editions",
@@ -2705,7 +2691,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Exploration",
    "model": "GPT-6.3 Astra",
-   "id": 280
+   "id": 279
   },
   {
    "name": "Formula Drip",
@@ -2715,7 +2701,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Arcade & Casual",
    "model": "GPT-6.3 Astra",
-   "id": 281
+   "id": 280
   },
   {
    "name": "Formula Racer（拉斯维加斯F1街道赛）",
@@ -2725,7 +2711,7 @@
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 竞速",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/57f263c1-4186-44d2-b7bb-c93df1526c00-formula-racer-cover.webp",
-   "id": 282
+   "id": 281
   },
   {
    "name": "Fortsembly",
@@ -2734,7 +2720,7 @@
    "source": "https://x.com/Amirobtw/status/2133213653923246401",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 283
+   "id": 282
   },
   {
    "name": "Fortsembly · Drift Isle",
@@ -2742,7 +2728,7 @@
    "author": "@Amirobtw",
    "source": "https://x.com/Amirobtw/status/2132180111092769076",
    "upstream": "fengyiqicoder",
-   "id": 284
+   "id": 283
   },
   {
    "name": "Four Balloons",
@@ -2752,7 +2738,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Adventure & RPG",
    "model": "GPT-6.3 Astra",
-   "id": 285
+   "id": 284
   },
   {
    "name": "Four Balloons: One Peak",
@@ -2762,7 +2748,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Adventure & RPG",
    "model": "GPT-6.3 Astra",
-   "id": 286
+   "id": 285
   },
   {
    "name": "Foxfire: Dragon Run",
@@ -2771,7 +2757,7 @@
    "source": "https://x.com/ivanainai/status/2133662422581772337",
    "upstream": "fengyiqicoder",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/625895bc-39d4-4f2f-a601-0dbe55abbb7f-foxfire-dragon-run-cover.webp",
-   "id": 287
+   "id": 286
   },
   {
    "name": "Freefall NYC",
@@ -2781,7 +2767,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Flight & Space",
    "model": "GPT-6.3 Astra",
-   "id": 288
+   "id": 287
   },
   {
    "name": "Freefall Protocol · Moon Tide",
@@ -2789,7 +2775,7 @@
    "author": "@RJasonHA",
    "source": "https://x.com/RJasonHA/status/2132397276454633742",
    "upstream": "fengyiqicoder",
-   "id": 289
+   "id": 288
   },
   {
    "name": "Fuji Afterglow",
@@ -2799,7 +2785,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Racing & Driving",
    "model": "GPT-6.3 Astra",
-   "id": 290
+   "id": 289
   },
   {
    "name": "Fuji Drift · North Shore",
@@ -2810,7 +2796,7 @@
    "genre_hint": "Racing & Driving",
    "model": "GPT-6.3 Astra",
    "upstream_cover": "https://neongamewall.com/covers/fuji-drift.jpg",
-   "id": 291
+   "id": 290
   },
   {
    "name": "GEMs Cave Shooter（洞穴射击）",
@@ -2819,7 +2805,7 @@
    "source": "https://x.com/DonPudgy/status/2132360189563027528",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 射击",
-   "id": 292
+   "id": 291
   },
   {
    "name": "GODSPEED",
@@ -2827,7 +2813,7 @@
    "author": "@AIandDesign",
    "source": "https://x.com/AIandDesign/status/2132262707709751618",
    "upstream": "fengyiqicoder",
-   "id": 293
+   "id": 292
   },
   {
    "name": "GPT Tricky",
@@ -2835,7 +2821,7 @@
    "author": "@sirlifehacker",
    "source": "https://x.com/sirlifehacker/status/2132164049672757512",
    "upstream": "fengyiqicoder",
-   "id": 294
+   "id": 293
   },
   {
    "name": "GPT Valley",
@@ -2843,7 +2829,7 @@
    "author": "@yohakujpn",
    "source": "https://x.com/yohakujpn/status/2132145376765321617",
    "upstream": "fengyiqicoder",
-   "id": 295
+   "id": 294
   },
   {
    "name": "GTA380",
@@ -2853,7 +2839,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Racing & Driving",
    "model": "GPT-6.3 Astra",
-   "id": 296
+   "id": 295
   },
   {
    "name": "GUTSTOMPER",
@@ -2861,7 +2847,7 @@
    "author": "@vib3coded",
    "source": "https://x.com/vib3coded/status/2134009024295117196",
    "upstream": "fengyiqicoder",
-   "id": 297
+   "id": 296
   },
   {
    "name": "Gali Gali Market（市场模拟）",
@@ -2871,7 +2857,7 @@
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 模拟",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/66555810-fd60-422f-a809-bdc673078c44-gali-gali-cover.webp",
-   "id": 298
+   "id": 297
   },
   {
    "name": "Geo-Slash",
@@ -2881,7 +2867,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Arcade & Casual",
    "model": "GPT-6.3 Astra",
-   "id": 299
+   "id": 298
   },
   {
    "name": "GiftDrop（圣诞投递·双版本）",
@@ -2890,7 +2876,7 @@
    "source": "https://x.com/psharanda/status/2133217837430845886",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 300
+   "id": 299
   },
   {
    "name": "Glass District · East Line",
@@ -2898,19 +2884,7 @@
    "author": "@Alex_Vainshtein",
    "source": "https://x.com/Alex_Vainshtein/status/2132465792406949889",
    "upstream": "fengyiqicoder",
-   "id": 301
-  },
-  {
-   "name": "Global Tank War",
-   "url": "https://www.globaltankwar.com/",
-   "author": "Gordan Knott",
-   "source": "https://astra-games.ycombinator.com/g/global-tank-war-2gx",
-   "upstream": "astra-games.ycombinator.com",
-   "genre_hint": "",
-   "model": "GPT-6.3 Astra",
-   "upstream_cover": "https://astra-games.ycombinator.com/g/global-tank-war-2gx/card.png",
-   "upstream_page": "https://astra-games.ycombinator.com/g/global-tank-war-2gx",
-   "id": 302
+   "id": 300
   },
   {
    "name": "Gogh Strike",
@@ -2920,7 +2894,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Shooter",
    "model": "GPT-6 Astra",
-   "id": 303
+   "id": 301
   },
   {
    "name": "Grand Budapest · Concierge Run",
@@ -2928,7 +2902,7 @@
    "author": "@rameadows",
    "source": "https://x.com/rameadows/status/2131799299575218539",
    "upstream": "fengyiqicoder",
-   "id": 304
+   "id": 302
   },
   {
    "name": "Grand Startup Larper: San Francisco",
@@ -2938,7 +2912,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Simulation",
    "model": "GPT-6.3 Astra",
-   "id": 305
+   "id": 303
   },
   {
    "name": "Grand Tour of Anatomy",
@@ -2948,7 +2922,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Exploration",
    "model": "GPT-6.3 Astra",
-   "id": 306
+   "id": 304
   },
   {
    "name": "Graveline",
@@ -2956,7 +2930,7 @@
    "author": "@Morax_Hub",
    "source": "https://x.com/Morax_Hub/status/2132037411823595559",
    "upstream": "fengyiqicoder",
-   "id": 307
+   "id": 305
   },
   {
    "name": "Gravix",
@@ -2966,7 +2940,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Arcade & Casual",
    "model": "GPT-6.3 Astra",
-   "id": 308
+   "id": 306
   },
   {
    "name": "Great Tomorrow Astrocade（GTA风格开放世界）",
@@ -2975,7 +2949,7 @@
    "source": "https://x.com/VibeCreAI/status/2131875000630051148",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 探索",
-   "id": 309
+   "id": 307
   },
   {
    "name": "Grid Rush",
@@ -2983,7 +2957,7 @@
    "author": "@akokoi1",
    "source": "https://x.com/akokoi1/status/2132000989678825722",
    "upstream": "fengyiqicoder",
-   "id": 310
+   "id": 308
   },
   {
    "name": "Grind District",
@@ -2993,7 +2967,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Simulation",
    "model": "GPT-6.3 Astra",
-   "id": 311
+   "id": 309
   },
   {
    "name": "Gusteau's · A Pinch of Paris",
@@ -3001,7 +2975,19 @@
    "author": "@UdulaAbeykoon",
    "source": "https://x.com/UdulaAbeykoon/status/2132879873555185879",
    "upstream": "fengyiqicoder",
-   "id": 312
+   "id": 310
+  },
+  {
+   "name": "Gusto Skymail Express: Walking Post Office 7",
+   "url": "https://gusto-skymail-express.kanuni-games-5538.chatgpt.site/",
+   "author": "Sezer Maden",
+   "source": "https://astra-games.ycombinator.com/g/gusto-skymail-express-walking-post-office-7-2j9",
+   "upstream": "astra-games.ycombinator.com",
+   "genre_hint": "",
+   "model": "GPT-6.3 Astra",
+   "upstream_cover": "https://astra-games.ycombinator.com/g/gusto-skymail-express-walking-post-office-7-2j9/card.png",
+   "upstream_page": "https://astra-games.ycombinator.com/g/gusto-skymail-express-walking-post-office-7-2j9",
+   "id": 311
   },
   {
    "name": "HOLLOW WAKE 2.0（科幻生存恐怖）",
@@ -3011,7 +2997,7 @@
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 恐怖",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/694386c1-baa7-4384-8b63-47f3c1b872a1-hollow-wake-cover.jpg",
-   "id": 313
+   "id": 312
   },
   {
    "name": "HUNDRED（100款游戏合集）",
@@ -3020,7 +3006,7 @@
    "source": "https://x.com/Chobits_____/status/2132817833159712851",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 314
+   "id": 313
   },
   {
    "name": "HYPEROCTAGON",
@@ -3028,7 +3014,7 @@
    "author": "@dj_botjamin",
    "source": "https://x.com/dj_botjamin/status/2133310503925768441",
    "upstream": "fengyiqicoder",
-   "id": 315
+   "id": 314
   },
   {
    "name": "Haifengban · Skate to the Sea",
@@ -3038,7 +3024,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Sports",
    "model": "GPT-6.3 Astra",
-   "id": 316
+   "id": 315
   },
   {
    "name": "Halcyon Reach（开放世界）",
@@ -3048,7 +3034,7 @@
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 探索",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/40150f4e-c953-474c-b61d-f8c2293b214c-halcyon-reach-cover.webp",
-   "id": 317
+   "id": 316
   },
   {
    "name": "Hard Stop",
@@ -3056,6 +3042,18 @@
    "author": "@iamlukethedev",
    "source": "https://x.com/iamlukethedev/status/2132665481500971059",
    "upstream": "fengyiqicoder",
+   "id": 317
+  },
+  {
+   "name": "Heart Grove",
+   "url": "https://heartgrove.vercel.app/",
+   "author": "Ionut «John» Burchi",
+   "source": "https://astra-games.ycombinator.com/g/heart-grove-2ii",
+   "upstream": "astra-games.ycombinator.com",
+   "genre_hint": "",
+   "model": "GPT-6.3 Astra",
+   "upstream_cover": "https://astra-games.ycombinator.com/g/heart-grove-2ii/card.png",
+   "upstream_page": "https://astra-games.ycombinator.com/g/heart-grove-2ii",
    "id": 318
   },
   {
@@ -3240,25 +3238,13 @@
    "id": 338
   },
   {
-   "name": "Ion Run",
-   "url": "https://chinacartools.com/ion-run/",
-   "author": "Benjamin Carter",
-   "source": "https://astra-games.ycombinator.com/g/ion-run-2i7",
-   "upstream": "astra-games.ycombinator.com",
-   "genre_hint": "",
-   "model": "GPT-6.3 Astra",
-   "upstream_cover": "https://astra-games.ycombinator.com/g/ion-run-2i7/card.png",
-   "upstream_page": "https://astra-games.ycombinator.com/g/ion-run-2i7",
-   "id": 339
-  },
-  {
    "name": "Iron Harbor City：砸城市的破坏游戏",
    "url": "https://iron-harbor-city.notf0208.chatgpt.site/",
    "author": "@BeyondTheBoxCN",
    "source": "https://x.com/BeyondTheBoxCN/status/2131909467910644115",
    "upstream": "flowith-ai",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/73f822e7-fce3-4acb-a118-be9b767349a6-iron-harbor-city-cover.webp",
-   "id": 340
+   "id": 339
   },
   {
    "name": "It Takes Two风格协作原型",
@@ -3267,7 +3253,7 @@
    "source": "https://x.com/ahmedfahim21_/status/2131739596396400821",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 独立游戏",
-   "id": 341
+   "id": 340
   },
   {
    "name": "Itihāsa",
@@ -3277,19 +3263,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Adventure & RPG",
    "model": "GPT-6.3 Astra",
-   "id": 342
-  },
-  {
-   "name": "Jackal: Treasure Island",
-   "url": "https://kritsky.com/shakal/?lang=en",
-   "author": "Michael Kei",
-   "source": "https://astra-games.ycombinator.com/g/jackal-treasure-island-2gy",
-   "upstream": "astra-games.ycombinator.com",
-   "genre_hint": "",
-   "model": "GPT-6.3 Astra",
-   "upstream_cover": "https://astra-games.ycombinator.com/g/jackal-treasure-island-2gy/card.png",
-   "upstream_page": "https://astra-games.ycombinator.com/g/jackal-treasure-island-2gy",
-   "id": 343
+   "id": 341
   },
   {
    "name": "Jacob: Threads of Promise（圣经故事）",
@@ -3298,7 +3272,7 @@
    "source": "https://x.com/DSKBooks/status/2132136169458769973",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 独立游戏",
-   "id": 344
+   "id": 342
   },
   {
    "name": "Jamsimanyo",
@@ -3308,7 +3282,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Arcade & Casual",
    "model": "GPT-6.3 Astra",
-   "id": 345
+   "id": 343
   },
   {
    "name": "Jazz Solo",
@@ -3316,7 +3290,7 @@
    "author": "@gavinpurcell",
    "source": "https://x.com/gavinpurcell/status/2131652240817701081",
    "upstream": "fengyiqicoder",
-   "id": 346
+   "id": 344
   },
   {
    "name": "Jeep Pass",
@@ -3325,7 +3299,7 @@
    "source": "https://x.com/prasenx/status/2131745326801498354",
    "upstream": "fengyiqicoder",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/3f825345-9483-44d7-ac12-59bf89285422-jeep-pass-cover.jpg",
-   "id": 347
+   "id": 345
   },
   {
    "name": "Jelly Baby",
@@ -3335,7 +3309,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Arcade & Casual",
    "model": "GPT-6 Astra",
-   "id": 348
+   "id": 346
   },
   {
    "name": "Jenny Survives a Frat Party",
@@ -3346,7 +3320,7 @@
    "genre_hint": "Adventure",
    "upstream_cover": "https://neongamewall.com/covers/jenny-survives-a-frat-party.jpg",
    "upstream_page": "https://neongamewall.com/game/jenny-survives-a-frat-party",
-   "id": 349
+   "id": 347
   },
   {
    "name": "Jewel City",
@@ -3356,7 +3330,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Puzzle & Board",
    "model": "GPT-6.3 Astra",
-   "id": 350
+   "id": 348
   },
   {
    "name": "Jiangwan Last Train（末班车丧尸）",
@@ -3365,7 +3339,7 @@
    "source": "https://x.com/0xTanlang/status/2131767279511805982",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 射击",
-   "id": 351
+   "id": 349
   },
   {
    "name": "Jinsha: The Submerged Sun",
@@ -3373,7 +3347,19 @@
    "author": "@ring_hyacinth",
    "source": "https://x.com/ring_hyacinth/status/2133825599965909496",
    "upstream": "fengyiqicoder",
-   "id": 352
+   "id": 350
+  },
+  {
+   "name": "Journey to the Rings",
+   "url": "https://seethesystems.com/journey-to-the-rings/",
+   "author": "Virgil Renfroe",
+   "source": "https://astra-games.ycombinator.com/g/journey-to-the-rings-2js",
+   "upstream": "astra-games.ycombinator.com",
+   "genre_hint": "",
+   "model": "GPT-6.3 Astra",
+   "upstream_cover": "https://astra-games.ycombinator.com/g/journey-to-the-rings-2js/card.png",
+   "upstream_page": "https://astra-games.ycombinator.com/g/journey-to-the-rings-2js",
+   "id": 351
   },
   {
    "name": "Joyce Pocket Cat（模拟刷推）",
@@ -3382,7 +3368,7 @@
    "source": "https://x.com/joyce24beats/status/2132019358495076491",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 模拟",
-   "id": 353
+   "id": 352
   },
   {
    "name": "Jozi Rush（约翰内斯堡出租车）",
@@ -3391,7 +3377,7 @@
    "source": "https://x.com/thami_tsa/status/2131589720597807214",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 独立游戏",
-   "id": 354
+   "id": 353
   },
   {
    "name": "Junkyard Titan",
@@ -3399,7 +3385,7 @@
    "author": "@anstapnever",
    "source": "https://x.com/anstapnever/status/2132548744600248796",
    "upstream": "fengyiqicoder",
-   "id": 355
+   "id": 354
   },
   {
    "name": "Kathmandu（加德满都驾驶）",
@@ -3408,7 +3394,7 @@
    "source": "https://x.com/thesaks_/status/2133164353738416393",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 356
+   "id": 355
   },
   {
    "name": "Katun 1876",
@@ -3418,7 +3404,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Simulation",
    "model": "GPT-6.3 Astra",
-   "id": 357
+   "id": 356
   },
   {
    "name": "Kenzu: Neon Colossus",
@@ -3427,7 +3413,7 @@
    "source": "https://x.com/gamesbyforge/status/2133327602547098037",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 358
+   "id": 357
   },
   {
    "name": "Kereta Malam",
@@ -3438,7 +3424,7 @@
    "genre_hint": "Horror",
    "upstream_cover": "https://neongamewall.com/covers/kereta-malam.jpg",
    "upstream_page": "https://neongamewall.com/game/kereta-malam",
-   "id": 359
+   "id": 358
   },
   {
    "name": "Kestrel Open Skies（蛛丝摆荡）",
@@ -3447,7 +3433,7 @@
    "source": "https://x.com/16_shazeb/status/2133292838419148951",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 360
+   "id": 359
   },
   {
    "name": "Keyboard Skies",
@@ -3456,7 +3442,7 @@
    "source": "https://x.com/kevin_t_ngo/status/2131588668800565550",
    "upstream": "fengyiqicoder",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/caaff3f7-e280-403e-9199-50b57882e242-keyboard-skies-cover.webp",
-   "id": 361
+   "id": 360
   },
   {
    "name": "King of the Valley",
@@ -3466,7 +3452,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Puzzle & Board",
    "model": "GPT-6.3 Astra",
-   "id": 362
+   "id": 361
   },
   {
    "name": "Kirino GoKart",
@@ -3474,7 +3460,7 @@
    "author": "@Roman88XXX",
    "source": "https://x.com/Roman88XXX/status/2133500358836019324",
    "upstream": "fengyiqicoder",
-   "id": 363
+   "id": 362
   },
   {
    "name": "Kiso Quay · 02:17",
@@ -3484,7 +3470,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Exploration",
    "model": "GPT-6.3 Astra",
-   "id": 364
+   "id": 363
   },
   {
    "name": "Kitewake GP: Iron Skies",
@@ -3493,6 +3479,18 @@
    "source": "https://x.com/vib3coded/status/2133907149994467475",
    "upstream": "fengyiqicoder",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/dc8d6c5d-bf59-4006-bda9-dc0d8900adae-kitewake-gp-iron-skies-cover.webp",
+   "id": 364
+  },
+  {
+   "name": "Klaus: Sheriff of Barkside",
+   "url": "https://klaus-sheriff-of-barkside.teknusj.chatgpt.site/",
+   "author": "John Teknus",
+   "source": "https://astra-games.ycombinator.com/g/klaus-sheriff-of-barkside-2ih",
+   "upstream": "astra-games.ycombinator.com",
+   "genre_hint": "",
+   "model": "GPT-6.3 Astra",
+   "upstream_cover": "https://astra-games.ycombinator.com/g/klaus-sheriff-of-barkside-2ih/card.png",
+   "upstream_page": "https://astra-games.ycombinator.com/g/klaus-sheriff-of-barkside-2ih",
    "id": 365
   },
   {
@@ -3611,6 +3609,18 @@
    "id": 377
   },
   {
+   "name": "Last Bullet: The Last Call",
+   "url": "https://last-bullet.amityonline-9548.chatgpt.site/",
+   "author": "Mohammad Arafanh Amity",
+   "source": "https://astra-games.ycombinator.com/g/last-bullet-the-last-call-2jv",
+   "upstream": "astra-games.ycombinator.com",
+   "genre_hint": "",
+   "model": "GPT-6.3 Astra",
+   "upstream_cover": "https://astra-games.ycombinator.com/g/last-bullet-the-last-call-2jv/card.png",
+   "upstream_page": "https://astra-games.ycombinator.com/g/last-bullet-the-last-call-2jv",
+   "id": 378
+  },
+  {
    "name": "Last Chair",
    "url": "https://lastchair.dev/",
    "author": "Jeff Hurray (Just Because Labs)",
@@ -3619,7 +3629,7 @@
    "genre_hint": "Sports",
    "upstream_cover": "https://neongamewall.com/covers/last-chair.jpg",
    "upstream_page": "https://neongamewall.com/game/last-chair",
-   "id": 378
+   "id": 379
   },
   {
    "name": "Last Escape（死亡的胜利画中求生）",
@@ -3628,7 +3638,7 @@
    "source": "https://x.com/julianwhatif/status/2131749934319739329",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 独立游戏",
-   "id": 379
+   "id": 380
   },
   {
    "name": "Last Signal（科幻恐怖）",
@@ -3637,7 +3647,7 @@
    "source": "https://x.com/oliviermichon/status/2133416328773996893",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 380
+   "id": 381
   },
   {
    "name": "Last Stand",
@@ -3645,7 +3655,7 @@
    "author": "@victor_vibing",
    "source": "https://x.com/victor_vibing/status/2132214046002987034",
    "upstream": "fengyiqicoder",
-   "id": 381
+   "id": 382
   },
   {
    "name": "Last Trace, a Hoverboard Speedrun Game",
@@ -3654,7 +3664,7 @@
    "source": "",
    "upstream": "JackChen-me",
    "upstream_site": "agentplugins.pro",
-   "id": 382
+   "id": 383
   },
   {
    "name": "Lazy Man（懒人互动游戏）",
@@ -3663,7 +3673,7 @@
    "source": "https://x.com/phil_kgy/status/2131776200079270212",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 独立游戏",
-   "id": 383
+   "id": 384
   },
   {
    "name": "Leech Outbreak（俯视生存射击）",
@@ -3672,7 +3682,7 @@
    "source": "https://x.com/CampFuckAround/status/2133337879430504746",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 384
+   "id": 385
   },
   {
    "name": "Les Catalan Rooms",
@@ -3680,7 +3690,7 @@
    "author": "@senyorfont",
    "source": "https://x.com/senyorfont/status/2132916688987586816",
    "upstream": "fengyiqicoder",
-   "id": 385
+   "id": 386
   },
   {
    "name": "Ligne Morte Arcade · Saint-Martin",
@@ -3691,7 +3701,7 @@
    "genre_hint": "Shooter",
    "model": "GPT-6.3 Astra",
    "upstream_cover": "https://neongamewall.com/covers/ligne-morte.jpg",
-   "id": 386
+   "id": 387
   },
   {
    "name": "Liveblocks多人游戏",
@@ -3700,7 +3710,7 @@
    "source": "https://x.com/ctnicholasdev/status/2133212898059301289",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 387
+   "id": 388
   },
   {
    "name": "Living Room Tennis",
@@ -3708,7 +3718,7 @@
    "author": "@egebese",
    "source": "https://x.com/egebese/status/2133929310671024302",
    "upstream": "fengyiqicoder",
-   "id": 388
+   "id": 389
   },
   {
    "name": "Loop Park",
@@ -3718,7 +3728,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Puzzle & Board",
    "model": "GPT-6.3 Astra",
-   "id": 389
+   "id": 390
   },
   {
    "name": "Lost Marbles 2",
@@ -3726,7 +3736,7 @@
    "author": "@MeticulAi",
    "source": "https://x.com/MeticulAi/status/2132852738375688354",
    "upstream": "fengyiqicoder",
-   "id": 390
+   "id": 391
   },
   {
    "name": "Low Sun 3.0",
@@ -3735,7 +3745,7 @@
    "source": "https://x.com/OdinLovis/status/2132738320530919862",
    "upstream": "fengyiqicoder",
    "upstream_cover": "https://neongamewall.com/covers/low-sun.jpg",
-   "id": 391
+   "id": 392
   },
   {
    "name": "Lumera, a Fantasy RPG Prototype From Six Hours of Persistent Mode",
@@ -3744,7 +3754,19 @@
    "source": "",
    "upstream": "JackChen-me",
    "upstream_site": "agentplugins.pro",
-   "id": 392
+   "id": 393
+  },
+  {
+   "name": "Machicolation: Three Gates",
+   "url": "https://www.machicolation.games/",
+   "author": "Machicolation Game",
+   "source": "https://astra-games.ycombinator.com/g/machicolation-three-gates-2jn",
+   "upstream": "astra-games.ycombinator.com",
+   "genre_hint": "",
+   "model": "GPT-6.3 Astra",
+   "upstream_cover": "https://astra-games.ycombinator.com/g/machicolation-three-gates-2jn/card.png",
+   "upstream_page": "https://astra-games.ycombinator.com/g/machicolation-three-gates-2jn",
+   "id": 394
   },
   {
    "name": "Mandato",
@@ -3754,7 +3776,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Simulation",
    "model": "GPT-6.3 Astra",
-   "id": 393
+   "id": 395
   },
   {
    "name": "Manhattan",
@@ -3765,7 +3787,7 @@
    "genre_hint": "Sandbox",
    "upstream_cover": "https://neongamewall.com/covers/manhattan-blendi.jpg",
    "upstream_page": "https://neongamewall.com/game/manhattan-blendi",
-   "id": 394
+   "id": 396
   },
   {
    "name": "Manifest",
@@ -3775,7 +3797,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Simulation",
    "model": "GPT-6.3 Astra",
-   "id": 395
+   "id": 397
   },
   {
    "name": "Maple's World",
@@ -3785,7 +3807,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Adventure & RPG",
    "model": "GPT-6.3 Astra",
-   "id": 396
+   "id": 398
   },
   {
    "name": "Match Point",
@@ -3795,7 +3817,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Sports",
    "model": "GPT-6.3 Astra",
-   "id": 397
+   "id": 399
   },
   {
    "name": "Maximum Suspension",
@@ -3803,7 +3825,7 @@
    "author": "@hive_echo",
    "source": "https://x.com/hive_echo/status/2132942774366339330",
    "upstream": "fengyiqicoder",
-   "id": 398
+   "id": 400
   },
   {
    "name": "Maximum Suspension（车辆悬挂）",
@@ -3812,7 +3834,7 @@
    "source": "https://x.com/hive_echo/status/2133152154059690020",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 399
+   "id": 401
   },
   {
    "name": "Mech游戏（FireSilicon）",
@@ -3821,7 +3843,7 @@
    "source": "https://x.com/pv_moss/status/2132845747204956620",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 400
+   "id": 402
   },
   {
    "name": "Meridian",
@@ -3832,7 +3854,7 @@
    "genre_hint": "Adventure",
    "upstream_cover": "https://neongamewall.com/covers/meridian.jpg",
    "upstream_page": "https://neongamewall.com/game/meridian",
-   "id": 401
+   "id": 403
   },
   {
    "name": "Mermaid Lagoon（人鱼泻湖）",
@@ -3841,7 +3863,7 @@
    "source": "https://x.com/VibeCreAI/status/2133417333011911070",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 402
+   "id": 404
   },
   {
    "name": "Merry Crisis: London Snowball Fight",
@@ -3851,7 +3873,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Action",
    "model": "GPT-6.3 Astra",
-   "id": 403
+   "id": 405
   },
   {
    "name": "Metro Mayhem",
@@ -3860,7 +3882,7 @@
    "source": "https://x.com/Grummz/status/2132241246118871444",
    "upstream": "fengyiqicoder",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/d7be7e59-22bd-4038-965d-36d020461b5b-metro-mayhem-cover.jpg",
-   "id": 404
+   "id": 406
   },
   {
    "name": "Mia & Pip • Party Cleanup",
@@ -3868,7 +3890,7 @@
    "author": "@_muskan_verse",
    "source": "https://x.com/_muskan_verse/status/2131677914819334306",
    "upstream": "fengyiqicoder",
-   "id": 405
+   "id": 407
   },
   {
    "name": "Microduck Goal",
@@ -3877,7 +3899,7 @@
    "source": "https://x.com/galaad_neau/status/2131606732275073333",
    "upstream": "fengyiqicoder",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/644020c5-34f8-4110-a647-05fa9deaee4a-microduck-goal-cover.webp",
-   "id": 406
+   "id": 408
   },
   {
    "name": "Midnight Pocha",
@@ -3887,7 +3909,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Action",
    "model": "GPT-6.3 Astra",
-   "id": 407
+   "id": 409
   },
   {
    "name": "Midnight Sleigh Run",
@@ -3897,7 +3919,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Arcade & Casual",
    "model": "GPT-6.3 Astra",
-   "id": 408
+   "id": 410
   },
   {
    "name": "Midnight Sweep",
@@ -3907,7 +3929,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Arcade & Casual",
    "model": "GPT-6.3 Astra",
-   "id": 409
+   "id": 411
   },
   {
    "name": "Mil Hojas（程序化MOBA）",
@@ -3916,7 +3938,7 @@
    "source": "https://x.com/m_ndingo/status/2133151072961138699",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 410
+   "id": 412
   },
   {
    "name": "Miralan",
@@ -3926,7 +3948,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Action",
    "model": "GPT-6.3 Astra",
-   "id": 411
+   "id": 413
   },
   {
    "name": "Mist Island Lighthouse, a Quiet Seaside Open World",
@@ -3935,7 +3957,7 @@
    "source": "",
    "upstream": "JackChen-me",
    "upstream_site": "agentplugins.pro",
-   "id": 412
+   "id": 414
   },
   {
    "name": "Mistcrown（演化微缩城市）",
@@ -3944,7 +3966,7 @@
    "source": "https://x.com/blueskylh1/status/2131648594050765156",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 独立游戏",
-   "id": 413
+   "id": 415
   },
   {
    "name": "Mitsubachi Biyori",
@@ -3952,7 +3974,7 @@
    "author": "@studio_yebisu",
    "source": "https://x.com/studio_yebisu/status/2131575108435378494",
    "upstream": "fengyiqicoder",
-   "id": 414
+   "id": 416
   },
   {
    "name": "Monaco Riviera Time Trial（摩纳哥驾驶）",
@@ -3961,7 +3983,7 @@
    "source": "https://x.com/poolmoon6/status/2133014022861766979",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 415
+   "id": 417
   },
   {
    "name": "Monolith · The Eternal Duel",
@@ -3971,7 +3993,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Action",
    "model": "GPT-6.3 Astra",
-   "id": 416
+   "id": 418
   },
   {
    "name": "Monsoon（雨夜·手势语音）",
@@ -3980,7 +4002,7 @@
    "source": "https://x.com/DoBhaiEkSawaal/status/2133168657773760639",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 417
+   "id": 419
   },
   {
    "name": "Moonblade",
@@ -3990,7 +4012,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Flight & Space",
    "model": "GPT-6.3 Astra",
-   "id": 418
+   "id": 420
   },
   {
    "name": "Moonpaws: Northern Forest（小狼像素RPG）",
@@ -4000,7 +4022,7 @@
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / RPG",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/c8ed56b2-1977-4ff6-95d7-a782d2baa3c1-moonpaws-cover.webp",
-   "id": 419
+   "id": 421
   },
   {
    "name": "Moonwake: The Last Christmas",
@@ -4010,7 +4032,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Arcade & Casual",
    "model": "GPT-6.3 Astra",
-   "id": 420
+   "id": 422
   },
   {
    "name": "Mossmere（演化幻想小镇）",
@@ -4020,7 +4042,7 @@
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 模拟",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/f02f9951-3dd5-423c-adee-eb504441faaf-mossmere-cover.webp",
-   "id": 421
+   "id": 423
   },
   {
    "name": "NO AIR",
@@ -4031,7 +4053,7 @@
    "genre_hint": "Adventure",
    "upstream_cover": "https://neongamewall.com/covers/no-air.jpg",
    "upstream_page": "https://neongamewall.com/game/no-air",
-   "id": 422
+   "id": 424
   },
   {
    "name": "Need For Hesi",
@@ -4041,7 +4063,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Racing & Driving",
    "model": "GPT-6.3 Astra",
-   "id": 423
+   "id": 425
   },
   {
    "name": "Neko Rush（猫咪横版闯关）",
@@ -4050,7 +4072,19 @@
    "source": "https://x.com/shenghouxuyao/status/2131676496238719338",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 独立游戏",
-   "id": 424
+   "id": 426
+  },
+  {
+   "name": "Nerf Arena Blast Revival",
+   "url": "https://nerf-arena-blast-revival.up.railway.app/",
+   "author": "Nathanael Mueller",
+   "source": "https://astra-games.ycombinator.com/g/nerf-arena-blast-revival-2iy",
+   "upstream": "astra-games.ycombinator.com",
+   "genre_hint": "",
+   "model": "GPT-6.3 Astra",
+   "upstream_cover": "https://astra-games.ycombinator.com/g/nerf-arena-blast-revival-2iy/card.png",
+   "upstream_page": "https://astra-games.ycombinator.com/g/nerf-arena-blast-revival-2iy",
+   "id": 427
   },
   {
    "name": "Night Rounds",
@@ -4060,7 +4094,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Horror",
    "model": "GPT-6.3 Astra",
-   "id": 425
+   "id": 428
   },
   {
    "name": "Night Session",
@@ -4070,7 +4104,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Sports",
    "model": "GPT-6.3 Astra",
-   "id": 426
+   "id": 429
   },
   {
    "name": "Night Shift",
@@ -4080,7 +4114,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Simulation",
    "model": "GPT-6.3 Astra",
-   "id": 427
+   "id": 430
   },
   {
    "name": "Nightline · Coast Drive（海岸驾驶）",
@@ -4089,7 +4123,7 @@
    "source": "https://x.com/Morax_Hub/status/2133184325386441114",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 428
+   "id": 431
   },
   {
    "name": "Nitro Drift Arena 3D（漂移竞技场）",
@@ -4098,7 +4132,7 @@
    "source": "https://x.com/mim232007/status/2132861094352077102",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 429
+   "id": 432
   },
   {
    "name": "No Flat Ground",
@@ -4107,7 +4141,7 @@
    "source": "https://x.com/Split82/status/2133258388536701074",
    "upstream": "fengyiqicoder",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/36bed3eb-218d-413f-89c7-17b8fe5b2046-no-flat-ground-cover.webp",
-   "id": 430
+   "id": 433
   },
   {
    "name": "Northwind",
@@ -4117,7 +4151,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Simulation",
    "model": "GPT-6.3 Astra",
-   "id": 431
+   "id": 434
   },
   {
    "name": "OCPaddler Game",
@@ -4127,7 +4161,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Sports",
    "model": "GPT-6.3 Astra",
-   "id": 432
+   "id": 435
   },
   {
    "name": "OVERSLOP — Endless Arena",
@@ -4135,7 +4169,7 @@
    "author": "@nater02",
    "source": "https://x.com/nater02/status/2132513214852456497",
    "upstream": "fengyiqicoder",
-   "id": 433
+   "id": 436
   },
   {
    "name": "Oasis 3ditions（3D开放世界体验）",
@@ -4144,7 +4178,7 @@
    "source": "https://x.com/chetanankola/status/2132068458120847505",
    "upstream": "momozi1996",
    "genre_hint": "探索",
-   "id": 434
+   "id": 437
   },
   {
    "name": "Oasis: Windrest Plains",
@@ -4152,7 +4186,7 @@
    "author": "@WWTLitee",
    "source": "https://x.com/WWTLitee/status/2131607577398300958",
    "upstream": "fengyiqicoder",
-   "id": 435
+   "id": 438
   },
   {
    "name": "Ocean Drive · Tide FM 87.6",
@@ -4160,7 +4194,7 @@
    "author": "@FiniYang",
    "source": "https://x.com/FiniYang/status/2132442683826426055",
    "upstream": "fengyiqicoder",
-   "id": 436
+   "id": 439
   },
   {
    "name": "Off-Road Exploration Game Inspired by Expeditions",
@@ -4169,7 +4203,7 @@
    "source": "",
    "upstream": "JackChen-me",
    "upstream_site": "agentplugins.pro",
-   "id": 437
+   "id": 440
   },
   {
    "name": "Office Printer",
@@ -4179,7 +4213,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Arcade & Casual",
    "model": "GPT-6.3 Astra",
-   "id": 438
+   "id": 441
   },
   {
    "name": "Offshore Tide · North Sea",
@@ -4189,7 +4223,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Exploration",
    "model": "GPT-6.3 Astra",
-   "id": 439
+   "id": 442
   },
   {
    "name": "One Feather",
@@ -4199,7 +4233,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Adventure & RPG",
    "model": "GPT-6.3 Astra",
-   "id": 440
+   "id": 443
   },
   {
    "name": "Online Tennis（在线网球）",
@@ -4208,7 +4242,7 @@
    "source": "https://x.com/richapps/status/2132857642292846882",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 441
+   "id": 444
   },
   {
    "name": "Open Racer",
@@ -4219,7 +4253,7 @@
    "genre_hint": "Racing",
    "upstream_cover": "https://neongamewall.com/covers/open-racer.jpg",
    "upstream_page": "https://neongamewall.com/game/open-racer",
-   "id": 442
+   "id": 445
   },
   {
    "name": "Open Wide! Dental Clinic",
@@ -4230,7 +4264,7 @@
    "genre_hint": "Action",
    "upstream_cover": "https://neongamewall.com/covers/open-wide-dental-clinic.jpg",
    "upstream_page": "https://neongamewall.com/game/open-wide-dental-clinic",
-   "id": 443
+   "id": 446
   },
   {
    "name": "Open-World Racing Game Turned Cyberpunk",
@@ -4239,7 +4273,7 @@
    "source": "",
    "upstream": "JackChen-me",
    "upstream_site": "agentplugins.pro",
-   "id": 444
+   "id": 447
   },
   {
    "name": "Orbit Rider",
@@ -4247,7 +4281,7 @@
    "author": "@bil0090",
    "source": "https://x.com/bil0090/status/2132914924477186217",
    "upstream": "fengyiqicoder",
-   "id": 445
+   "id": 448
   },
   {
    "name": "Orbital Duel",
@@ -4257,7 +4291,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Action",
    "model": "GPT-6 Astra",
-   "id": 446
+   "id": 449
   },
   {
    "name": "Overtime Express",
@@ -4267,7 +4301,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Arcade & Casual",
    "model": "GPT-6.3 Astra",
-   "id": 447
+   "id": 450
   },
   {
    "name": "PAWS & ALIBIS",
@@ -4275,7 +4309,7 @@
    "author": "@dagehahafo",
    "source": "https://x.com/dagehahafo/status/2131946376368214027",
    "upstream": "fengyiqicoder",
-   "id": 448
+   "id": 451
   },
   {
    "name": "PES Around",
@@ -4285,7 +4319,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Exploration",
    "model": "GPT-6.3 Astra",
-   "id": 449
+   "id": 452
   },
   {
    "name": "PGSimCity: Night Shift",
@@ -4293,7 +4327,7 @@
    "author": "@samokhvalov",
    "source": "https://x.com/samokhvalov/status/2132127555016880192",
    "upstream": "fengyiqicoder",
-   "id": 450
+   "id": 453
   },
   {
    "name": "PULSE//EVOLVED",
@@ -4301,7 +4335,7 @@
    "author": "@AIandDesign",
    "source": "https://x.com/AIandDesign/status/2131562976297763316",
    "upstream": "fengyiqicoder",
-   "id": 451
+   "id": 454
   },
   {
    "name": "Paper Snow（纸雪游戏）",
@@ -4310,7 +4344,7 @@
    "source": "https://x.com/k2sbhai/status/2131773419624796487",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 独立游戏",
-   "id": 452
+   "id": 455
   },
   {
    "name": "PaperRoute",
@@ -4320,7 +4354,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Arcade & Casual",
    "model": "GPT-6 Astra",
-   "id": 453
+   "id": 456
   },
   {
    "name": "Parallax — Rooftop extraction",
@@ -4329,7 +4363,19 @@
    "source": "https://x.com/DannyLimanseta/status/2132134233363873956",
    "upstream": "fengyiqicoder",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/c50209c8-d896-4a43-9333-091cf61ad3c4-parallax-cover.jpg",
-   "id": 454
+   "id": 457
+  },
+  {
+   "name": "Parchhai",
+   "url": "https://parchhai-lake.vercel.app/",
+   "author": "Himanshu Kumar",
+   "source": "https://astra-games.ycombinator.com/g/parchhai-2ik",
+   "upstream": "astra-games.ycombinator.com",
+   "genre_hint": "",
+   "model": "GPT-6.3 Astra",
+   "upstream_cover": "https://astra-games.ycombinator.com/g/parchhai-2ik/card.png",
+   "upstream_page": "https://astra-games.ycombinator.com/g/parchhai-2ik",
+   "id": 458
   },
   {
    "name": "Paris Metro Driver（另一地铁游戏）",
@@ -4338,7 +4384,7 @@
    "source": "https://x.com/_nilni/status/2131881125442420767",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 独立游戏",
-   "id": 455
+   "id": 459
   },
   {
    "name": "Paris Métro Simulator",
@@ -4346,7 +4392,7 @@
    "author": "@Dimillian",
    "source": "https://x.com/Dimillian/status/2131480908460957867",
    "upstream": "fengyiqicoder",
-   "id": 456
+   "id": 460
   },
   {
    "name": "Parkour With Guns",
@@ -4354,7 +4400,7 @@
    "author": "@Andrew_Blumson",
    "source": "https://x.com/Andrew_Blumson/status/2132526936601551122",
    "upstream": "fengyiqicoder",
-   "id": 457
+   "id": 461
   },
   {
    "name": "Patrol — Autumn Flight",
@@ -4363,7 +4409,7 @@
    "source": "https://x.com/dragono64v/status/2131658169990746173",
    "upstream": "fengyiqicoder",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/03adf5fa-6042-4927-8120-6bac1397452d-patrol-autumn-flight-cover.webp",
-   "id": 458
+   "id": 462
   },
   {
    "name": "Pelagos（水下殖民模拟）",
@@ -4372,7 +4418,7 @@
    "source": "https://x.com/zwb44/status/2131778634713080109",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 模拟",
-   "id": 459
+   "id": 463
   },
   {
    "name": "Pelara Genesis: Sun Gate",
@@ -4382,7 +4428,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Adventure & RPG",
    "model": "GPT-6.3 Astra",
-   "id": 460
+   "id": 464
   },
   {
    "name": "Pelican Ride",
@@ -4390,7 +4436,7 @@
    "author": "@yangtingxiao",
    "source": "",
    "upstream": "fengyiqicoder",
-   "id": 461
+   "id": 465
   },
   {
    "name": "Pelican Run（鹈鹕逃出实验室）",
@@ -4399,7 +4445,7 @@
    "source": "https://x.com/MacArray/status/2131737379740496167",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 独立游戏",
-   "id": 462
+   "id": 466
   },
   {
    "name": "Pet the Cat",
@@ -4409,7 +4455,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Simulation",
    "model": "GPT-6.3 Astra",
-   "id": 463
+   "id": 467
   },
   {
    "name": "Petit Goal",
@@ -4420,7 +4466,7 @@
    "genre_hint": "Sports",
    "model": "GPT-6.3 Astra",
    "upstream_cover": "https://neongamewall.com/covers/petit-goal.jpg",
-   "id": 464
+   "id": 468
   },
   {
    "name": "Piccolo GP",
@@ -4430,7 +4476,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Racing & Driving",
    "model": "GPT-6.3 Astra",
-   "id": 465
+   "id": 469
   },
   {
    "name": "Picking Stars",
@@ -4438,7 +4484,7 @@
    "author": "@pickstars123",
    "source": "",
    "upstream": "fengyiqicoder",
-   "id": 466
+   "id": 470
   },
   {
    "name": "Pinball · Siv3D C++（源码）",
@@ -4447,7 +4493,7 @@
    "source": "https://x.com/Reputeless/status/2133217494680973497",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 467
+   "id": 471
   },
   {
    "name": "Pinevale",
@@ -4457,7 +4503,19 @@
    "upstream": "aigameshq",
    "genre_hint": "Exploration",
    "model": "GPT-6.3 Astra",
-   "id": 468
+   "id": 472
+  },
+  {
+   "name": "Pinewood 3D: Night Shift",
+   "url": "https://pinewood-3d-night-shift.cocoa-elk-3694.chatgpt.site/",
+   "author": "Evgeny Evgeny",
+   "source": "https://astra-games.ycombinator.com/g/pinewood-3d-night-shift-2iz",
+   "upstream": "astra-games.ycombinator.com",
+   "genre_hint": "",
+   "model": "GPT-6.3 Astra",
+   "upstream_cover": "https://astra-games.ycombinator.com/g/pinewood-3d-night-shift-2iz/card.png",
+   "upstream_page": "https://astra-games.ycombinator.com/g/pinewood-3d-night-shift-2iz",
+   "id": 473
   },
   {
    "name": "Pirate Ship Cannon Battle",
@@ -4466,19 +4524,19 @@
    "source": "",
    "upstream": "JackChen-me",
    "upstream_site": "agentplugins.pro",
-   "id": 469
+   "id": 474
   },
   {
-   "name": "Pitch Black",
-   "url": "https://idfwyy.github.io/Pitch-Black/",
-   "author": "Rahul Sah",
-   "source": "https://astra-games.ycombinator.com/g/pitch-black-2e4",
+   "name": "Pitz: Court of the Sun",
+   "url": "https://pitz-court-of-the-sun.sage-plum-0929.chatgpt.site/",
+   "author": "@PradeepKaruman3",
+   "source": "https://x.com/PradeepKaruman3/status/2137958553914949716",
    "upstream": "astra-games.ycombinator.com",
    "genre_hint": "",
    "model": "GPT-6.3 Astra",
-   "upstream_cover": "https://astra-games.ycombinator.com/g/pitch-black-2e4/card.png",
-   "upstream_page": "https://astra-games.ycombinator.com/g/pitch-black-2e4",
-   "id": 470
+   "upstream_cover": "https://astra-games.ycombinator.com/g/pitz-court-of-the-sun-2ir/card.png",
+   "upstream_page": "https://astra-games.ycombinator.com/g/pitz-court-of-the-sun-2ir",
+   "id": 475
   },
   {
    "name": "Pixel Pop（视觉重做版）",
@@ -4487,7 +4545,7 @@
    "source": "https://x.com/forecho/status/2132374972471603281",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 独立游戏",
-   "id": 471
+   "id": 476
   },
   {
    "name": "Pixtown（手机里的活城）",
@@ -4496,7 +4554,7 @@
    "source": "https://x.com/ashthepeasant/status/2131587217126547506",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 模拟",
-   "id": 472
+   "id": 477
   },
   {
    "name": "Plant Factory",
@@ -4506,7 +4564,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Exploration",
    "model": "GPT-6.3 Astra",
-   "id": 473
+   "id": 478
   },
   {
    "name": "Pocket Atlas: Countries as Pool Tables",
@@ -4515,7 +4573,7 @@
    "source": "",
    "upstream": "JackChen-me",
    "upstream_site": "agentplugins.pro",
-   "id": 474
+   "id": 479
   },
   {
    "name": "Pocket Atlas（国家变台球桌）",
@@ -4524,7 +4582,7 @@
    "source": "https://x.com/yorkeccak/status/2131731409853370508",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 独立游戏",
-   "id": 475
+   "id": 480
   },
   {
    "name": "Pocket Mumbai",
@@ -4534,7 +4592,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Exploration",
    "model": "GPT-6.3 Astra",
-   "id": 476
+   "id": 481
   },
   {
    "name": "Pocket QB",
@@ -4543,7 +4601,7 @@
    "source": "https://x.com/alexbbritton22/status/2131802898938102259",
    "upstream": "fengyiqicoder",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/3233c6ab-0fb0-4fe7-85b5-e9607d867dc1-pocket-qb-cover.webp",
-   "id": 477
+   "id": 482
   },
   {
    "name": "Polygon Shooter: Skybreak",
@@ -4553,7 +4611,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Shooter",
    "model": "GPT-6.3 Astra",
-   "id": 478
+   "id": 483
   },
   {
    "name": "Pond Archer",
@@ -4563,7 +4621,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Sports",
    "model": "GPT-6.3 Astra",
-   "id": 479
+   "id": 484
   },
   {
    "name": "Pond Bridge",
@@ -4573,7 +4631,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Puzzle & Board",
    "model": "GPT-6.3 Astra",
-   "id": 480
+   "id": 485
   },
   {
    "name": "Pond Checkers（跳棋）",
@@ -4582,7 +4640,7 @@
    "source": "https://x.com/Chobits_____/status/2132807951266337100",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 481
+   "id": 486
   },
   {
    "name": "Pond Connect Four（四子连线）",
@@ -4591,7 +4649,7 @@
    "source": "https://x.com/Chobits_____/status/2132788696428716151",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 482
+   "id": 487
   },
   {
    "name": "Pond Crossword（每日填字）",
@@ -4600,7 +4658,7 @@
    "source": "https://x.com/Chobits_____/status/2132753568805630362",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 483
+   "id": 488
   },
   {
    "name": "Pond Dots and Boxes（点格棋）",
@@ -4609,7 +4667,7 @@
    "source": "https://x.com/Chobits_____/status/2132813019759722647",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 484
+   "id": 489
   },
   {
    "name": "Pond Flap",
@@ -4619,7 +4677,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Arcade & Casual",
    "model": "GPT-6.3 Astra",
-   "id": 485
+   "id": 490
   },
   {
    "name": "Pond Gomoku（池塘五子棋）",
@@ -4628,7 +4686,7 @@
    "source": "https://x.com/Chobits_____/status/2132798309442146535",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 486
+   "id": 491
   },
   {
    "name": "Pond Hangman（猜词救青蛙）",
@@ -4637,7 +4695,7 @@
    "source": "https://x.com/Chobits_____/status/2132783174141001845",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 487
+   "id": 492
   },
   {
    "name": "Pond Link",
@@ -4647,7 +4705,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Puzzle & Board",
    "model": "GPT-6.3 Astra",
-   "id": 488
+   "id": 493
   },
   {
    "name": "Pond Memory（记忆配对）",
@@ -4656,7 +4714,7 @@
    "source": "https://x.com/Chobits_____/status/2132758916643934415",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 489
+   "id": 494
   },
   {
    "name": "Pond Pieces",
@@ -4666,7 +4724,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Puzzle & Board",
    "model": "GPT-6.3 Astra",
-   "id": 490
+   "id": 495
   },
   {
    "name": "Pond Pixels",
@@ -4676,7 +4734,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Puzzle & Board",
    "model": "GPT-6.3 Astra",
-   "id": 491
+   "id": 496
   },
   {
    "name": "Pond Reversi（黑白棋）",
@@ -4685,7 +4743,7 @@
    "source": "https://x.com/Chobits_____/status/2132793955419099421",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 492
+   "id": 497
   },
   {
    "name": "Pond Sliding（滑块拼图）",
@@ -4694,7 +4752,7 @@
    "source": "https://x.com/Chobits_____/status/2132770182372483133",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 493
+   "id": 498
   },
   {
    "name": "Pond Tic-Tac-Toe（扩展井字棋）",
@@ -4703,7 +4761,7 @@
    "source": "https://x.com/Chobits_____/status/2132803244967759905",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 494
+   "id": 499
   },
   {
    "name": "Pond Tiles",
@@ -4713,7 +4771,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Puzzle & Board",
    "model": "GPT-6.3 Astra",
-   "id": 495
+   "id": 500
   },
   {
    "name": "Pond Word Search（单词搜索）",
@@ -4722,7 +4780,7 @@
    "source": "https://x.com/Chobits_____/status/2132778273168101457",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 496
+   "id": 501
   },
   {
    "name": "Pond Words",
@@ -4732,7 +4790,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Puzzle & Board",
    "model": "GPT-6.3 Astra",
-   "id": 497
+   "id": 502
   },
   {
    "name": "Port Solana（开放世界）",
@@ -4742,7 +4800,7 @@
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 探索",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/34dc609b-31a4-4ccd-89fb-b0a806e6a7b2-port-solana-cover.webp",
-   "id": 498
+   "id": 503
   },
   {
    "name": "Potomac Skies • Washington, DC",
@@ -4750,7 +4808,7 @@
    "author": "@shashj",
    "source": "",
    "upstream": "fengyiqicoder",
-   "id": 499
+   "id": 504
   },
   {
    "name": "Powderhound（雪地游戏）",
@@ -4759,7 +4817,7 @@
    "source": "https://x.com/egeberkina/status/2133264343282413905",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 500
+   "id": 505
   },
   {
    "name": "Powderline",
@@ -4767,7 +4825,7 @@
    "author": "@pixelmind0",
    "source": "https://x.com/pixelmind0/status/2132916065277763670",
    "upstream": "fengyiqicoder",
-   "id": 501
+   "id": 506
   },
   {
    "name": "Price Sticker: After Hours",
@@ -4777,7 +4835,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Simulation",
    "model": "GPT-6.3 Astra",
-   "id": 502
+   "id": 507
   },
   {
    "name": "Puff Hop",
@@ -4786,7 +4844,7 @@
    "source": "https://x.com/nitininit/status/2133378295714717806",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 503
+   "id": 508
   },
   {
    "name": "Purrsuit（两分钟摸猫）",
@@ -4795,7 +4853,7 @@
    "source": "https://x.com/danieldafoe/status/2133366305134940610",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 504
+   "id": 509
   },
   {
    "name": "Quack Patrol",
@@ -4805,7 +4863,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Arcade & Casual",
    "model": "GPT-6.3 Astra",
-   "id": 505
+   "id": 510
   },
   {
    "name": "Quarter Mile",
@@ -4815,7 +4873,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Racing & Driving",
    "model": "GPT-6.3 Astra",
-   "id": 506
+   "id": 511
   },
   {
    "name": "REVERB · Hanging Orchard",
@@ -4825,7 +4883,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Action",
    "model": "GPT-6.3 Astra",
-   "id": 507
+   "id": 512
   },
   {
    "name": "REWIND",
@@ -4835,7 +4893,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Action",
    "model": "GPT-6.3 Astra",
-   "id": 508
+   "id": 513
   },
   {
    "name": "ROLLAPS",
@@ -4845,7 +4903,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Racing & Driving",
    "model": "GPT-6.3 Astra",
-   "id": 509
+   "id": 514
   },
   {
    "name": "RUPTURE",
@@ -4854,7 +4912,7 @@
    "source": "https://x.com/alexfredo87/status/2134096291579720119",
    "upstream": "fengyiqicoder",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/54053517-dabe-42f9-8e90-3ffa9d7119da-rupture-cover.jpg",
-   "id": 510
+   "id": 515
   },
   {
    "name": "RUSH FC 3D",
@@ -4862,7 +4920,7 @@
    "author": "@Justin1219666",
    "source": "",
    "upstream": "fengyiqicoder",
-   "id": 511
+   "id": 516
   },
   {
    "name": "Race My City",
@@ -4870,7 +4928,7 @@
    "author": "@abhagsain",
    "source": "https://x.com/abhagsain/status/2131659049246581024",
    "upstream": "fengyiqicoder",
-   "id": 512
+   "id": 517
   },
   {
    "name": "Racklab Tycoon",
@@ -4878,7 +4936,7 @@
    "author": "@ErikTaveras",
    "source": "",
    "upstream": "fengyiqicoder",
-   "id": 513
+   "id": 518
   },
   {
    "name": "Rage Room（解压房间）",
@@ -4887,7 +4945,7 @@
    "source": "https://x.com/Shivs_AI/status/2131777614666981755",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 独立游戏",
-   "id": 514
+   "id": 519
   },
   {
    "name": "Rain in the Rice Valley",
@@ -4895,7 +4953,7 @@
    "author": "@Alokkolala",
    "source": "https://x.com/Alokkolala/status/2132355877118349410",
    "upstream": "fengyiqicoder",
-   "id": 515
+   "id": 520
   },
   {
    "name": "Rainwire: The Green Line",
@@ -4905,19 +4963,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Exploration",
    "model": "GPT-6.3 Astra",
-   "id": 516
-  },
-  {
-   "name": "Ramayan",
-   "url": "https://ramayan-game.pages.dev/",
-   "author": "jignesh patel",
-   "source": "https://astra-games.ycombinator.com/g/ramayan-2gi",
-   "upstream": "astra-games.ycombinator.com",
-   "genre_hint": "",
-   "model": "GPT-6.3 Astra",
-   "upstream_cover": "https://astra-games.ycombinator.com/g/ramayan-2gi/card.png",
-   "upstream_page": "https://astra-games.ycombinator.com/g/ramayan-2gi",
-   "id": 517
+   "id": 521
   },
   {
    "name": "Ravenlight Spire（幻想动作）",
@@ -4926,7 +4972,7 @@
    "source": "https://x.com/R_alilili/status/2131698906891526265",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / RPG",
-   "id": 518
+   "id": 522
   },
   {
    "name": "Redline GP",
@@ -4936,19 +4982,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Racing & Driving",
    "model": "GPT-6.3 Astra",
-   "id": 519
-  },
-  {
-   "name": "Reef Roll",
-   "url": "https://pranaybathini.com/playground/out-there/reef",
-   "author": "Pranay Kumar",
-   "source": "https://astra-games.ycombinator.com/g/reef-roll-2g3",
-   "upstream": "astra-games.ycombinator.com",
-   "genre_hint": "",
-   "model": "GPT-6.3 Astra",
-   "upstream_cover": "https://astra-games.ycombinator.com/g/reef-roll-2g3/card.png",
-   "upstream_page": "https://astra-games.ycombinator.com/g/reef-roll-2g3",
-   "id": 520
+   "id": 523
   },
   {
    "name": "Retraites Géantes",
@@ -4956,7 +4990,7 @@
    "author": "@vinceflibustier",
    "source": "https://x.com/vinceflibustier/status/2132208081438163182",
    "upstream": "fengyiqicoder",
-   "id": 521
+   "id": 524
   },
   {
    "name": "Retro War",
@@ -4965,7 +4999,7 @@
    "source": "https://x.com/reallyrawn/status/2133385782601937381",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 522
+   "id": 525
   },
   {
    "name": "RevRacers",
@@ -4975,7 +5009,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Racing & Driving",
    "model": "GPT-6.3 Astra",
-   "id": 523
+   "id": 526
   },
   {
    "name": "Revenge of the Ninja · Blink or Bust",
@@ -4985,7 +5019,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Action",
    "model": "GPT-6.3 Astra",
-   "id": 524
+   "id": 527
   },
   {
    "name": "Rexblade: Prism Duel（剑战霸王龙）",
@@ -4994,7 +5028,7 @@
    "source": "https://x.com/gadi_neelesh/status/2132376770200645834",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 独立游戏",
-   "id": 525
+   "id": 528
   },
   {
    "name": "Reykjavik Will Fall",
@@ -5002,7 +5036,7 @@
    "author": "@olafurns",
    "source": "https://x.com/olafurns/status/2133376209245417680",
    "upstream": "fengyiqicoder",
-   "id": 526
+   "id": 529
   },
   {
    "name": "Rick and Morty（跨维度粉丝游戏）",
@@ -5011,7 +5045,7 @@
    "source": "https://x.com/konstipaulus/status/2133218342785720624",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 527
+   "id": 530
   },
   {
    "name": "Ridgeline",
@@ -5021,7 +5055,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Sports",
    "model": "GPT-6.3 Astra",
-   "id": 528
+   "id": 531
   },
   {
    "name": "Riff Riot",
@@ -5031,7 +5065,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Arcade & Casual",
    "model": "GPT-6.3 Astra",
-   "id": 529
+   "id": 532
   },
   {
    "name": "Riftfall（外星入侵）",
@@ -5041,7 +5075,7 @@
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 独立游戏",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/88b6e64a-8794-4cad-9d15-628947aa21c1-lummox-riftfall-cover.jpg",
-   "id": 530
+   "id": 533
   },
   {
    "name": "RigSim",
@@ -5051,7 +5085,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Simulation",
    "model": "GPT-6.3 Astra",
-   "id": 531
+   "id": 534
   },
   {
    "name": "Rink Life",
@@ -5061,7 +5095,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Simulation",
    "model": "GPT-6 Astra",
-   "id": 532
+   "id": 535
   },
   {
    "name": "Rio na Pista",
@@ -5071,7 +5105,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Racing & Driving",
    "model": "GPT-6.3 Astra",
-   "id": 533
+   "id": 536
   },
   {
    "name": "Riviera Drive",
@@ -5079,7 +5113,7 @@
    "author": "@AlmarionAI",
    "source": "https://x.com/AlmarionAI/status/2131854825424097417",
    "upstream": "fengyiqicoder",
-   "id": 534
+   "id": 537
   },
   {
    "name": "Roadster Stunt Arena",
@@ -5089,7 +5123,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Racing & Driving",
    "model": "GPT-6.3 Astra",
-   "id": 535
+   "id": 538
   },
   {
    "name": "Rock Bottom Quarry（采石增量游戏）",
@@ -5098,7 +5132,7 @@
    "source": "https://x.com/PokeBenchTV/status/2131880235645964698",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 独立游戏",
-   "id": 536
+   "id": 539
   },
   {
    "name": "Rogue Signal",
@@ -5106,7 +5140,7 @@
    "author": "@devsec_ai",
    "source": "https://x.com/devsec_ai/status/2131572938478616877",
    "upstream": "fengyiqicoder",
-   "id": 537
+   "id": 540
   },
   {
    "name": "Rokumon Racing",
@@ -5116,7 +5150,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Racing & Driving",
    "model": "GPT-6.3 Astra",
-   "id": 538
+   "id": 541
   },
   {
    "name": "Rooftop Rush",
@@ -5126,7 +5160,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Action",
    "model": "GPT-6.3 Astra",
-   "id": 539
+   "id": 542
   },
   {
    "name": "Rosso · Ice Pass",
@@ -5136,7 +5170,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Racing & Driving",
    "model": "GPT-6.3 Astra",
-   "id": 540
+   "id": 543
   },
   {
    "name": "Rubcraft",
@@ -5144,7 +5178,7 @@
    "author": "@theLazyLuigi",
    "source": "https://x.com/theLazyLuigi/status/2132220618103992455",
    "upstream": "fengyiqicoder",
-   "id": 541
+   "id": 544
   },
   {
    "name": "Rubcraft, a Prettier Minecraft-Style Game",
@@ -5153,7 +5187,7 @@
    "source": "",
    "upstream": "JackChen-me",
    "upstream_site": "agentplugins.pro",
-   "id": 542
+   "id": 545
   },
   {
    "name": "Ruin Circuit",
@@ -5161,7 +5195,19 @@
    "author": "@chongdashu",
    "source": "https://x.com/chongdashu/status/2132032608813093243",
    "upstream": "fengyiqicoder",
-   "id": 543
+   "id": 546
+  },
+  {
+   "name": "Rumb Junior: Mediterranean Sea",
+   "url": "https://rumb-junior-latand.latand666.chatgpt.site/",
+   "author": "an Astra Games member",
+   "source": "https://x.com/latand666/status/2137524479806877806",
+   "upstream": "astra-games.ycombinator.com",
+   "genre_hint": "",
+   "model": "GPT-6.3 Astra",
+   "upstream_cover": "https://astra-games.ycombinator.com/g/rumb-junior-mediterranean-sea-2is/card.png",
+   "upstream_page": "https://astra-games.ycombinator.com/g/rumb-junior-mediterranean-sea-2is",
+   "id": 547
   },
   {
    "name": "Runner",
@@ -5171,7 +5217,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Action",
    "model": "GPT-6 Astra",
-   "id": 544
+   "id": 548
   },
   {
    "name": "Runway 26, an F/A-18 Hornet Flight Simulator in the Browser",
@@ -5180,7 +5226,7 @@
    "source": "",
    "upstream": "JackChen-me",
    "upstream_site": "agentplugins.pro",
-   "id": 545
+   "id": 549
   },
   {
    "name": "Rurigawa",
@@ -5190,7 +5236,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Exploration",
    "model": "GPT-6.3 Astra",
-   "id": 546
+   "id": 550
   },
   {
    "name": "SHUTO: EDENFALL（赛博朋克开放世界赛车）",
@@ -5200,7 +5246,7 @@
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 竞速",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/0d1b4739-b005-40fc-842e-d96cd37fd1cc-shuto-edenfall-cover.webp",
-   "id": 547
+   "id": 551
   },
   {
    "name": "SKYFRAY",
@@ -5208,7 +5254,7 @@
    "author": "@seeconvm",
    "source": "https://x.com/seeconvm/status/2132898522810790376",
    "upstream": "fengyiqicoder",
-   "id": 548
+   "id": 552
   },
   {
    "name": "SKYRIFT",
@@ -5217,7 +5263,7 @@
    "source": "https://x.com/lucian__03/status/2131674140650426604",
    "upstream": "fengyiqicoder",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/68c27ecb-7ae5-4827-8dc5-22238b2616df-skyrift-astra-cover.jpg",
-   "id": 549
+   "id": 553
   },
   {
    "name": "SKYRIFT",
@@ -5227,7 +5273,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Shooter",
    "model": "GPT-6.3 Astra",
-   "id": 550
+   "id": 554
   },
   {
    "name": "SKYRIFT: Sky City Racing（空中城市赛车）",
@@ -5236,7 +5282,7 @@
    "source": "https://x.com/PlayAstrocade/status/2131795096723206491",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 竞速",
-   "id": 551
+   "id": 555
   },
   {
    "name": "SLOP HILL",
@@ -5244,7 +5290,7 @@
    "author": "@nater02",
    "source": "https://x.com/nater02/status/2133265842586726404",
    "upstream": "fengyiqicoder",
-   "id": 552
+   "id": 556
   },
   {
    "name": "SOL（科幻邮差飞行）",
@@ -5253,7 +5299,7 @@
    "source": "https://x.com/usecrayon/status/2131821598143566268",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 探索",
-   "id": 553
+   "id": 557
   },
   {
    "name": "STAY — Chapter One · Ten Seconds",
@@ -5263,7 +5309,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Horror",
    "model": "GPT-6.3 Astra",
-   "id": 554
+   "id": 558
   },
   {
    "name": "STILL ASHORE",
@@ -5271,7 +5317,7 @@
    "author": "@zeeshan_utd",
    "source": "https://x.com/zeeshan_utd/status/2132818561181876659",
    "upstream": "fengyiqicoder",
-   "id": 555
+   "id": 559
   },
   {
    "name": "STRADA · Passo Sera（山海公路驾驶）",
@@ -5281,7 +5327,7 @@
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 竞速",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/b9e44f91-4585-4c68-8705-88d9fbd0afbc-strada-passo-sera-cover.webp",
-   "id": 556
+   "id": 560
   },
   {
    "name": "Salmon Run",
@@ -5289,7 +5335,7 @@
    "author": "@petergostev",
    "source": "https://x.com/petergostev/status/2133740637417591225",
    "upstream": "fengyiqicoder",
-   "id": 557
+   "id": 561
   },
   {
    "name": "San Francisco Parking Simulator",
@@ -5299,7 +5345,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Simulation",
    "model": "GPT-6.3 Astra",
-   "id": 558
+   "id": 562
   },
   {
    "name": "Santa's Rooftop Rush",
@@ -5309,7 +5355,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Action",
    "model": "GPT-6.3 Astra",
-   "id": 559
+   "id": 563
   },
   {
    "name": "School Run（晨间接送）",
@@ -5318,7 +5364,7 @@
    "source": "https://x.com/anthonywymond/status/2133363783485771855",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 560
+   "id": 564
   },
   {
    "name": "Scrapjaw",
@@ -5326,7 +5372,7 @@
    "author": "@vib3coded",
    "source": "https://x.com/vib3coded/status/2133669351354147004",
    "upstream": "fengyiqicoder",
-   "id": 561
+   "id": 565
   },
   {
    "name": "Scribble Siege",
@@ -5334,7 +5380,7 @@
    "author": "@beginnersblog1",
    "source": "https://x.com/beginnersblog1/status/2133469959506551018",
    "upstream": "fengyiqicoder",
-   "id": 562
+   "id": 566
   },
   {
    "name": "Sea Worthy",
@@ -5344,19 +5390,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Simulation",
    "model": "GPT-6.3 Astra",
-   "id": 563
-  },
-  {
-   "name": "Sea of Memories",
-   "url": "https://river031167-alt.github.io/windbell-harbour/",
-   "author": "River Vale",
-   "source": "https://astra-games.ycombinator.com/g/sea-of-memories-2g1",
-   "upstream": "astra-games.ycombinator.com",
-   "genre_hint": "",
-   "model": "GPT-6.3 Astra",
-   "upstream_cover": "https://astra-games.ycombinator.com/g/sea-of-memories-2g1/card.png",
-   "upstream_page": "https://astra-games.ycombinator.com/g/sea-of-memories-2g1",
-   "id": 564
+   "id": 567
   },
   {
    "name": "Second Sun",
@@ -5365,19 +5399,7 @@
    "source": "https://x.com/TawohAwa/status/2131726071565365317",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 独立游戏",
-   "id": 565
-  },
-  {
-   "name": "Sector 7",
-   "url": "https://nicolbust.github.io/sector-7/",
-   "author": "Nicolas Bustos",
-   "source": "https://astra-games.ycombinator.com/g/sector-7-2i3",
-   "upstream": "astra-games.ycombinator.com",
-   "genre_hint": "",
-   "model": "GPT-6.3 Astra",
-   "upstream_cover": "https://astra-games.ycombinator.com/g/sector-7-2i3/card.png",
-   "upstream_page": "https://astra-games.ycombinator.com/g/sector-7-2i3",
-   "id": 566
+   "id": 568
   },
   {
    "name": "Serra do Sol: Uno Mille 1996",
@@ -5385,7 +5407,7 @@
    "author": "@ViktorKav",
    "source": "https://x.com/ViktorKav/status/2131534226776285560",
    "upstream": "fengyiqicoder",
-   "id": 567
+   "id": 569
   },
   {
    "name": "Set Game",
@@ -5393,7 +5415,7 @@
    "author": "@andrewqu",
    "source": "",
    "upstream": "fengyiqicoder",
-   "id": 568
+   "id": 570
   },
   {
    "name": "Shade Verse",
@@ -5403,7 +5425,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Action",
    "model": "GPT-6.3 Astra",
-   "id": 569
+   "id": 571
   },
   {
    "name": "Shadow Tide · Cala Verde",
@@ -5411,7 +5433,7 @@
    "author": "@max7dev",
    "source": "https://x.com/max7dev/status/2132962847315669048",
    "upstream": "fengyiqicoder",
-   "id": 570
+   "id": 572
   },
   {
    "name": "Shibuya AFTERGLOW",
@@ -5420,7 +5442,7 @@
    "source": "https://x.com/SuguruKun_ai/status/2131953259095204072",
    "upstream": "fengyiqicoder",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/d64bb4c4-52a6-4c11-8628-d3758949d9d3-shibuya-afterglow-cover.jpg",
-   "id": 571
+   "id": 573
   },
   {
    "name": "Shibuya Open-World Driving Game",
@@ -5429,7 +5451,7 @@
    "source": "",
    "upstream": "JackChen-me",
    "upstream_site": "agentplugins.pro",
-   "id": 572
+   "id": 574
   },
   {
    "name": "Shotmaker（街头篮球）",
@@ -5439,7 +5461,7 @@
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 独立游戏",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/2a564c1c-c95a-4b9d-acd2-e33d27ae9030-shotmaker-streetball-cover.webp",
-   "id": 573
+   "id": 575
   },
   {
    "name": "Siege of the Citadel",
@@ -5447,7 +5469,7 @@
    "author": "@AniC_dev",
    "source": "https://x.com/AniC_dev/status/2133264645834305919",
    "upstream": "fengyiqicoder",
-   "id": 574
+   "id": 576
   },
   {
    "name": "Sierra Water（实时河流模拟）",
@@ -5456,7 +5478,7 @@
    "source": "https://x.com/rehan_shei/status/2132964165874782597",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 575
+   "id": 577
   },
   {
    "name": "Silk & Chrome",
@@ -5466,7 +5488,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Action",
    "model": "GPT-6.3 Astra",
-   "id": 576
+   "id": 578
   },
   {
    "name": "Silverilla Reloaded",
@@ -5476,7 +5498,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Action",
    "model": "GPT-6.3 Astra",
-   "id": 577
+   "id": 579
   },
   {
    "name": "Six Shot Sheriff（六枪警长）",
@@ -5485,7 +5507,7 @@
    "source": "https://x.com/chongdashu/status/2131715650477584773",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 射击",
-   "id": 578
+   "id": 580
   },
   {
    "name": "Sk8r Capys",
@@ -5495,7 +5517,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Sports",
    "model": "GPT-6.3 Astra",
-   "id": 579
+   "id": 581
   },
   {
    "name": "Skim CP",
@@ -5505,7 +5527,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Exploration",
    "model": "GPT-6.3 Astra",
-   "id": 580
+   "id": 582
   },
   {
    "name": "Sky Fall",
@@ -5513,7 +5535,7 @@
    "author": "@BennyKokMusic",
    "source": "https://x.com/BennyKokMusic/status/2133925096914035043",
    "upstream": "fengyiqicoder",
-   "id": 581
+   "id": 583
   },
   {
    "name": "Skybound",
@@ -5523,7 +5545,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Arcade & Casual",
    "model": "GPT-6.3 Astra",
-   "id": 582
+   "id": 584
   },
   {
    "name": "Skybound, a Flight Game Over Floating Islands",
@@ -5532,7 +5554,7 @@
    "source": "",
    "upstream": "JackChen-me",
    "upstream_site": "agentplugins.pro",
-   "id": 583
+   "id": 585
   },
   {
    "name": "Skybound（自由创意游戏）",
@@ -5541,7 +5563,7 @@
    "source": "https://x.com/aGim_asf/status/2131704449731018900",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 独立游戏",
-   "id": 584
+   "id": 586
   },
   {
    "name": "Skybreak",
@@ -5550,7 +5572,7 @@
    "source": "https://x.com/ZryMiller/status/2131918853018144772",
    "upstream": "fengyiqicoder",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/012b4d8a-a6d4-4d23-87ce-b071159af673-skybreak-cover.webp",
-   "id": 585
+   "id": 587
   },
   {
    "name": "Skyhoop",
@@ -5560,7 +5582,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Sports",
    "model": "GPT-6.3 Astra",
-   "id": 586
+   "id": 588
   },
   {
    "name": "Skypunk",
@@ -5570,7 +5592,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Action",
    "model": "GPT-6.3 Astra",
-   "id": 587
+   "id": 589
   },
   {
    "name": "Skytide Abyss（人类与修格斯战斗）",
@@ -5579,7 +5601,7 @@
    "source": "https://x.com/1122Tang/status/2132138111086023075",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 独立游戏",
-   "id": 588
+   "id": 590
   },
   {
    "name": "Skywake · Festival Run",
@@ -5589,7 +5611,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Racing & Driving",
    "model": "GPT-6.3 Astra",
-   "id": 589
+   "id": 591
   },
   {
    "name": "Slay the Singularity",
@@ -5597,7 +5619,7 @@
    "author": "@798145343h",
    "source": "https://x.com/798145343h/status/2131681016695931359",
    "upstream": "fengyiqicoder",
-   "id": 590
+   "id": 592
   },
   {
    "name": "Slime Lab",
@@ -5607,7 +5629,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Simulation",
    "model": "GPT-6.3 Astra",
-   "id": 591
+   "id": 593
   },
   {
    "name": "Slipstream",
@@ -5615,7 +5637,7 @@
    "author": "@reczko_konrad",
    "source": "https://x.com/reczko_konrad/status/2131610510432842090",
    "upstream": "fengyiqicoder",
-   "id": 592
+   "id": 594
   },
   {
    "name": "Slipstream",
@@ -5625,7 +5647,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Racing & Driving",
    "model": "GPT-6.3 Astra",
-   "id": 593
+   "id": 595
   },
   {
    "name": "Slipstream",
@@ -5636,7 +5658,7 @@
    "genre_hint": "Sports",
    "upstream_cover": "https://neongamewall.com/covers/slipstream.jpg",
    "upstream_page": "https://neongamewall.com/game/slipstream",
-   "id": 594
+   "id": 596
   },
   {
    "name": "Slipstream: Kestrel Pass",
@@ -5646,7 +5668,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Racing & Driving",
    "model": "GPT-6.3 Astra",
-   "id": 595
+   "id": 597
   },
   {
    "name": "Slopwater：能在浏览器里玩的水下探索游戏",
@@ -5655,7 +5677,7 @@
    "source": "https://x.com/theo/status/2131472985521607127",
    "upstream": "flowith-ai",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/6c001e34-66e3-426f-ae50-7cd0b2692dee-slopwater-cover.webp",
-   "id": 596
+   "id": 598
   },
   {
    "name": "Slow Lane（驾驶原型）",
@@ -5664,7 +5686,7 @@
    "source": "https://x.com/prasad_pilla/status/2131765295484424657",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 竞速",
-   "id": 597
+   "id": 599
   },
   {
    "name": "Smoove Hollow",
@@ -5673,7 +5695,7 @@
    "source": "https://x.com/boneGPT/status/2132173400059564392",
    "upstream": "fengyiqicoder",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/b5c87951-6dc1-41bd-aeff-08dcffaa9b75-smoove-hollow-cover.webp",
-   "id": 598
+   "id": 600
   },
   {
    "name": "Snow Castle（冰雪城堡）",
@@ -5682,7 +5704,7 @@
    "source": "https://x.com/KittaKitka/status/2133246837834281128",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 599
+   "id": 601
   },
   {
    "name": "Sofia City",
@@ -5693,7 +5715,7 @@
    "genre_hint": "Sandbox",
    "upstream_cover": "https://neongamewall.com/covers/sofia-city.jpg",
    "upstream_page": "https://neongamewall.com/game/sofia-city",
-   "id": 600
+   "id": 602
   },
   {
    "name": "Soft Landing（韩文互动原型）",
@@ -5702,7 +5724,7 @@
    "source": "https://x.com/nuruk_log/status/2132020197720523168",
    "upstream": "momozi1996",
    "genre_hint": "独立游戏",
-   "id": 601
+   "id": 603
   },
   {
    "name": "Solstice Lantern Drift（灯笼漂流）",
@@ -5711,7 +5733,7 @@
    "source": "https://x.com/HumblyAlex/status/2132134906192863515",
    "upstream": "momozi1996",
    "genre_hint": "独立游戏",
-   "id": 602
+   "id": 604
   },
   {
    "name": "Somewhere in the Clouds",
@@ -5719,7 +5741,7 @@
    "author": "@georgevibing",
    "source": "https://x.com/georgevibing/status/2132538490071994711",
    "upstream": "fengyiqicoder",
-   "id": 603
+   "id": 605
   },
   {
    "name": "Sora · Dream Flight",
@@ -5728,7 +5750,7 @@
    "source": "https://x.com/fayazara/status/2131825089796825113",
    "upstream": "fengyiqicoder",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/d6da3bbe-7d6c-4c37-b4fb-6ec8bc25f8fe-fayazara-sora-cover.webp",
-   "id": 604
+   "id": 606
   },
   {
    "name": "Soranagi Post（飞机向船投递）",
@@ -5737,7 +5759,7 @@
    "source": "https://x.com/edit0404/status/2132858109215576526",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 605
+   "id": 607
   },
   {
    "name": "Spanworks（桥梁建造）",
@@ -5746,7 +5768,7 @@
    "source": "https://x.com/askKlaus/status/2132389998959681544",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 解谜",
-   "id": 606
+   "id": 608
   },
   {
    "name": "Speedboard",
@@ -5756,7 +5778,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Racing & Driving",
    "model": "GPT-6.3 Astra",
-   "id": 607
+   "id": 609
   },
   {
    "name": "Starcream（暗能量与中子星探索）",
@@ -5765,7 +5787,7 @@
    "source": "https://x.com/deyvium/status/2132133088125931774",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 探索",
-   "id": 608
+   "id": 610
   },
   {
    "name": "Starglade",
@@ -5774,7 +5796,7 @@
    "source": "https://x.com/kevin_t_ngo/status/2132577679430037902",
    "upstream": "fengyiqicoder",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/3e429ddd-c4b4-4c4e-ae46-9e585d5eefeb-starglade-cover.jpg",
-   "id": 609
+   "id": 611
   },
   {
    "name": "Starry Nightrider",
@@ -5785,7 +5807,7 @@
    "genre_hint": "Cozy",
    "upstream_cover": "https://neongamewall.com/covers/starry-nightrider.jpg",
    "upstream_page": "https://neongamewall.com/game/starry-nightrider",
-   "id": 610
+   "id": 612
   },
   {
    "name": "Startup Kid: Maple Lane",
@@ -5794,7 +5816,7 @@
    "source": "https://x.com/itsdavemartin/status/2131731302869336080",
    "upstream": "fengyiqicoder",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/28439503-991f-4975-aa2e-b5c4d717108c-startupkid-cover.webp",
-   "id": 611
+   "id": 613
   },
   {
    "name": "Stay Tuned",
@@ -5803,7 +5825,7 @@
    "source": "https://x.com/kevin_t_ngo/status/2131618841864343621",
    "upstream": "fengyiqicoder",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/9b91f0a2-f0f0-4476-81cc-ef34669c1c44-stay-tuned-cover.webp",
-   "id": 612
+   "id": 614
   },
   {
    "name": "Stellar Prompt（抽卡演出）",
@@ -5813,7 +5835,7 @@
    "upstream": "momozi1996",
    "genre_hint": "独立游戏",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/cf7c9d87-4f2b-4dcb-9dae-73f69c8d2f9f-stellar-prompt-cover.webp",
-   "id": 613
+   "id": 615
   },
   {
    "name": "Still Ashore: Dead Channel",
@@ -5823,7 +5845,19 @@
    "upstream": "aigameshq",
    "genre_hint": "Horror",
    "model": "GPT-6.3 Astra",
-   "id": 614
+   "id": 616
+  },
+  {
+   "name": "Stolen Arc",
+   "url": "https://stolen-arc.vercel.app/",
+   "author": "Arav Jain",
+   "source": "https://astra-games.ycombinator.com/g/stolen-arc-2iq",
+   "upstream": "astra-games.ycombinator.com",
+   "genre_hint": "",
+   "model": "GPT-6.3 Astra",
+   "upstream_cover": "https://astra-games.ycombinator.com/g/stolen-arc-2iq/card.png",
+   "upstream_page": "https://astra-games.ycombinator.com/g/stolen-arc-2iq",
+   "id": 617
   },
   {
    "name": "Storm Passage",
@@ -5832,7 +5866,7 @@
    "source": "https://x.com/0xGoldTooth/status/2132183321002029304",
    "upstream": "fengyiqicoder",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/dde4e3f8-d9a0-4561-9081-27779c2b9f14-storm-passage-cover.webp",
-   "id": 615
+   "id": 618
   },
   {
    "name": "Storm Passage, a Boat Game in a Storm",
@@ -5841,7 +5875,7 @@
    "source": "",
    "upstream": "JackChen-me",
    "upstream_site": "agentplugins.pro",
-   "id": 616
+   "id": 619
   },
   {
    "name": "Storm Run",
@@ -5850,19 +5884,7 @@
    "source": "https://x.com/prasenx/status/2131815679796052441",
    "upstream": "fengyiqicoder",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/d013cd72-ff5c-489e-903a-15345c17672b-storm-run-cover.jpg",
-   "id": 617
-  },
-  {
-   "name": "Street Hockey Kidz: Candy Cup",
-   "url": "https://street-hockey-kidz-candy-cup.brawnystoat1024.chatgpt.site/",
-   "author": "Blake Gough",
-   "source": "https://astra-games.ycombinator.com/g/street-hockey-kidz-candy-cup-2g9",
-   "upstream": "astra-games.ycombinator.com",
-   "genre_hint": "",
-   "model": "GPT-6.3 Astra",
-   "upstream_cover": "https://astra-games.ycombinator.com/g/street-hockey-kidz-candy-cup-2g9/card.png",
-   "upstream_page": "https://astra-games.ycombinator.com/g/street-hockey-kidz-candy-cup-2g9",
-   "id": 618
+   "id": 620
   },
   {
    "name": "Street3",
@@ -5872,7 +5894,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Sports",
    "model": "GPT-6.3 Astra",
-   "id": 619
+   "id": 621
   },
   {
    "name": "Summit Valley: Ski Resort Tycoon",
@@ -5881,7 +5903,7 @@
    "source": "https://x.com/nateliason/status/2131740942574973122",
    "upstream": "fengyiqicoder",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/ed849773-c4b6-48de-a2e9-517ef961544e-summit-valley-cover.webp",
-   "id": 620
+   "id": 622
   },
   {
    "name": "Sunbreak",
@@ -5889,7 +5911,7 @@
    "author": "@max7dev",
    "source": "https://x.com/max7dev/status/2133999191147905481",
    "upstream": "fengyiqicoder",
-   "id": 621
+   "id": 623
   },
   {
    "name": "Sunbreak（快艇竞速）",
@@ -5898,7 +5920,7 @@
    "source": "https://x.com/0xAIlabs/status/2133151904012091895",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 622
+   "id": 624
   },
   {
    "name": "Sundive",
@@ -5908,7 +5930,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Action",
    "model": "GPT-6.3 Astra",
-   "id": 623
+   "id": 625
   },
   {
    "name": "Sundive Airborne",
@@ -5918,7 +5940,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Flight & Space",
    "model": "GPT-6.3 Astra",
-   "id": 624
+   "id": 626
   },
   {
    "name": "Sunset Aces",
@@ -5926,7 +5948,7 @@
    "author": "@Maxq5xs",
    "source": "",
    "upstream": "fengyiqicoder",
-   "id": 625
+   "id": 627
   },
   {
    "name": "Sunset Rush",
@@ -5936,7 +5958,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Racing & Driving",
    "model": "GPT-6.3 Astra",
-   "id": 626
+   "id": 628
   },
   {
    "name": "Sunskip: Flight of the Sky Dragon",
@@ -5946,7 +5968,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Arcade & Casual",
    "model": "GPT-6.3 Astra",
-   "id": 627
+   "id": 629
   },
   {
    "name": "Sunwind, a 3D World in One HTML File",
@@ -5955,7 +5977,7 @@
    "source": "",
    "upstream": "JackChen-me",
    "upstream_site": "agentplugins.pro",
-   "id": 628
+   "id": 630
   },
   {
    "name": "Sunwind（山谷骑行）",
@@ -5965,7 +5987,7 @@
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 骑行",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/16834f73-4b00-4f23-827d-4161ba8060fa-sunwind-cover.webp",
-   "id": 629
+   "id": 631
   },
   {
    "name": "Super Mario: Realism",
@@ -5975,7 +5997,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Action",
    "model": "GPT-6.3 Astra",
-   "id": 630
+   "id": 632
   },
   {
    "name": "Supercell（龙卷风模拟）",
@@ -5984,7 +6006,7 @@
    "source": "https://x.com/BlendiByl/status/2133409253071171844",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 631
+   "id": 633
   },
   {
    "name": "Sweep SF",
@@ -5994,7 +6016,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Simulation",
    "model": "GPT-6.3 Astra",
-   "id": 632
+   "id": 634
   },
   {
    "name": "Swing City / 2.5D（蛛丝摆荡）",
@@ -6003,7 +6025,7 @@
    "source": "https://x.com/earthtojake/status/2131870709098107222",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 动作",
-   "id": 633
+   "id": 635
   },
   {
    "name": "Swingverse",
@@ -6014,7 +6036,7 @@
    "genre_hint": "Action",
    "model": "GPT-6.3 Astra",
    "upstream_cover": "https://neongamewall.com/covers/swing-city.jpg",
-   "id": 634
+   "id": 636
   },
   {
    "name": "THIN ICE",
@@ -6022,7 +6044,7 @@
    "author": "@ChrisGPT",
    "source": "https://x.com/ChrisGPT/status/2132012562812109037",
    "upstream": "fengyiqicoder",
-   "id": 635
+   "id": 637
   },
   {
    "name": "TORQ",
@@ -6032,7 +6054,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Racing & Driving",
    "model": "GPT-6.3 Astra",
-   "id": 636
+   "id": 638
   },
   {
    "name": "Tailfin — an open-source flight sim for the browser",
@@ -6040,7 +6062,7 @@
    "author": "@gofelixpy",
    "source": "https://x.com/gofelixpy/status/2132500262023799267",
    "upstream": "fengyiqicoder",
-   "id": 637
+   "id": 639
   },
   {
    "name": "Tailfin, a Real-Earth Flight Sim in the Browser",
@@ -6049,7 +6071,7 @@
    "source": "",
    "upstream": "JackChen-me",
    "upstream_site": "agentplugins.pro",
-   "id": 638
+   "id": 640
   },
   {
    "name": "Tailwake: Motorbike Highway（App Store）",
@@ -6058,7 +6080,7 @@
    "source": "https://x.com/Tim_LB/status/2133235358364057827",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 639
+   "id": 641
   },
   {
    "name": "Tank Battle",
@@ -6068,7 +6090,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Shooter",
    "model": "GPT-6.3 Astra",
-   "id": 640
+   "id": 642
   },
   {
    "name": "Tenochtitlan, an Eagle Flight Over the Aztec City",
@@ -6077,19 +6099,7 @@
    "source": "",
    "upstream": "JackChen-me",
    "upstream_site": "agentplugins.pro",
-   "id": 641
-  },
-  {
-   "name": "The 48 Machine",
-   "url": "https://48index.com/play/machine",
-   "author": "Selim Yoruk",
-   "source": "https://astra-games.ycombinator.com/g/the-48-machine-2gu",
-   "upstream": "astra-games.ycombinator.com",
-   "genre_hint": "",
-   "model": "GPT-6.3 Astra",
-   "upstream_cover": "https://astra-games.ycombinator.com/g/the-48-machine-2gu/card.png",
-   "upstream_page": "https://astra-games.ycombinator.com/g/the-48-machine-2gu",
-   "id": 642
+   "id": 643
   },
   {
    "name": "The 6ix",
@@ -6100,7 +6110,7 @@
    "genre_hint": "Sandbox",
    "upstream_cover": "https://neongamewall.com/covers/the-6ix.jpg",
    "upstream_page": "https://neongamewall.com/game/the-6ix",
-   "id": 643
+   "id": 644
   },
   {
    "name": "The First Emperor Goes Boom",
@@ -6108,7 +6118,7 @@
    "author": "@0xTanlang",
    "source": "https://x.com/0xTanlang/status/2133138876000796873",
    "upstream": "fengyiqicoder",
-   "id": 644
+   "id": 645
   },
   {
    "name": "The Lake and the Fish（湖中演化）",
@@ -6117,7 +6127,7 @@
    "source": "https://x.com/KittaKitka/status/2133246837834281128",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 645
+   "id": 646
   },
   {
    "name": "The Last Flight, Landing an Airliner After Its Engine Explodes",
@@ -6126,7 +6136,7 @@
    "source": "",
    "upstream": "JackChen-me",
    "upstream_site": "agentplugins.pro",
-   "id": 646
+   "id": 647
   },
   {
    "name": "The Last Shogun",
@@ -6136,7 +6146,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Action",
    "model": "GPT-6.3 Astra",
-   "id": 647
+   "id": 648
   },
   {
    "name": "The Long Ride",
@@ -6144,7 +6154,7 @@
    "author": "@TheDudee",
    "source": "https://x.com/TheDudee/status/2132482349636227229",
    "upstream": "fengyiqicoder",
-   "id": 648
+   "id": 649
   },
   {
    "name": "The Long Way Home",
@@ -6154,7 +6164,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Racing & Driving",
    "model": "GPT-6.3 Astra",
-   "id": 649
+   "id": 650
   },
   {
    "name": "The Magical Shadow Lamp",
@@ -6162,18 +6172,6 @@
    "author": "@Hideki_Builder",
    "source": "https://x.com/Hideki_Builder/status/2132474431754944872",
    "upstream": "fengyiqicoder",
-   "id": 650
-  },
-  {
-   "name": "The Museum Is Leaking",
-   "url": "https://the-museum-is-leaking.pages.dev/",
-   "author": "Gary B",
-   "source": "https://x.com/gameofbitcoin/status/2137857384911622338",
-   "upstream": "astra-games.ycombinator.com",
-   "genre_hint": "",
-   "model": "GPT-6.3 Astra",
-   "upstream_cover": "https://astra-games.ycombinator.com/g/the-museum-is-leaking-2gw/card.png",
-   "upstream_page": "https://astra-games.ycombinator.com/g/the-museum-is-leaking-2gw",
    "id": 651
   },
   {
@@ -6234,24 +6232,12 @@
    "id": 657
   },
   {
-   "name": "There Is No Discharge in the War",
-   "url": "https://thereisnodischargeinthewar.giorga.workers.dev/",
-   "author": "Giorgi",
-   "source": "https://astra-games.ycombinator.com/g/there-is-no-discharge-in-the-war-2gr",
-   "upstream": "astra-games.ycombinator.com",
-   "genre_hint": "",
-   "model": "GPT-6.3 Astra",
-   "upstream_cover": "https://astra-games.ycombinator.com/g/there-is-no-discharge-in-the-war-2gr/card.png",
-   "upstream_page": "https://astra-games.ycombinator.com/g/there-is-no-discharge-in-the-war-2gr",
-   "id": 658
-  },
-  {
    "name": "Tidal Post",
    "url": "https://tidal-post-voyage.yiq74773.chatgpt.site",
    "author": "@Litx4i",
    "source": "",
    "upstream": "fengyiqicoder",
-   "id": 659
+   "id": 658
   },
   {
    "name": "Tide Engine（无尽跑酷）",
@@ -6260,7 +6246,7 @@
    "source": "https://x.com/AstriumDesign/status/2133379491368247591",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 660
+   "id": 659
   },
   {
    "name": "Tidebound: The Sunshard Isles",
@@ -6270,7 +6256,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Adventure & RPG",
    "model": "GPT-6.3 Astra",
-   "id": 661
+   "id": 660
   },
   {
    "name": "Tidefall 5v5",
@@ -6278,7 +6264,7 @@
    "author": "@jev_chat",
    "source": "",
    "upstream": "fengyiqicoder",
-   "id": 662
+   "id": 661
   },
   {
    "name": "Tidefall: Letters from Haven",
@@ -6288,7 +6274,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Adventure & RPG",
    "model": "GPT-6.3 Astra",
-   "id": 663
+   "id": 662
   },
   {
    "name": "Tiger Mountain Flight",
@@ -6298,7 +6284,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Flight & Space",
    "model": "GPT-6.3 Astra",
-   "id": 664
+   "id": 663
   },
   {
    "name": "Tilt Grand Prix",
@@ -6308,6 +6294,18 @@
    "upstream": "aigameshq",
    "genre_hint": "Racing & Driving",
    "model": "GPT-6.3 Astra",
+   "id": 664
+  },
+  {
+   "name": "Time Racers",
+   "url": "https://time-racers.glossy-shell-4716.chatgpt.site/",
+   "author": "raimon ozdemir",
+   "source": "https://astra-games.ycombinator.com/g/time-racers-2jp",
+   "upstream": "astra-games.ycombinator.com",
+   "genre_hint": "",
+   "model": "GPT-6.3 Astra",
+   "upstream_cover": "https://astra-games.ycombinator.com/g/time-racers-2jp/card.png",
+   "upstream_page": "https://astra-games.ycombinator.com/g/time-racers-2jp",
    "id": 665
   },
   {
@@ -6526,13 +6524,25 @@
    "id": 688
   },
   {
+   "name": "Valley Flight",
+   "url": "https://tsetsugekka.github.io/valley-flight/",
+   "author": "キシン トウ",
+   "source": "https://astra-games.ycombinator.com/g/valley-flight-2in",
+   "upstream": "astra-games.ycombinator.com",
+   "genre_hint": "",
+   "model": "GPT-6.3 Astra",
+   "upstream_cover": "https://astra-games.ycombinator.com/g/valley-flight-2in/card.png",
+   "upstream_page": "https://astra-games.ycombinator.com/g/valley-flight-2in",
+   "id": 689
+  },
+  {
    "name": "Vertical Tower（随机层塔楼游戏）",
    "url": "https://vertical-tower-rpn.rpn24.chatgpt.site/",
    "author": "Roberto Nickson",
    "source": "https://x.com/rpnickson/status/2131504090370970072",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 独立游戏",
-   "id": 689
+   "id": 690
   },
   {
    "name": "Vesper",
@@ -6542,7 +6552,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Strategy",
    "model": "GPT-6.3 Astra",
-   "id": 690
+   "id": 691
   },
   {
    "name": "Vesper 3D（概念图世界）",
@@ -6551,7 +6561,7 @@
    "source": "https://x.com/tandavas/status/2131685855060512934",
    "upstream": "momozi1996",
    "genre_hint": "RPG",
-   "id": 691
+   "id": 692
   },
   {
    "name": "Vesper: Mechanical Beast Rider",
@@ -6560,7 +6570,7 @@
    "source": "https://x.com/pradeepXkapoor/status/2133526140291821755",
    "upstream": "fengyiqicoder",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/637633ff-8f5f-4fd9-b411-315303b3bc4b-vesper-sunfall-cover.webp",
-   "id": 692
+   "id": 693
   },
   {
    "name": "Vesperborn, a Warframe-Style Action Game",
@@ -6569,7 +6579,7 @@
    "source": "",
    "upstream": "JackChen-me",
    "upstream_site": "agentplugins.pro",
-   "id": 693
+   "id": 694
   },
   {
    "name": "Vespers of the Drowned（哥特幻想RPG）",
@@ -6579,7 +6589,7 @@
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / RPG",
    "upstream_cover": "https://cdn.vibegamer.io/submissions/bf5df671-6166-4513-9c56-28a379f3dbb0-vespers-of-the-drowned-cover.webp",
-   "id": 694
+   "id": 695
   },
   {
    "name": "Veyra（骑龙飞越浮岛）",
@@ -6588,7 +6598,7 @@
    "source": "https://x.com/rahilbhansali/status/2132383217286013312",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 探索",
-   "id": 695
+   "id": 696
   },
   {
    "name": "Vibe Skate",
@@ -6599,7 +6609,7 @@
    "genre_hint": "Sports",
    "upstream_cover": "https://neongamewall.com/covers/vibe-skate.jpg",
    "upstream_page": "https://neongamewall.com/game/vibe-skate",
-   "id": 696
+   "id": 697
   },
   {
    "name": "VibeSail",
@@ -6609,7 +6619,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Simulation",
    "model": "GPT-6.3 Astra",
-   "id": 697
+   "id": 698
   },
   {
    "name": "Voidbloom（81座浮岛）",
@@ -6618,7 +6628,7 @@
    "source": "https://x.com/alwayspriyesh/status/2131764510654640587",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 探索",
-   "id": 698
+   "id": 699
   },
   {
    "name": "Voidbound: The Choir of Ash",
@@ -6628,7 +6638,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Action",
    "model": "GPT-6 Astra",
-   "id": 699
+   "id": 700
   },
   {
    "name": "Voidrunner",
@@ -6638,7 +6648,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Racing & Driving",
    "model": "GPT-6 Astra",
-   "id": 700
+   "id": 701
   },
   {
    "name": "Volcano Run",
@@ -6646,7 +6656,7 @@
    "author": "@prasenx",
    "source": "https://x.com/prasenx/status/2132503976205852929",
    "upstream": "fengyiqicoder",
-   "id": 701
+   "id": 702
   },
   {
    "name": "Volt Rush（竞速）",
@@ -6655,7 +6665,7 @@
    "source": "https://x.com/DistinctLee/status/2131724303699730654",
    "upstream": "momozi1996",
    "genre_hint": "可玩原型 / 独立游戏",
-   "id": 702
+   "id": 703
   },
   {
    "name": "Voyage Log",
@@ -6665,7 +6675,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Simulation",
    "model": "GPT-6.3 Astra",
-   "id": 703
+   "id": 704
   },
   {
    "name": "WARDEN",
@@ -6675,7 +6685,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Simulation",
    "model": "GPT-6.3 Astra",
-   "id": 704
+   "id": 705
   },
   {
    "name": "WARFRONT — The Hollow Current",
@@ -6685,7 +6695,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Shooter",
    "model": "GPT-6.3 Astra",
-   "id": 705
+   "id": 706
   },
   {
    "name": "WARVERSE",
@@ -6693,7 +6703,7 @@
    "author": "@sciencedegens",
    "source": "https://x.com/sciencedegens/status/2131693030810001428",
    "upstream": "fengyiqicoder",
-   "id": 706
+   "id": 707
   },
   {
    "name": "WFG · Enter the Dream",
@@ -6702,18 +6712,6 @@
    "source": "https://x.com/LuobeiLetters/status/2132826158131745157",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 707
-  },
-  {
-   "name": "Wait for Me! Bobsleigh Squad",
-   "url": "https://wait-for-me-bobsleigh.enfpdev.workers.dev/",
-   "author": "Jaeil Roh",
-   "source": "https://astra-games.ycombinator.com/g/wait-for-me-bobsleigh-squad-2e8",
-   "upstream": "astra-games.ycombinator.com",
-   "genre_hint": "",
-   "model": "GPT-6.3 Astra",
-   "upstream_cover": "https://astra-games.ycombinator.com/g/wait-for-me-bobsleigh-squad-2e8/card.png",
-   "upstream_page": "https://astra-games.ycombinator.com/g/wait-for-me-bobsleigh-squad-2e8",
    "id": 708
   },
   {
@@ -6870,6 +6868,18 @@
    "id": 724
   },
   {
+   "name": "ZEES: The Road to Lipiny",
+   "url": "https://cosmic-blancmange-76b5fa.netlify.app/",
+   "author": "Artjoms Zelenkevičs",
+   "source": "https://astra-games.ycombinator.com/g/zees-the-road-to-lipiny-2jd",
+   "upstream": "astra-games.ycombinator.com",
+   "genre_hint": "",
+   "model": "GPT-6.3 Astra",
+   "upstream_cover": "https://astra-games.ycombinator.com/g/zees-the-road-to-lipiny-2jd/card.png",
+   "upstream_page": "https://astra-games.ycombinator.com/g/zees-the-road-to-lipiny-2jd",
+   "id": 725
+  },
+  {
    "name": "Zeroth World: Compute Heist",
    "url": "https://zwheacnbv.clide.app/",
    "author": "Paean",
@@ -6877,7 +6887,7 @@
    "upstream": "aigameshq",
    "genre_hint": "Adventure & RPG",
    "model": "GPT-6.3 Astra",
-   "id": 725
+   "id": 726
   },
   {
    "name": "Zombie City in a Storm, Playable in a Browser",
@@ -6886,7 +6896,7 @@
    "source": "",
    "upstream": "JackChen-me",
    "upstream_site": "agentplugins.pro",
-   "id": 726
+   "id": 727
   },
   {
    "name": "Zombie Fire Lane（双臂首领）",
@@ -6895,7 +6905,7 @@
    "source": "https://x.com/dyn_cole/status/2133206241702805927",
    "upstream": "momozi1996",
    "genre_hint": "",
-   "id": 727
+   "id": 728
   },
   {
    "name": "Zork: The Great Underground Empire",
@@ -6905,18 +6915,6 @@
    "upstream": "aigameshq",
    "genre_hint": "Adventure & RPG",
    "model": "GPT-6 Astra",
-   "id": 728
-  },
-  {
-   "name": "digitaltwin BIM Career",
-   "url": "https://nimble-malabi-9f283f.netlify.app/",
-   "author": "Дарья Беляева",
-   "source": "https://astra-games.ycombinator.com/g/digitaltwin-bim-career-2gq",
-   "upstream": "astra-games.ycombinator.com",
-   "genre_hint": "",
-   "model": "GPT-6.3 Astra",
-   "upstream_cover": "https://astra-games.ycombinator.com/g/digitaltwin-bim-career-2gq/card.png",
-   "upstream_page": "https://astra-games.ycombinator.com/g/digitaltwin-bim-career-2gq",
    "id": 729
   },
   {
