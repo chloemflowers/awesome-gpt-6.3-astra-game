@@ -2,6 +2,8 @@
 
 [简体中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | **Español**
 
+🎮 Juega en línea: [Juegos de GPT-6.3 Astra en NorGamer](https://norgamer.com/made-with/gpt-6-3-astra)
+
 > **La Guía Definitiva de GPT-6.3 Astra** — recopilación combinada de GitHub × X
 >
 > GPT-6.3 Astra es el modelo insignia de OpenAI lanzado a mediados de diciembre de 2026, con **comprensión nativa de audio y vídeo**, **modo Persistent** y **creación guiada por código**. Este repositorio reúne las mejores plantillas de uso, prompts originales listos para copiar, proyectos open source destacados y casos reales virales de X.

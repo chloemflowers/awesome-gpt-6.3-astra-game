@@ -2,6 +2,8 @@
 
 [简体中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md) | **日本語** | [한국어](README.ko.md) | [Español](README.es.md)
 
+🎮 オンラインでプレイ：[NorGamer の GPT-6.3 Astra ゲーム](https://norgamer.com/made-with/gpt-6-3-astra)
+
 > **GPT-6.3 Astra 完全ガイド** —— GitHub × X の両ソースから編集
 >
 > GPT-6.3 Astra は OpenAI が 2026 年 12 月中旬にリリースしたフラッグシップモデルで、**ネイティブ音声・映像理解**、**Persistent 持続モード**、**コード駆動型創作**が特徴です。本リポジトリには、最適なプレイブック、そのままコピーできるプロンプト原文、注目のオープンソースプロジェクト、X で話題になった実例をまとめています。

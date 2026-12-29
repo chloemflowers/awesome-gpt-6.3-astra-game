@@ -2,6 +2,8 @@
 
 [简体中文](README.md) | [繁體中文](README.zh-TW.md) | **English** | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md)
 
+🎮 Play online: [GPT-6.3 Astra games on NorGamer](https://norgamer.com/made-with/gpt-6-3-astra)
+
 > **The Ultimate GPT-6.3 Astra Playbook** — curated from GitHub × X
 >
 > GPT-6.3 Astra is OpenAI's flagship model released in mid-December 2026, featuring **native audio/video understanding**, **Persistent mode**, and **code-driven creation**. This repo gathers the best playbook templates, copy-paste prompts, standout open-source projects, and viral real-world demos from X.

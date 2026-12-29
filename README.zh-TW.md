@@ -2,6 +2,8 @@
 
 [简体中文](README.md) | **繁體中文** | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md)
 
+🎮 線上暢玩：[NorGamer 上的 GPT-6.3 Astra 遊戲合集](https://norgamer.com/zh-Hant/made-with/gpt-6-3-astra)
+
 > **GPT-6.3 Astra 玩法大全** —— GitHub × X 雙源整理
 >
 > GPT-6.3 Astra 是 OpenAI 於 2026 年 12 月中旬釋出的旗艦模型，主打**原生影音理解**、**Persistent 持續模式**與**程式碼驅動創作**。本倉庫彙總其最佳玩法模板、可直接複製的 prompt 原文、熱門開源專案與 X 上刷屏的實測案例。
