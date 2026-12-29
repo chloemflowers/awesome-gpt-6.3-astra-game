@@ -423,13 +423,13 @@ Curated: 2026-12-17 · Stats refreshed: 2026-12-29 · Sources in [Sources & Disc
 
 | Source | Entries | Notes |
 |---|---:|---|
-| **flowith-ai/awesome-gpt-6.3-astra** | 33 | 1153★, refreshed daily, Chinese titles + original X posts |
+| **flowith-ai/awesome-gpt-6.3-astra** | 33 | 1156★, refreshed daily, Chinese titles + original X posts |
 | **momozi1996/awesome-gpt-6.3-astra-games** | 204 | 319★, large verified-entry table checked against model claims |
 | **fengyiqicoder/awesome-gpt-6.3-astra** | 229 | 114★, games volume of a multilingual awesome list |
 | **JackChen-me/awesome-gpt-6.3-astra-games** | 9 | Playable pages indexed by AgentPlugins |
 | **vibegamer.io** | 100 | Model page discovered via `sitemap.xml`, real direct links extracted from detail-page structured data |
 
-**682 games** after deduplication (971 raw entries, deduplicated by normalized playable URL). Full data: [`directory/directory.json`](directory/directory.json).
+**770 games** after deduplication (1136 raw entries, deduplicated by normalized playable URL). Full data: [`directory/directory.json`](directory/directory.json).
 
 > 🤖 **Daily auto-sync**: GitHub Actions (`auto-collect.yml`) reads the 5 public sources above at 00:00 Beijing time each day, parses game name / playable URL / author / source, deduplicates by URL, regenerates the directory data and portal page, and commits only when something changed. The VibeGamer entry path is auto-discovered via `sitemap.xml` (no hardcoding). You can also trigger it manually in the Actions tab. Sync logic: [`scripts/sync_upstream.py`](scripts/sync_upstream.py). README star counts and totals are refreshed automatically by `scripts/refresh_readme_stats.py`.
 >
@@ -583,7 +583,7 @@ Report: when done (or stuck), write PLAYTHROUGH.md — timeline of key decisions
 
 | Repository | Stars | Focus |
 |---|:---:|---|
-| [flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra) | 1153 | ⭐ Most complete X index: ~2,900 works + 364 with Recipes, 12 categories, bundled agent skill |
+| [flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra) | 1156 | ⭐ Most complete X index: ~2,900 works + 364 with Recipes, 12 categories, bundled agent skill |
 | [w1379/Edinburgh-Through-the-Lens](https://github.com/w1379/Edinburgh-Through-the-Lens) | 334 | Astra + Codex + Blender reconstruction of rainy Old Town Edinburgh |
 | [momozi1996/awesome-gpt-6.3-astra-games](https://github.com/momozi1996/awesome-gpt-6.3-astra-games) | 319 | 154+ browser mini-games + 165 original prompt units |
 | [BeatAPI/awesome-3d-prompts](https://github.com/BeatAPI/awesome-3d-prompts) | 111 | 306 3D prompts + Persistent blueprints (Blender / Three.js) |

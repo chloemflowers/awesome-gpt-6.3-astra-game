@@ -423,13 +423,13 @@
 
 | 来源 | 贡献条目 | 说明 |
 |---|---:|---|
-| **flowith-ai/awesome-gpt-6.3-astra** | 33 | 1153★，每日刷新，带中文标题 + X 原帖 |
+| **flowith-ai/awesome-gpt-6.3-astra** | 33 | 1156★，每日刷新，带中文标题 + X 原帖 |
 | **momozi1996/awesome-gpt-6.3-astra-games** | 204 | 319★，经模型声明核实的真实入口大表 |
 | **fengyiqicoder/awesome-gpt-6.3-astra** | 229 | 114★，多语种 awesome 列表的游戏分册 |
 | **JackChen-me/awesome-gpt-6.3-astra-games** | 9 | AgentPlugins 收录的可玩页 |
 | **vibegamer.io** | 100 | 从 `sitemap.xml` 发现模型页，逐条读取详情页结构化数据取真实直链 |
 
-去重后合计 **682 款**（原始 971 条，按可玩 URL 规范化去重）。完整数据见 [`directory/directory.json`](directory/directory.json)。
+去重后合计 **770 款**（原始 1136 条，按可玩 URL 规范化去重）。完整数据见 [`directory/directory.json`](directory/directory.json)。
 
 > 🤖 **每日自动同步**：本仓库配置了 GitHub Actions（`auto-collect.yml`），每天北京时间 00:00 从上述 5 个公开来源读取原始数据，解析游戏名 / 可玩 URL / 作者 / 出处，按 URL 去重合并后生成目录数据并重建门户页，有变化才提交。其中 VibeGamer 入口路径由 `sitemap.xml` 自动发现，无需硬编码。也可在 Actions 页面手动触发。同步逻辑见 [`scripts/sync_upstream.py`](scripts/sync_upstream.py)。
 >
@@ -583,7 +583,7 @@ Report: when done (or stuck), write PLAYTHROUGH.md — timeline of key decisions
 
 | 仓库 | Stars | 玩法定位 |
 |---|:---:|---|
-| [flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra) | 1153 | ⭐ 最全 X 作品索引：约 2,900 件作品 + 364 件带 Recipe，12 类，自带 agent skill |
+| [flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra) | 1156 | ⭐ 最全 X 作品索引：约 2,900 件作品 + 364 件带 Recipe，12 类，自带 agent skill |
 | [w1379/Edinburgh-Through-the-Lens](https://github.com/w1379/Edinburgh-Through-the-Lens) | 334 | Astra + Codex + Blender 重建雨后爱丁堡老城 |
 | [momozi1996/awesome-gpt-6.3-astra-games](https://github.com/momozi1996/awesome-gpt-6.3-astra-games) | 319 | 154+ 浏览器小游戏 + 165 条原始指令单元 |
 | [BeatAPI/awesome-3d-prompts](https://github.com/BeatAPI/awesome-3d-prompts) | 111 | 306 条 3D prompt + Persistent 蓝图（Blender / Three.js） |

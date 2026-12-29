@@ -423,13 +423,13 @@
 
 | 소스 | 수록 항목 | 설명 |
 |---|---:|---|
-| **flowith-ai/awesome-gpt-6.3-astra** | 33 | 1153★, 매일 갱신, 중국어 제목 + X 원문 |
+| **flowith-ai/awesome-gpt-6.3-astra** | 33 | 1156★, 매일 갱신, 중국어 제목 + X 원문 |
 | **momozi1996/awesome-gpt-6.3-astra-games** | 204 | 319★, 모델 선언을 확인한 실제 진입점 대형 목록 |
 | **fengyiqicoder/awesome-gpt-6.3-astra** | 229 | 114★, 다국어 awesome 목록의 게임 분책 |
 | **JackChen-me/awesome-gpt-6.3-astra-games** | 9 | AgentPlugins에 수록된 플레이 가능 페이지 |
 | **vibegamer.io** | 100 | `sitemap.xml`에서 모델 페이지를 발견하고 상세 페이지 구조화 데이터에서 실제 직링크 추출 |
 
-중복 제거 후 **682개**(원본 971건, 플레이 가능 URL 정규화 기준 중복 제거). 전체 데이터는 [`directory/directory.json`](directory/directory.json) 참고.
+중복 제거 후 **770개**(원본 1136건, 플레이 가능 URL 정규화 기준 중복 제거). 전체 데이터는 [`directory/directory.json`](directory/directory.json) 참고.
 
 > 🤖 **매일 자동 동기화**: GitHub Actions(`auto-collect.yml`)가 매일 베이징 시간 00:00에 위 5개 공개 소스를 읽어 게임명 / 플레이 가능 URL / 작성자 / 출처를 파싱하고 URL 기준으로 중복을 제거한 뒤 디렉터리 데이터와 포털 페이지를 재생성합니다. 변경이 있을 때만 커밋합니다. VibeGamer 진입 경로는 `sitemap.xml`로 자동 발견되며 하드코딩이 필요 없습니다. Actions 페이지에서 수동 실행도 가능합니다. 동기화 로직은 [`scripts/sync_upstream.py`](scripts/sync_upstream.py), README의 스타 수·합계 자동 갱신은 `scripts/refresh_readme_stats.py`를 참고하세요.
 >
@@ -583,7 +583,7 @@ Report: when done (or stuck), write PLAYTHROUGH.md — timeline of key decisions
 
 | 저장소 | Stars | 특징 |
 |---|:---:|---|
-| [flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra) | 1153 | ⭐ 가장 방대한 X 작품 색인: 약 2,900건 + 364건 Recipe, 12개 분류, agent skill 포함 |
+| [flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra) | 1156 | ⭐ 가장 방대한 X 작품 색인: 약 2,900건 + 364건 Recipe, 12개 분류, agent skill 포함 |
 | [w1379/Edinburgh-Through-the-Lens](https://github.com/w1379/Edinburgh-Through-the-Lens) | 334 | Astra + Codex + Blender로 비 오는 에든버러 구시가 재현 |
 | [momozi1996/awesome-gpt-6.3-astra-games](https://github.com/momozi1996/awesome-gpt-6.3-astra-games) | 319 | 154+ 브라우저 미니게임 + 165개 원본 프롬프트 단위 |
 | [BeatAPI/awesome-3d-prompts](https://github.com/BeatAPI/awesome-3d-prompts) | 111 | 306개 3D 프롬프트 + Persistent 청사진(Blender / Three.js) |

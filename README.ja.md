@@ -423,13 +423,13 @@
 
 | ソース | 収録件数 | 備考 |
 |---|---:|---|
-| **flowith-ai/awesome-gpt-6.3-astra** | 33 | 1153★、毎日更新、中国語タイトル + X 元投稿 |
+| **flowith-ai/awesome-gpt-6.3-astra** | 33 | 1156★、毎日更新、中国語タイトル + X 元投稿 |
 | **momozi1996/awesome-gpt-6.3-astra-games** | 204 | 319★、モデル宣言を確認した実エントリ一覧 |
 | **fengyiqicoder/awesome-gpt-6.3-astra** | 229 | 114★、多言語 awesome リストのゲーム分冊 |
 | **JackChen-me/awesome-gpt-6.3-astra-games** | 9 | AgentPlugins に収録されたプレイ可能ページ |
 | **vibegamer.io** | 100 | `sitemap.xml` からモデルページを発見し、詳細ページの構造化データから直接リンクを取得 |
 
-重複除去後 **682 款**（元データ 971 件、プレイ可能 URL を正規化して重複排除）。完全なデータは [`directory/directory.json`](directory/directory.json) をご覧ください。
+重複除去後 **770 款**（元データ 1136 件、プレイ可能 URL を正規化して重複排除）。完全なデータは [`directory/directory.json`](directory/directory.json) をご覧ください。
 
 > 🤖 **毎日自動同期**：GitHub Actions（`auto-collect.yml`）により、毎日北京時間 00:00 に上記 5 つの公開ソースを読み込み、ゲーム名 / プレイ可能 URL / 作者 / 出典を解析して URL で重複排除し、ディレクトリデータとポータルページを再生成します。変更があった場合のみコミットします。VibeGamer の入口パスは `sitemap.xml` から自動発見され、ハードコード不要です。Actions ページから手動実行も可能です。同期ロジックは [`scripts/sync_upstream.py`](scripts/sync_upstream.py)、README のスター数・合計件数の自動更新は `scripts/refresh_readme_stats.py` を参照してください。
 >
@@ -583,7 +583,7 @@ Report: when done (or stuck), write PLAYTHROUGH.md — timeline of key decisions
 
 | リポジトリ | Stars | 特徴 |
 |---|:---:|---|
-| [flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra) | 1153 | ⭐ 最も網羅的な X 作品索引：約 2,900 件 + 364 件の Recipe、12 カテゴリ、agent skill 同梱 |
+| [flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra) | 1156 | ⭐ 最も網羅的な X 作品索引：約 2,900 件 + 364 件の Recipe、12 カテゴリ、agent skill 同梱 |
 | [w1379/Edinburgh-Through-the-Lens](https://github.com/w1379/Edinburgh-Through-the-Lens) | 334 | Astra + Codex + Blender で雨のエディンバラ旧市街を再現 |
 | [momozi1996/awesome-gpt-6.3-astra-games](https://github.com/momozi1996/awesome-gpt-6.3-astra-games) | 319 | 154+ ブラウザミニゲーム + 165 件の元プロンプト単位 |
 | [BeatAPI/awesome-3d-prompts](https://github.com/BeatAPI/awesome-3d-prompts) | 111 | 306 件の 3D プロンプト + Persistent ブループリント（Blender / Three.js） |
