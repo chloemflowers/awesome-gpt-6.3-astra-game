@@ -425,13 +425,13 @@
 
 | ソース | 収録件数 | 備考 |
 |---|---:|---|
-| **flowith-ai/awesome-gpt-6.3-astra** | 33 | 1178★、毎日更新、中国語タイトル + X 元投稿 |
-| **momozi1996/awesome-gpt-6.3-astra-games** | 204 | 339★、モデル宣言を確認した実エントリ一覧 |
+| **flowith-ai/awesome-gpt-6.3-astra** | 33 | 1180★、毎日更新、中国語タイトル + X 元投稿 |
+| **momozi1996/awesome-gpt-6.3-astra-games** | 204 | 340★、モデル宣言を確認した実エントリ一覧 |
 | **fengyiqicoder/awesome-gpt-6.3-astra** | 229 | 119★、多言語 awesome リストのゲーム分冊 |
 | **JackChen-me/awesome-gpt-6.3-astra-games** | 9 | AgentPlugins に収録されたプレイ可能ページ |
 | **vibegamer.io** | 100 | `sitemap.xml` からモデルページを発見し、詳細ページの構造化データから直接リンクを取得 |
 
-重複除去後 **777 款**（元データ 1143 件、プレイ可能 URL を正規化して重複排除）。完全なデータは [`directory/directory.json`](directory/directory.json) をご覧ください。
+重複除去後 **784 款**（元データ 1150 件、プレイ可能 URL を正規化して重複排除）。完全なデータは [`directory/directory.json`](directory/directory.json) をご覧ください。
 
 > 🤖 **毎日自動同期**：GitHub Actions（`auto-collect.yml`）により、毎日北京時間 00:00 に上記 5 つの公開ソースを読み込み、ゲーム名 / プレイ可能 URL / 作者 / 出典を解析して URL で重複排除し、ディレクトリデータとポータルページを再生成します。変更があった場合のみコミットします。VibeGamer の入口パスは `sitemap.xml` から自動発見され、ハードコード不要です。Actions ページから手動実行も可能です。同期ロジックは [`scripts/sync_upstream.py`](scripts/sync_upstream.py)、README のスター数・合計件数の自動更新は `scripts/refresh_readme_stats.py` を参照してください。
 >
@@ -585,18 +585,18 @@ Report: when done (or stuck), write PLAYTHROUGH.md — timeline of key decisions
 
 | リポジトリ | Stars | 特徴 |
 |---|:---:|---|
-| [flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra) | 1178 | ⭐ 最も網羅的な X 作品索引：約 2,900 件 + 364 件の Recipe、12 カテゴリ、agent skill 同梱 |
-| [w1379/Edinburgh-Through-the-Lens](https://github.com/w1379/Edinburgh-Through-the-Lens) | 336 | Astra + Codex + Blender で雨のエディンバラ旧市街を再現 |
-| [momozi1996/awesome-gpt-6.3-astra-games](https://github.com/momozi1996/awesome-gpt-6.3-astra-games) | 339 | 154+ ブラウザミニゲーム + 165 件の元プロンプト単位 |
+| [flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra) | 1180 | ⭐ 最も網羅的な X 作品索引：約 2,900 件 + 364 件の Recipe、12 カテゴリ、agent skill 同梱 |
+| [w1379/Edinburgh-Through-the-Lens](https://github.com/w1379/Edinburgh-Through-the-Lens) | 337 | Astra + Codex + Blender で雨のエディンバラ旧市街を再現 |
+| [momozi1996/awesome-gpt-6.3-astra-games](https://github.com/momozi1996/awesome-gpt-6.3-astra-games) | 340 | 154+ ブラウザミニゲーム + 165 件の元プロンプト単位 |
 | [BeatAPI/awesome-3d-prompts](https://github.com/BeatAPI/awesome-3d-prompts) | 111 | 306 件の 3D プロンプト + Persistent ブループリント（Blender / Three.js） |
 | [cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases](https://github.com/cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases) | 168 | 11 言語のコミュニティ事例と使い方ガイド |
-| [VR-Jobs/ChatGPT-6.3-Astra-1000-Video-Prompts](https://github.com/VR-Jobs/ChatGPT-6.3-Astra-1000-Video-Prompts) | 95 | 815 名のクリエイターによる 1,000 動画事例、中英バイリンガル参照プロンプト |
+| [VR-Jobs/ChatGPT-6.3-Astra-1000-Video-Prompts](https://github.com/VR-Jobs/ChatGPT-6.3-Astra-1000-Video-Prompts) | 96 | 815 名のクリエイターによる 1,000 動画事例、中英バイリンガル参照プロンプト |
 | [carpentry-liu/awesome-astra-3d](https://github.com/carpentry-liu/awesome-astra-3d) | 61 | 3D ギャラリー + ソース（Blender / Three.js / Unreal） |
 | [fengyiqicoder/awesome-gpt-6.3-astra](https://github.com/fengyiqicoder/awesome-gpt-6.3-astra) | 119 | 473 作品 + 233 動画デモ、リンク検証済み |
-| [anstapnever/astra-animation-styles](https://github.com/anstapnever/astra-animation-styles) | 26 | 12 種類のアニメーションスタイル、コピペで利用可 |
+| [anstapnever/astra-animation-styles](https://github.com/anstapnever/astra-animation-styles) | 27 | 12 種類のアニメーションスタイル、コピペで利用可 |
 | [BeatAPI/awesome-gpt-6-3-astra-prompts](https://github.com/BeatAPI/awesome-gpt-6-3-astra-prompts) | 32 | 検証済み 128 プロンプト + 9 件のエンジニアリング設計図 |
 | [yangzhou-chaofan/awesome-gpt6-astra-game-prompts](https://github.com/yangzhou-chaofan/awesome-gpt6-astra-game-prompts) | 17 | 6 種類のプレイブック + プロンプトフレーム |
-| [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | 891 | コーディングエージェントを動画スタジオに変えるオープンソーススキルパック |
+| [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | 896 | コーディングエージェントを動画スタジオに変えるオープンソーススキルパック |
 
 ---
 
