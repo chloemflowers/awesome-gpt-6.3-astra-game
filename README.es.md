@@ -425,13 +425,13 @@ Curado: 2026-12-17 · Actualizado: 2027-01-01 · Fuentes al final en [Fuentes y 
 
 | Fuente | Entradas | Notas |
 |---|---:|---|
-| **flowith-ai/awesome-gpt-6.3-astra** | 33 | 1204★, actualizado a diario, títulos en chino + post original en X |
+| **flowith-ai/awesome-gpt-6.3-astra** | 33 | 1209★, actualizado a diario, títulos en chino + post original en X |
 | **momozi1996/awesome-gpt-6.3-astra-games** | 204 | 345★, gran tabla de entradas reales verificadas frente a las declaraciones del modelo |
 | **fengyiqicoder/awesome-gpt-6.3-astra** | 229 | 122★, volumen de juegos de una lista awesome multilingüe |
 | **JackChen-me/awesome-gpt-6.3-astra-games** | 9 | Páginas jugables indexadas por AgentPlugins |
 | **vibegamer.io** | 100 | Página del modelo descubierta vía `sitemap.xml`; enlaces directos extraídos de los datos estructurados de cada ficha |
 
-**786 juegos** tras deduplicación (1153 entradas originales, desduplicadas por URL jugable normalizada). Datos completos: [`directory/directory.json`](directory/directory.json).
+**787 juegos** tras deduplicación (1154 entradas originales, desduplicadas por URL jugable normalizada). Datos completos: [`directory/directory.json`](directory/directory.json).
 
 > 🤖 **Sincronización diaria automática**: GitHub Actions (`auto-collect.yml`) lee cada día a las 00:00 hora de Pekín las 5 fuentes públicas anteriores, analiza nombre / URL jugable / autor / fuente, desduplica por URL y regenera los datos del directorio y la página portal, confirmando solo si hay cambios. La ruta de entrada de VibeGamer se descubre automáticamente mediante `sitemap.xml`, sin codificación fija. También puede activarse manualmente en la pestaña Actions. Lógica de sincronización: [`scripts/sync_upstream.py`](scripts/sync_upstream.py); actualización automática de estrellas y totales del README: `scripts/refresh_readme_stats.py`.
 >
@@ -585,7 +585,7 @@ Report: when done (or stuck), write PLAYTHROUGH.md — timeline of key decisions
 
 | Repositorio | Stars | Enfoque |
 |---|:---:|---|
-| [flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra) | 1204 | ⭐ Índice más completo de X: ~2.900 obras + 364 con Recipe, 12 categorías, agent skill incluido |
+| [flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra) | 1209 | ⭐ Índice más completo de X: ~2.900 obras + 364 con Recipe, 12 categorías, agent skill incluido |
 | [w1379/Edinburgh-Through-the-Lens](https://github.com/w1379/Edinburgh-Through-the-Lens) | 340 | Astra + Codex + Blender reconstruyen el Old Town de Edimburgo bajo la lluvia |
 | [momozi1996/awesome-gpt-6.3-astra-games](https://github.com/momozi1996/awesome-gpt-6.3-astra-games) | 345 | 154+ minijuegos de navegador + 165 unidades de prompts originales |
 | [BeatAPI/awesome-3d-prompts](https://github.com/BeatAPI/awesome-3d-prompts) | 111 | 306 prompts 3D + planos Persistent (Blender / Three.js) |
@@ -596,7 +596,7 @@ Report: when done (or stuck), write PLAYTHROUGH.md — timeline of key decisions
 | [anstapnever/astra-animation-styles](https://github.com/anstapnever/astra-animation-styles) | 27 | 12 estilos de animación, prompts listos para copiar |
 | [BeatAPI/awesome-gpt-6-3-astra-prompts](https://github.com/BeatAPI/awesome-gpt-6-3-astra-prompts) | 33 | 128 prompts verificados + 9 planos de ingeniería |
 | [yangzhou-chaofan/awesome-gpt6-astra-game-prompts](https://github.com/yangzhou-chaofan/awesome-gpt6-astra-game-prompts) | 17 | 6 plantillas de playbook + marcos de prompt |
-| [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | 909 | Paquete de skills open source que convierte agentes de código en un estudio de vídeo |
+| [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | 915 | Paquete de skills open source que convierte agentes de código en un estudio de vídeo |
 
 ---
 
